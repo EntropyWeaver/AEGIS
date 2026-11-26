@@ -11,6 +11,7 @@ dependencies = []
 
 [project.optional-dependencies]
 bge = ["sentence-transformers==5.1.2", "transformers==4.57.1"]
+graph = ["langgraph==1.2.0"]
 
 [tool.setuptools.packages.find]
 include = ["aegis", "aegis.*"]

@@ -116,5 +116,50 @@ calidad en documentos nuevos.
 La prueba opcional del límite de BGE se ejecuta con los pesos en caché y
 `AEGIS_TEST_BGE=1` al lanzar `python -m unittest discover -s tests -v`.
 
-La siguiente fase coordinará READ con LangGraph. En fase 2 `READ` queda
-registrado como decisión y `GENERATE` autoriza el hecho extraído por el verificador.
+## Ejecutar los cuatro sistemas con LangGraph
+
+La fase 3 ejecuta la decisión de escalado. El selector `--mode` elige el
+sistema que se compara. Dentro de AEGIS, la política de la fase 1 decide si
+se abre READ. La demo usa un planificador simulado y un encoder de prueba.
+
+```text
+python -m pip install -e ".[graph]"
+python -m examples.run_workflow --mode all > workflow.jsonl
+python -m examples.evaluate_workflow workflow.jsonl
+python -m unittest discover -s tests -v
+```
+
+| Modo | Ruta |
+| --- | --- |
+| `hybrid` | Una búsqueda BM25 + BGE + RRF y verificación. |
+| `read` | El planificador consulta las secciones, busca celdas y lee rangos de la instantánea. |
+| `agentic_rag` | El mismo contrato de planificación ejecuta búsquedas densas sucesivas. |
+| `aegis` | Empieza por el híbrido y escala a READ como máximo una vez. |
+
+El modelo recibe la consulta, su alcance, los motivos del primer control si
+los hay y el historial de herramientas. En READ, una coincidencia de búsqueda
+solo da un localizador. La lectura de su rango devuelve una cita.
+Si el planificador propone una cita sin haberla recibido de una herramienta,
+la ejecución se abstiene. Una selección válida conserva todas las citas
+observadas hasta ese momento para que el verificador pueda detectar conflictos.
+`GENERATE` devuelve el hecho determinista del plan, con unidad y citas.
+
+El grafo reserva recursos para la verificación y la salida, mide el tiempo
+de consulta y limita llamadas de planificación, herramientas y evidencia
+leída. Un fallo de herramienta y un uso desconocido se distinguen de una
+abstención por falta de evidencia. El planificador simulado informa coste y
+tokens de API cero. La futura integración con un proveedor debe respetar los
+límites que recibe por llamada y reportar su uso. Las llamadas síncronas se
+comprueban antes y después de ejecutarse.
+
+El runner escribe decisiones, citas, herramientas, límites y tiempos por
+etapa. Las etiquetas solo las lee el evaluador. El caso `rescue` usa una
+semilla para dejar el subtotal como único candidato inicial. El híbrido se
+abstiene. AEGIS lee el total **101314,84**, conserva la cita previa y verifica
+de nuevo. El caso con la unidad sin resolver sigue en abstención.
+
+Para probar la orquestación con el encoder real, instala también el extra
+`bge` y ejecuta `python -m examples.run_workflow --encoder bge`. Puedes
+añadir `--offline` con los pesos en caché. Las etiquetas de la demo por
+defecto comprueban las rutas con el encoder de prueba. La comparación de
+calidad, latencia y coste con un planificador real corresponde a la fase 4.

@@ -1,0 +1,16 @@
+{
+  "direct": {
+    "outcomes": {"hybrid": "answer", "read": "answer", "agentic_rag": "answer", "aegis": "answer"},
+    "fact": {"value": "101314.84", "unit": "thousand pounds", "addresses": [[1, 11, 2]]}
+  },
+  "rescue": {
+    "outcomes": {"hybrid": "abstain", "read": "answer", "agentic_rag": "answer", "aegis": "answer"},
+    "fact": {"value": "101314.84", "unit": "thousand pounds", "addresses": [[1, 11, 2]]}
+  },
+  "unresolved-unit": {
+    "outcomes": {"hybrid": "abstain", "read": "abstain", "agentic_rag": "abstain", "aegis": "abstain"}
+  },
+  "clarify": {
+    "outcomes": {"hybrid": "clarify", "read": "clarify", "agentic_rag": "clarify", "aegis": "clarify"}
+  }
+}
