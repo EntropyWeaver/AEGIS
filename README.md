@@ -282,3 +282,18 @@ En la regresión del Tesoro, los cuatro brazos acertaron las 12 consultas con
 BGE real y el planificador simulado. La ruta con expansión y READ bajó de
 10 a 6 llamadas al planificador frente a la ruta directa a READ. La diferencia
 fueron las cuatro llamadas evitadas en `oct26-receipts`.
+
+### Evaluación con seis documentos de desarrollo
+
+La fase 5.2 lleva la comparación de 8 y 16 semillas a seis extractos
+públicos. El runner comparte la carga de BGE, construye un índice por
+instantánea y escribe una traza sin abrir las anotaciones. El evaluador
+agrega las métricas de los brazos y el diagnóstico de READ por consulta,
+documento y tipo de pregunta.
+
+```text
+python -m examples.run_dev52 --offline-encoder > dev52.jsonl
+python -m examples.evaluate_dev52 dev52.jsonl > dev52-metrics.json
+```
+
+[Protocolo y resultados de la fase 5.2](docs/phase-5-2-development.md)

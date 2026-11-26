@@ -1,0 +1,17 @@
+{
+  "query_defaults": {},
+  "cases": [
+    {"id": "electron-mass", "text": "What electron mass in kg is recommended by 2022 CODATA?", "scope": {"concept": "electron mass", "section": "recommended values", "unit": "kg", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "proton-mass", "text": "What mass does CODATA give for a proton in kg?", "scope": {"concept": "proton mass", "section": "recommended values", "unit": "kg", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "neutron-mass", "text": "What is the neutron mass in kilograms?", "scope": {"concept": "neutron mass", "section": "recommended values", "unit": "kg", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "planck-constant", "text": "What value multiplies frequency in the photon energy equation? Give J s.", "scope": {"concept": "planck constant", "section": "recommended values", "unit": "j hz^-1", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "boltzmann", "text": "What factor relates thermal energy to temperature, in J/K?", "scope": {"concept": "boltzmann constant", "section": "recommended values", "unit": "j k^-1", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "alpha-radius", "text": "What is the rms electric charge radius of the helium-4 nucleus in metres?", "scope": {"concept": "alpha particle rms charge radius", "section": "recommended values", "unit": "m", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "fine-structure", "text": "What is the dimensionless electromagnetic coupling constant?", "scope": {"concept": "fine-structure constant", "section": "recommended values", "unit": "dimensionless", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "avogadro", "text": "How many elementary entities are there in a mole, in mol^-1?", "scope": {"concept": "avogadro constant", "section": "recommended values", "unit": "mol^-1", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "proton-lifetime", "text": "Does this table give a numerical proton lifetime in seconds?", "scope": {"concept": "proton lifetime", "section": "recommended values", "unit": "s", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "dark-matter", "text": "What value does CODATA give for the dark matter particle mass in kilograms?", "scope": {"concept": "dark matter particle mass", "section": "recommended values", "unit": "kg", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "particle-unspecified", "text": "What is the particle’s mass in kilograms?", "scope": {"concept": null, "section": "recommended values", "unit": "kg", "entity": "nist codata", "period": "2022", "value_kind": "value"}},
+    {"id": "which-unit", "text": "What is the electron mass, without specifying which tabulated unit?", "scope": {"concept": "electron mass", "section": "recommended values", "unit": null, "entity": "nist codata", "period": "2022", "value_kind": "value"}}
+  ]
+}

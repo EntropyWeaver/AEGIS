@@ -1,0 +1,17 @@
+{
+  "query_defaults": {},
+  "cases": [
+    {"id": "length", "text": "What is SQLITE_MAX_LENGTH in bytes?", "scope": {"concept": "sqlite max length", "section": "compile time limits", "unit": "bytes", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "columns", "text": "What is SQLITE_MAX_COLUMN in the header?", "scope": {"concept": "sqlite max column", "section": "compile time limits", "unit": "columns", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "page-default", "text": "What is the literal SQLITE_DEFAULT_PAGE_SIZE in bytes?", "scope": {"concept": "sqlite default page size", "section": "compile time limits", "unit": "bytes", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "arg-count", "text": "What default maximum number of arguments does the header set for one SQL function?", "scope": {"concept": "sqlite max function arg", "section": "compile time limits", "unit": "arguments", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "attach-count", "text": "How many other database files may be joined through ATTACH?", "scope": {"concept": "sqlite max attached", "section": "compile time limits", "unit": "databases", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "parameter-index", "text": "How high may the number after a numbered question-mark SQL parameter go?", "scope": {"concept": "sqlite max variable number", "section": "compile time limits", "unit": "index", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "wildcard-limit", "text": "What byte cap is placed on a pattern used by LIKE or GLOB?", "scope": {"concept": "sqlite max like pattern length", "section": "compile time limits", "unit": "bytes", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "trigger-nesting", "text": "What is the recursion cap for chains of triggers?", "scope": {"concept": "sqlite max trigger depth", "section": "compile time limits", "unit": "levels", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "connections", "text": "What maximum simultaneous database connections does this header define?", "scope": {"concept": "sqlite max connections", "section": "compile time limits", "unit": "connections", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "literal-json-nesting", "text": "What is the JSON parser nesting constant in this header?", "scope": {"concept": "sqlite max json nesting", "section": "compile time limits", "unit": "levels", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "page-vague", "text": "What page size does SQLite use?", "scope": {"concept": null, "section": "compile time limits", "unit": "bytes", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"id": "depth-vague", "text": "What is the nesting limit in levels?", "scope": {"concept": null, "section": "compile time limits", "unit": "levels", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}}
+  ]
+}

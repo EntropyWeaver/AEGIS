@@ -1,0 +1,48 @@
+{
+  "schema": "aegis-development-corpus-v1",
+  "split": "development",
+  "documents": [
+    {
+      "id": "nasa-metric",
+      "family": "nasa-metric",
+      "domain": "science",
+      "document": "nasa-metric.json",
+      "queries": "nasa-metric-queries.json"
+    },
+    {
+      "id": "nist-codata",
+      "family": "nist-codata",
+      "domain": "science",
+      "document": "nist-codata.json",
+      "queries": "nist-codata-queries.json"
+    },
+    {
+      "id": "cpython-http",
+      "family": "cpython-http",
+      "domain": "technical",
+      "document": "cpython-http.json",
+      "queries": "cpython-http-queries.json"
+    },
+    {
+      "id": "sqlite-limits",
+      "family": "sqlite-limits",
+      "domain": "technical",
+      "document": "sqlite-limits.json",
+      "queries": "sqlite-limits-queries.json"
+    },
+    {
+      "id": "iana-ports",
+      "family": "iana-ports",
+      "domain": "technical",
+      "document": "iana-ports.json",
+      "queries": "iana-ports-queries.json"
+    },
+    {
+      "id": "far-prompt-payment",
+      "family": "far-prompt-payment",
+      "domain": "contractual",
+      "document": "far-prompt-payment.json",
+      "queries": "far-prompt-payment-queries.json"
+    }
+  ]
+}

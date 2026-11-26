@@ -1,0 +1,17 @@
+{
+  "query_defaults": {},
+  "cases": [
+    {"id": "mass-mars", "text": "What mass does the sheet give for Mars in units of 10^24 kg?", "scope": {"concept": "mass", "section": "mars", "unit": "10^24 kg", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "diameter-venus", "text": "What is the diameter of Venus in km?", "scope": {"concept": "diameter", "section": "venus", "unit": "km", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "density-saturn", "text": "What is Saturn’s mean density? Give kg per cubic metre.", "scope": {"concept": "density", "section": "saturn", "unit": "kg/m^3", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "escape-neptune", "text": "How fast must a craft be moving to escape Neptune, in km/s?", "scope": {"concept": "escape velocity", "section": "neptune", "unit": "km/s", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "mars-spin", "text": "How many hours for the red planet to turn once about its axis?", "scope": {"concept": "rotation period", "section": "mars", "unit": "hours", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "venus-day", "text": "How long, in hours, between successive local noons on Venus?", "scope": {"concept": "length of day", "section": "venus", "unit": "hours", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "uranus-nearest", "text": "In million km, what is the closest approach of Uranus to the Sun?", "scope": {"concept": "perihelion", "section": "uranus", "unit": "10^6 km", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "pluto-year", "text": "How many Earth days to make one trip around the Sun for Pluto?", "scope": {"concept": "orbital period", "section": "pluto", "unit": "days", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "reflectivity", "text": "What is the bolometric Bond albedo of Mars in this extract?", "scope": {"concept": "bond albedo", "section": "mars", "unit": "fraction", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "magnetic-field", "text": "What is the surface magnetic field of Neptune in this extract?", "scope": {"concept": "magnetic field", "section": "neptune", "unit": "tesla", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "which-body", "text": "What is the metric diameter of the planet?", "scope": {"concept": "diameter", "section": null, "unit": "km", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}},
+    {"id": "day-type", "text": "How many hours is a day on Venus?", "scope": {"concept": null, "section": "venus", "unit": "hours", "entity": "nasa fact sheet", "period": "metric snapshot", "value_kind": "value"}}
+  ]
+}

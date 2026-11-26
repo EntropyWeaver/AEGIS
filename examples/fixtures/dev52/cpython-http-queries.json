@@ -1,0 +1,17 @@
+{
+  "query_defaults": {},
+  "cases": [
+    {"id": "not-found", "text": "What enum number is HTTPStatus.NOT_FOUND?", "scope": {"concept": "not found", "section": "4xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "accepted", "text": "What code is HTTPStatus.ACCEPTED?", "scope": {"concept": "accepted", "section": "2xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "early-hints", "text": "What number is EARLY_HINTS in the HTTPStatus enum?", "scope": {"concept": "early hints", "section": "1xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "temp-redirect", "text": "What is the code for a temporary move that keeps the request method?", "scope": {"concept": "temporary redirect", "section": "3xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "no-content", "text": "The operation succeeds, but there is no response body. Which status?", "scope": {"concept": "no content", "section": "2xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "rate-limit", "text": "Which numeric status means the client must slow down after sending too many requests?", "scope": {"concept": "too many requests", "section": "4xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "gateway-timeout", "text": "What code indicates a proxy waited too long for its upstream?", "scope": {"concept": "gateway timeout", "section": "5xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "precondition", "text": "Which status says the request’s condition evaluated false?", "scope": {"concept": "precondition failed", "section": "4xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "undefined-cache-status", "text": "What number does this enum assign to the invented status Cache Refresh Scheduled?", "scope": {"concept": "cache refresh scheduled", "section": "2xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "undefined-handshake", "text": "What status is named Handshake Rejected in this enum?", "scope": {"concept": "handshake rejected", "section": "4xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "not-available", "text": "What code should I use when something is not available?", "scope": {"concept": null, "section": null, "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}},
+    {"id": "redirect", "text": "What is the code for a redirect?", "scope": {"concept": null, "section": "3xx", "unit": "http status code", "entity": "cpython httpstatus", "period": "3.12.10", "value_kind": "value"}}
+  ]
+}

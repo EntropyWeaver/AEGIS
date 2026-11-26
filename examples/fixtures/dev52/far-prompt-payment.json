@@ -1,0 +1,30 @@
+{
+  "document_id": "far-prompt-payment",
+  "source": {
+    "url": "https://www.acquisition.gov/far/52.232-25",
+    "edition": "base Jan 2017 and Alternate I Feb 2002",
+    "payload_sha256": "314687c4cb8fd92921859b88ae135bb91193300398ebb83336235786521a2d24",
+    "normalization": "Manually transcribed explicit numeric facts. Line is the excerpt row ordinal; section identifies the original paragraph. Contains no determinations on a particular contract."
+  },
+  "cells": [
+    {"address": [1, 1, 1], "text": "30", "scope": {"concept": "invoice receipt payment due", "section": "(a)(1)(i)(a)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 2, 1], "text": "30", "scope": {"concept": "acceptance payment due", "section": "(a)(1)(i)(b)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 3, 1], "text": "30", "scope": {"concept": "unrecorded invoice receipt due", "section": "(a)(1)(ii)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 4, 1], "text": "7", "scope": {"concept": "meat poultry eggs delivery payment due", "section": "(a)(2)(i)(a)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 5, 1], "text": "7", "scope": {"concept": "fish delivery payment due", "section": "(a)(2)(i)(b)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 6, 1], "text": "10", "scope": {"concept": "perishable agricultural delivery payment due", "section": "(a)(2)(i)(c)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 7, 1], "text": "10", "scope": {"concept": "dairy fats oils invoice payment due", "section": "(a)(2)(i)(d)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 8, 1], "text": "7", "scope": {"concept": "improper invoice return general", "section": "(a)(3)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 9, 1], "text": "3", "scope": {"concept": "improper invoice return fish or meat", "section": "(a)(3)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 10, 1], "text": "5", "scope": {"concept": "improper invoice return dairy or perishable agricultural", "section": "(a)(3)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 11, 1], "text": "7", "scope": {"concept": "constructive acceptance interest calculation", "section": "(a)(5)(i)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 12, 1], "text": "1", "scope": {"concept": "additional penalty minimum interest owed", "section": "(a)(7)(i)(a)", "unit": "usd", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 13, 1], "text": "10", "scope": {"concept": "additional penalty unpaid interest waiting period", "section": "(a)(7)(i)(b)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 14, 1], "text": "40", "scope": {"concept": "additional penalty written demand postmark", "section": "(a)(7)(i)(c)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 15, 1], "text": "40", "scope": {"concept": "missing postmark demand receipt limit", "section": "(a)(7)(ii)(b)(1)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 16, 1], "text": "40", "scope": {"concept": "no annotated receipt dated demand limit", "section": "(a)(7)(ii)(b)(2)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 17, 1], "text": "15", "scope": {"concept": "fast payment invoice due", "section": "(c)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 18, 1], "text": "30", "scope": {"concept": "alternate interim payment due for interest", "section": "(e)(2)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}},
+    {"address": [1, 19, 1], "text": "7", "scope": {"concept": "alternate improper interim invoice return", "section": "(e)(3)", "unit": "days", "entity": "far prompt payment", "period": "clause snapshot", "value_kind": "value"}}
+  ]
+}

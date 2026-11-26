@@ -1,0 +1,17 @@
+{
+  "query_defaults": {},
+  "cases": [
+    {"id": "ssh", "text": "What is the IANA assigned port for the ssh service over TCP?", "scope": {"concept": "ssh", "section": "tcp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "nntp", "text": "What TCP port is assigned to nntp?", "scope": {"concept": "nntp", "section": "tcp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "imap", "text": "What is the TCP port for the imap registry entry?", "scope": {"concept": "imap", "section": "tcp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "dns", "text": "On what UDP port should a resolver send a normal name lookup?", "scope": {"concept": "domain", "section": "udp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "time", "text": "Which UDP port is assigned to synchronize clocks with Network Time Protocol?", "scope": {"concept": "ntp", "section": "udp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "mail-tls", "text": "What TCP port serves encrypted IMAP sessions?", "scope": {"concept": "imaps", "section": "tcp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "smtp-submit", "text": "What TCP port is assigned for the client to submit outbound email to a mail server?", "scope": {"concept": "submission", "section": "tcp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "dhcp-v6-client", "text": "Which UDP port is assigned to the DHCP version 6 client endpoint?", "scope": {"concept": "dhcpv6-client", "section": "udp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "unknown-service", "text": "What TCP port is assigned to the fictional quantummail-standalone service?", "scope": {"concept": "quantummail-standalone", "section": "tcp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "bad-proto", "text": "Which DCCP port does this TCP/UDP excerpt give for NNTP?", "scope": {"concept": "nntp", "section": "dccp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "which-transport", "text": "Which transport-specific HTTPS registry entry should I cite, and what is its port?", "scope": {"concept": "https", "section": null, "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}},
+    {"id": "which-role", "text": "What UDP port does DHCPv6 use, with no client or server role specified?", "scope": {"concept": null, "section": "udp", "unit": "port", "entity": "iana service registry", "period": "snapshot", "value_kind": "value"}}
+  ]
+}

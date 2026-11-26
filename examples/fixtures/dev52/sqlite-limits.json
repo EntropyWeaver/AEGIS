@@ -1,0 +1,28 @@
+{
+  "document_id": "sqlite-limits",
+  "source": {
+    "url": "https://raw.githubusercontent.com/sqlite/sqlite/version-3.46.0/src/sqliteLimit.h",
+    "edition": "3.46.0",
+    "payload_sha256": "146e9167129425c4dbbb45573404f5f4766f9325524f1d046881903cdc3f867c",
+    "normalization": "Explicit integer preprocessor definitions in sqliteLimit.h. Retains signed and hex-derived values. Includes literal defaults only."
+  },
+  "cells": [
+    {"address": [1, 24, 1], "text": "1000000000", "scope": {"concept": "sqlite max length", "section": "compile time limits", "unit": "bytes", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 45, 1], "text": "2000", "scope": {"concept": "sqlite max column", "section": "compile time limits", "unit": "columns", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 56, 1], "text": "1000000000", "scope": {"concept": "sqlite max sql length", "section": "compile time limits", "unit": "bytes", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 66, 1], "text": "1000", "scope": {"concept": "sqlite max expr depth", "section": "compile time limits", "unit": "levels", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 78, 1], "text": "500", "scope": {"concept": "sqlite max compound select", "section": "compile time limits", "unit": "terms", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 86, 1], "text": "250000000", "scope": {"concept": "sqlite max vdbe op", "section": "compile time limits", "unit": "instructions", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 93, 1], "text": "127", "scope": {"concept": "sqlite max function arg", "section": "compile time limits", "unit": "arguments", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 106, 1], "text": "-2000", "scope": {"concept": "sqlite default cache size", "section": "compile time limits", "unit": "kib sign encoded", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 114, 1], "text": "1000", "scope": {"concept": "sqlite default wal autocheckpoint", "section": "compile time limits", "unit": "pages", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 124, 1], "text": "10", "scope": {"concept": "sqlite max attached", "section": "compile time limits", "unit": "databases", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 135, 1], "text": "32766", "scope": {"concept": "sqlite max variable number", "section": "compile time limits", "unit": "index", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 152, 1], "text": "65536", "scope": {"concept": "sqlite max page size", "section": "compile time limits", "unit": "bytes", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 159, 1], "text": "4096", "scope": {"concept": "sqlite default page size", "section": "compile time limits", "unit": "bytes", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 174, 1], "text": "8192", "scope": {"concept": "sqlite max default page size", "section": "compile time limits", "unit": "bytes", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 190, 1], "text": "4294967294", "scope": {"concept": "sqlite max page count", "section": "compile time limits", "unit": "pages", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 198, 1], "text": "50000", "scope": {"concept": "sqlite max like pattern length", "section": "compile time limits", "unit": "bytes", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}},
+    {"address": [1, 209, 1], "text": "1000", "scope": {"concept": "sqlite max trigger depth", "section": "compile time limits", "unit": "levels", "entity": "sqlite", "period": "3.46.0", "value_kind": "value"}}
+  ]
+}

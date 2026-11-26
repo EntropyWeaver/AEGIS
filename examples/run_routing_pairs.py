@@ -3,12 +3,13 @@
 import argparse
 import hashlib
 import json
+from collections.abc import Iterator
 from dataclasses import asdict
 from pathlib import Path
 
 from aegis.bge import BGEEncoder
-from aegis.evidence import QuerySpec
-from aegis.retrieval import RetrievalIndex, SearchConfig
+from aegis.evidence import DocumentSnapshot, QuerySpec
+from aegis.retrieval import Encoder, RetrievalIndex, SearchConfig
 from aegis.routing import Resources
 from aegis.workflow import Request, SystemMode, Workflow
 from examples.run_lookup import DEMO_POLICY, FIXTURES, load_snapshot, parse_scope
@@ -29,26 +30,39 @@ def main() -> None:
     config = SearchConfig(seed_k=args.seed_k)
     if not config.seed_k < args.expanded_seed_k <= config.candidate_k:
         parser.error("Expected seed-k < expanded-seed-k <= candidate-k")
-    snapshot = load_snapshot(args.document)
-    raw = args.queries.read_bytes()
-    queries = json.loads(raw)
+    encoder = BGEEncoder(local_files_only=args.offline_encoder) if args.encoder == "bge" else FixtureEncoder()
+    for row in routing_records(
+        load_snapshot(args.document), args.queries.read_bytes(), encoder, config, args.expanded_seed_k,
+        expansion=args.expansion, comparators=args.comparators,
+    ):
+        print(json.dumps(row))
+
+
+def routing_records(
+    snapshot: DocumentSnapshot, raw_queries: bytes, encoder: Encoder,
+    config: SearchConfig, expanded_seed_k: int, *,
+    expansion: bool = False, comparators: bool = False, observe_read: bool = False,
+) -> Iterator[dict]:
+    queries = json.loads(raw_queries)
     case_ids = [case["id"] for case in queries["cases"]]
     if not case_ids or len(case_ids) != len(set(case_ids)):
-        parser.error("Expected nonempty unique query IDs")
-    encoder = BGEEncoder(local_files_only=args.offline_encoder) if args.encoder == "bge" else FixtureEncoder()
+        raise ValueError("Expected nonempty unique query IDs")
     index = RetrievalIndex(snapshot, encoder, config=config)
     workflow = Workflow(index, DEMO_POLICY, planner=fixture_planner)
-    comparators = [SystemMode.READ, SystemMode.AGENTIC_RAG] if args.comparators else []
-    print(json.dumps({
+    modes = [SystemMode.READ, SystemMode.AGENTIC_RAG] if comparators else []
+    yield {
         "type": "manifest",
-        "schema": "aegis-expansion-v1" if args.expansion else "aegis-routing-pairs-v1",
+        "schema": "aegis-expansion-v1" if expansion else "aegis-routing-pairs-v1",
         "document_id": snapshot.document_id, "snapshot_sha256": snapshot.sha256,
-        "queries_sha256": hashlib.sha256(raw).hexdigest(), "cases": case_ids,
-        "config": asdict(config), "expanded_seed_k": args.expanded_seed_k,
-        "encoder": index.tokenizer_id, "planner": "fixture-v1", "comparators": comparators,
-        "expansion_policy": "recoverable-gap-v1" if args.expansion else None,
+        "queries_sha256": hashlib.sha256(raw_queries).hexdigest(), "cases": case_ids,
+        "config": asdict(config), "expanded_seed_k": expanded_seed_k,
+        "encoder": index.tokenizer_id, "planner": "fixture-v1", "comparators": modes,
+        "expansion_policy": "recoverable-gap-v1" if expansion else None,
         "policy": asdict(DEMO_POLICY), "budget": asdict(WORKFLOW_BUDGET),
-    }))
+        "agent_limits": asdict(workflow.limits),
+        "index_ms": {"fragments": index.fragment_build_ms, "bm25": index.bm25_build_ms,
+                     "dense": index.bge_build_ms},
+    }
     for case in queries["cases"]:
         spec = QuerySpec(parse_scope(queries["query_defaults"] | case["scope"]))
         budget = Resources(*case["budget"]) if "budget" in case else WORKFLOW_BUDGET
@@ -62,9 +76,11 @@ def main() -> None:
                 row.pop("hybrid")
             return row
 
-        if args.expansion:
-            result = workflow.compare_expansion(request, expanded_seed_k=args.expanded_seed_k)
-            print(json.dumps({
+        if expansion:
+            result = workflow.compare_expansion(
+                request, expanded_seed_k=expanded_seed_k, observe_read=observe_read,
+            )
+            row = {
                 "type": "expansion", "id": case["id"], "budget": asdict(budget),
                 "narrow": describe(result.narrow, SystemMode.HYBRID, include_hybrid=True),
                 "wide_fixed": describe(result.wide_fixed, SystemMode.HYBRID, include_hybrid=True),
@@ -74,13 +90,20 @@ def main() -> None:
                 "expanded": result.expanded,
                 "comparators": {
                     mode: describe(workflow.run(Request(case["text"], spec, mode, budget)), mode)
-                    for mode in comparators
+                    for mode in modes
                 },
-            }))
+            }
+            if observe_read:
+                row.update(
+                    observed_narrow_read=describe(result.observed_narrow_read, SystemMode.AEGIS),
+                    read_unobserved=result.read_unobserved,
+                    narrow_route="read" if result.narrow_read is not result.narrow else "hybrid",
+                )
+            yield row
             continue
 
-        pair = workflow.compare(request, expanded_seed_k=args.expanded_seed_k)
-        print(json.dumps({
+        pair = workflow.compare(request, expanded_seed_k=expanded_seed_k)
+        yield {
             "type": "pair", "id": case["id"], "budget": asdict(budget),
             "hybrid": describe(pair.hybrid, SystemMode.HYBRID, include_hybrid=True),
             "expanded": describe(pair.expanded, SystemMode.HYBRID, include_hybrid=True),
@@ -90,9 +113,9 @@ def main() -> None:
             "adaptive_route": "read" if pair.adaptive is pair.with_read else "hybrid",
             "comparators": {
                 mode: describe(workflow.run(Request(case["text"], spec, mode, budget)), mode)
-                for mode in comparators
+                for mode in modes
             },
-        }))
+        }
 
 
 if __name__ == "__main__":

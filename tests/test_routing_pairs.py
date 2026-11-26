@@ -52,6 +52,20 @@ class RoutingPairsTests(unittest.TestCase):
         self.assertIsNone(pair.with_read)
         self.assertEqual(pair.read_unobserved, "insufficient_diagnostic_budget")
 
+    def test_expansion_diagnostic_observes_hidden_conflict_without_changing_pass(self):
+        queries = json.loads((FIXTURES / "routing_pairs_queries.json").read_bytes())
+        case = next(case for case in queries["cases"] if case["id"] == "hidden-conflict")
+        spec = QuerySpec(parse_scope(queries["query_defaults"] | case["scope"]))
+        request = replace(self.request, question=case["text"], spec=spec)
+        with patch.object(self.index, "search", wraps=self.index.search) as search:
+            result = self.workflow.compare_expansion(request, observe_read=True)
+        self.assertEqual(search.call_count, 1)
+        self.assertIs(result.narrow_read, result.narrow)
+        self.assertIs(result.expand_read, result.narrow)
+        self.assertEqual(result.expand_read.answer.outcome, "answer")
+        self.assertEqual(result.observed_narrow_read.answer.reason, "conflicting_evidence")
+        self.assertIs(result.observed_narrow_read.initial_verification, result.narrow.initial_verification)
+
     def test_cli_evaluates_observed_misses_and_preserves_conflicts(self):
         stream = io.StringIO()
         with patch("sys.argv", ["run_routing_pairs", "--comparators"]), redirect_stdout(stream):

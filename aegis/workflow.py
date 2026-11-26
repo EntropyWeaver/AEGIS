@@ -83,6 +83,8 @@ class ExpansionRun:
     expand_local: Run
     expand_read: Run
     expanded: bool
+    observed_narrow_read: Run | None = None
+    read_unobserved: str | None = None
 
 
 @dataclass(frozen=True)
@@ -336,39 +338,38 @@ class Workflow:
         if not self.index.config.seed_k < expanded_seed_k <= self.index.config.candidate_k:
             raise ValueError("Expected seed_k < expanded_seed_k <= candidate_k")
 
-    def compare(self, request: Request, *, expanded_seed_k: int = 16) -> PairedRun:
-        """Observe both continuations from one hybrid search and one initial gate."""
-        self._require_comparison(expanded_seed_k)
-        base = replace(request, mode=SystemMode.HYBRID)
-        hybrid = self.run(base)
+    def _observe_narrow_read(self, request: Request, hybrid: Run) -> tuple[Run | None, str | None]:
         initial = hybrid.initial_verification
         prefix_ns = hybrid.initial_elapsed_ns
         if initial is None or prefix_ns is None:
             raise RuntimeError("Hybrid run omitted its initial verification")
         if hybrid.hybrid is None:
             reason = "clarification" if initial.decision.route is Route.CLARIFY else "no_hybrid_trace"
-            return PairedRun(hybrid, None, None, reason, hybrid)
+            return None, reason
 
         remaining_ns = request.budget.milliseconds * 1_000_000 - prefix_ns
         reserve = self.policy.generate_and_validate
         min_time_ns = (reserve.milliseconds + self.limits.verification_ms) * 1_000_000
-        reason = None
         if EvidenceReason.INVALID_PROVENANCE in initial.gate.reasons:
-            reason = "invalid_provenance"
-        elif (remaining_ns <= min_time_ns or not request.budget.covers(reserve)
+            return None, "invalid_provenance"
+        if (remaining_ns <= min_time_ns or not request.budget.covers(reserve)
                 or self.policy.read_and_reverify.milliseconds <= self.limits.verification_ms):
-            reason = "insufficient_diagnostic_budget"
+            return None, "insufficient_diagnostic_budget"
+        return self._read_from(request, hybrid), None
 
-        with_read = None
-        if reason is None:
-            # The branch clock includes the measured common prefix, but not diagnostic work
-            # done between branches. The original gate and decision stay frozen.
-            with_read = self._read_from(base, hybrid)
-
+    def compare(self, request: Request, *, expanded_seed_k: int = 16) -> PairedRun:
+        """Observe both continuations from one hybrid search and one initial gate."""
+        self._require_comparison(expanded_seed_k)
+        base = replace(request, mode=SystemMode.HYBRID)
+        hybrid = self.run(base)
+        with_read, reason = self._observe_narrow_read(base, hybrid)
+        if hybrid.hybrid is None:
+            return PairedRun(hybrid, None, None, reason, hybrid)
+        assert hybrid.initial_verification is not None
         expanded_trace = self.index.repack_hybrid(hybrid.hybrid, expanded_seed_k)
         expanded = self._wide_gate(base, expanded_trace)
         adaptive = hybrid
-        if initial.decision.route is Route.READ:
+        if hybrid.initial_verification.decision.route is Route.READ:
             if with_read is None:
                 adaptive = replace(
                     hybrid, answer=Answer(Outcome.ABSTAIN, "agent_budget_unavailable"),
@@ -377,10 +378,21 @@ class Workflow:
                 adaptive = with_read
         return PairedRun(hybrid, expanded, with_read, reason, adaptive)
 
-    def compare_expansion(self, request: Request, *, expanded_seed_k: int = 16) -> ExpansionRun:
-        """Compare policies on one ranking, with no forced diagnostic READ."""
+    def compare_expansion(
+        self, request: Request, *, expanded_seed_k: int = 16, observe_read: bool = False,
+    ) -> ExpansionRun:
+        """Compare policies on one ranking and optionally observe narrow READ after the arms."""
         self._require_comparison(expanded_seed_k)
         base = replace(request, mode=SystemMode.HYBRID)
+        result = self._compare_expansion(base, expanded_seed_k)
+        if not observe_read:
+            return result
+        if result.narrow_read is not result.narrow:
+            return replace(result, observed_narrow_read=result.narrow_read)
+        observed, reason = self._observe_narrow_read(base, result.narrow)
+        return replace(result, observed_narrow_read=observed, read_unobserved=reason)
+
+    def _compare_expansion(self, base: Request, expanded_seed_k: int) -> ExpansionRun:
         narrow = self.run(base)
         initial = narrow.initial_verification
         if narrow.hybrid is None or initial is None:
