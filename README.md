@@ -1,0 +1,3 @@
+# AEGIS
+
+Recuperación documental adaptativa.
