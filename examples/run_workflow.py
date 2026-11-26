@@ -13,7 +13,7 @@ from aegis.evidence import QuerySpec
 from aegis.navigation import DenseSearch, Finish, Grep, Outline, PlannerReply, PlannerRequest, ReadRange
 from aegis.retrieval import RetrievalIndex, SearchConfig
 from aegis.routing import Resources
-from aegis.workflow import Request, SystemMode, Workflow
+from aegis.workflow import Request, Run, SystemMode, Workflow
 from examples.run_lookup import DEMO_BUDGET, DEMO_POLICY, FIXTURES, describe_step, load_snapshot, parse_scope
 
 
@@ -75,6 +75,32 @@ def fixture_planner(request: PlannerRequest) -> PlannerReply:
     return PlannerReply(action, tokens=0, usd_micros=0)
 
 
+def describe_run(case_id: str, request: Request, run: Run) -> dict:
+    plan, agent = run.answer.plan, run.agent
+    fact = None if plan is None else {
+        "value": str(plan.value), "unit": plan.scope.unit,
+        "citations": [asdict(citation) for citation in plan.citations],
+    }
+    navigation = None if agent is None else {
+        **asdict(agent),
+        "history": [
+            {"tool": item.call.name, "arguments": asdict(item.call),
+             "result": asdict(item.result), "elapsed_ms": item.elapsed_ms}
+            for item in agent.history
+        ],
+    }
+    return {
+        "type": "lookup", "id": case_id, "mode": request.mode, "question": request.question,
+        "scope": asdict(request.spec.scope), "outcome": run.answer.outcome,
+        "reason": run.answer.reason, "fact": fact, "elapsed_ms": run.elapsed_ms,
+        "initial_verification": describe_step(run.initial_verification) if run.initial_verification else None,
+        "final_verification": describe_step(run.final_verification) if run.final_verification else None,
+        "hybrid": asdict(run.hybrid) if run.hybrid else None, "navigation": navigation,
+        "evidence": [asdict(span) for span in run.evidence],
+        "events": [asdict(event) for event in run.events],
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--mode", choices=[*SystemMode, "all"], default="all")
@@ -104,32 +130,8 @@ def main() -> None:
     for case in queries["cases"]:
         spec = QuerySpec(parse_scope(queries["query_defaults"] | case["scope"]))
         for mode in modes:
-            run = workflow.run(Request(case["text"], spec, mode, WORKFLOW_BUDGET))
-            plan, agent = run.answer.plan, run.agent
-            fact = None if plan is None else {
-                "value": str(plan.value), "unit": plan.scope.unit,
-                "citations": [asdict(citation) for citation in plan.citations],
-            }
-            navigation = None if agent is None else {
-                **asdict(agent),
-                "history": [
-                    {"tool": item.call.name, "arguments": asdict(item.call),
-                     "result": asdict(item.result), "elapsed_ms": item.elapsed_ms}
-                    for item in agent.history
-                ],
-            }
-            print(json.dumps({
-                "type": "lookup", "id": case["id"], "mode": mode, "question": case["text"],
-                "scope": asdict(spec.scope), "outcome": run.answer.outcome,
-                "reason": run.answer.reason, "fact": fact, "elapsed_ms": run.elapsed_ms,
-                "initial_verification": (
-                    describe_step(run.initial_verification) if run.initial_verification else None
-                ),
-                "final_verification": describe_step(run.final_verification) if run.final_verification else None,
-                "hybrid": asdict(run.hybrid) if run.hybrid else None, "navigation": navigation,
-                "evidence": [asdict(span) for span in run.evidence],
-                "events": [asdict(event) for event in run.events],
-            }))
+            request = Request(case["text"], spec, mode, WORKFLOW_BUDGET)
+            print(json.dumps(describe_run(case["id"], request, workflow.run(request))))
 
 
 if __name__ == "__main__":

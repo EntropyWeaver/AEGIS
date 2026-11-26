@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from enum import StrEnum
 from typing import ClassVar, Protocol
 
+from aegis.billing import BudgetDenied
 from aegis.evidence import CellAddress, EvidenceSpan, LookupScope, QuerySpec
 from aegis.retrieval import RetrievalIndex, SearchMode, render_fragment
 from aegis.routing import Resources
@@ -43,8 +44,13 @@ class Finish:
     name: ClassVar[str] = "finish"
 
 
+@dataclass(frozen=True)
+class InvalidAction:
+    name: ClassVar[str] = "invalid_action"
+
+
 type Tool = Outline | Grep | ReadRange | DenseSearch
-type Action = Tool | Finish
+type Action = Tool | Finish | InvalidAction
 
 
 @dataclass(frozen=True)
@@ -165,12 +171,21 @@ class NavigationTools:
         if isinstance(call, ReadRange):
             if call.page < 1 or not 1 <= call.start_line <= call.end_line:
                 raise ValueError("Invalid page or line range")
-            return Observation(citations=tuple(
-                self.index.snapshot.cite(cell.address) for cell in self.cells
+            cells = tuple(
+                cell for cell in self.cells
                 if cell.address.page == call.page and call.start_line <= cell.address.line <= call.end_line
-            ))
+            )
+            return Observation(
+                locations=tuple(Locator(cell.address, cell.scope) for cell in cells),
+                citations=tuple(self.index.snapshot.cite(cell.address) for cell in cells),
+            )
         trace = self.index.search(call.query, SearchMode.BGE, entity=self.entity)
-        return Observation(citations=trace.citations)
+        locations = tuple(
+            Locator(cell.address, cell.scope)
+            for span in trace.citations
+            if (cell := self.index.snapshot.resolve(span)) is not None
+        )
+        return Observation(locations=locations, citations=trace.citations)
 
 
 def run_agent(
@@ -209,6 +224,8 @@ def run_agent(
         model_calls += 1
         try:
             reply = planner(PlannerRequest(question, spec, unresolved, names, tuple(history), remaining))
+        except BudgetDenied:
+            return stop(AgentStop.RESOURCE_LIMIT)
         except TimeoutError:
             return stop(AgentStop.DEADLINE, complete_usage=False)
         except Exception:

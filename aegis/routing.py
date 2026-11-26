@@ -22,11 +22,13 @@ class RouteReason(StrEnum):
     RECOVERABLE_EVIDENCE_GAP = "recoverable_evidence_gap"
     UNRESOLVED_EVIDENCE = "unresolved_evidence"
     READ_EXHAUSTED = "read_exhausted"
+    NAVIGATION_EXHAUSTED = "navigation_exhausted"
 
 
 class LookupStage(StrEnum):
     INITIAL = "initial"
     AFTER_READ = "after_read"
+    AFTER_NAVIGATION = "after_navigation"
 
 
 @dataclass(frozen=True)
@@ -98,6 +100,8 @@ def choose_route(
         return RouteDecision(Route.GENERATE, RouteReason.EVIDENCE_VERIFIED, policy.version)
     if stage is LookupStage.AFTER_READ:
         return RouteDecision(Route.ABSTAIN, RouteReason.READ_EXHAUSTED, policy.version)
+    if stage is LookupStage.AFTER_NAVIGATION:
+        return RouteDecision(Route.ABSTAIN, RouteReason.NAVIGATION_EXHAUSTED, policy.version)
     if not _RECOVERABLE_REASONS.issuperset(gate.reasons):
         return RouteDecision(Route.ABSTAIN, RouteReason.UNRESOLVED_EVIDENCE, policy.version)
     if not budget.covers(policy.read_and_reverify + policy.generate_and_validate):

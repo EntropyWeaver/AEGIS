@@ -1,0 +1,14 @@
+{
+  "oct25-receipts": {"outcome": "answer", "value": "326770236058.10", "unit": "usd", "tolerance": "0", "citations": [[1, 2, 1]]},
+  "oct26-receipts": {"outcome": "answer", "value": "404371348973.70", "unit": "usd", "tolerance": "0", "citations": [[1, 16, 1]]},
+  "nov26-outlays": {"outcome": "answer", "value": "509278895279.90", "unit": "usd", "tolerance": "0", "citations": [[1, 17, 2]]},
+  "dec25-outlays": {"outcome": "answer", "value": "541146327504.76", "unit": "usd", "tolerance": "0", "citations": [[1, 4, 2]]},
+  "april-surplus": {"outcome": "answer", "value": "-258399949114.96", "unit": "usd", "tolerance": "0", "citations": [[1, 8, 3]]},
+  "sept-deficit": {"outcome": "answer", "value": "-197937721277.68", "unit": "usd", "tolerance": "0", "citations": [[1, 13, 3]]},
+  "ytd25-total": {"outcome": "answer", "value": "5234616472030.91", "unit": "usd", "tolerance": "0", "citations": [[1, 14, 1]]},
+  "ytd26-outlays": {"outcome": "answer", "value": "1827133546184.93", "unit": "usd", "tolerance": "0", "citations": [[1, 19, 2]]},
+  "missing-january-26": {"outcome": "abstain"},
+  "missing-interest": {"outcome": "abstain"},
+  "ambiguous-october": {"outcome": "clarify"},
+  "ambiguous-measure": {"outcome": "clarify"}
+}

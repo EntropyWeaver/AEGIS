@@ -158,3 +158,12 @@ class WorkflowTests(unittest.TestCase):
         blocked = self.workflow(wrong_tool).run(Request(RESCUE_QUERY, SPEC, SystemMode.AGENTIC_RAG, BUDGET))
         self.assertEqual(blocked.agent.stop, AgentStop.INVALID_TOOL)
         self.assertEqual(blocked.agent.tool_calls, 0)
+
+    def test_standalone_read_without_evidence_does_not_report_a_new_read_budget_failure(self):
+        def abandon(_):
+            return PlannerReply(Finish(()), tokens=30, usd_micros=12)
+
+        run = self.workflow(abandon).run(Request(RESCUE_QUERY, SPEC, SystemMode.READ, BUDGET))
+        self.assertEqual(run.answer.outcome, Outcome.ABSTAIN)
+        self.assertEqual(run.answer.reason, "navigation_exhausted")
+        self.assertIsNone(run.final_verification)

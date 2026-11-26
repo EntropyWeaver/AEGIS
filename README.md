@@ -161,5 +161,40 @@ de nuevo. El caso con la unidad sin resolver sigue en abstención.
 Para probar la orquestación con el encoder real, instala también el extra
 `bge` y ejecuta `python -m examples.run_workflow --encoder bge`. Puedes
 añadir `--offline` con los pesos en caché. Las etiquetas de la demo por
-defecto comprueban las rutas con el encoder de prueba. La comparación de
-calidad, latencia y coste con un planificador real corresponde a la fase 4.
+defecto comprueban las rutas con el encoder de prueba.
+
+## Piloto con ChatOpenAI
+
+El planificador opcional usa la Responses API con la revisión
+`gpt-5.4-mini-2026-03-17`. El verificador publica el valor, la unidad y las
+citas del plan. El piloto mide recuperación y planificación con un modelo real.
+
+```text
+python -m pip install -e ".[openai,bge]"
+mkdir runs
+python -m examples.run_pilot --ledger runs/pilot.sqlite --output runs/smoke.jsonl --smoke
+python -m examples.run_pilot --ledger runs/pilot.sqlite --output runs/pilot.jsonl
+python -m examples.evaluate_pilot runs/pilot.jsonl
+```
+
+Configura `OPENAI_API_KEY` en el entorno antes de ejecutar. `--dry-run` imprime
+el manifiesto sin cargar el encoder ni llamar a la API. `--offline-encoder`
+usa solo los pesos BGE en caché. Mantén el mismo archivo SQLite para la prueba
+inicial y el piloto. Si una ejecución se interrumpe, conserva sus trazas y el
+libro de gasto antes de decidir si repetir una consulta.
+
+Cada llamada cuenta el cuerpo efectivo, incluidas herramientas e historial.
+El runner reserva el coste de la entrada a tarifa sin caché y el de la
+salida máxima. Los límites son 1.800 tokens de entrada, 256 de salida y
+0,50 USD globales. Cuando llega el uso, reconcilia la reserva con una
+estimación a partir de tarifas estándar y tokens reportados. Los resultados
+inciertos conservan su reserva antes de admitir más llamadas. La traza incluye
+el recuento, uso, latencia por etapa, modelo y estado de cada intento.
+
+El piloto usa una instantánea de la tabla 1 del Monthly Treasury Statement
+del Tesoro de EE. UU., edición del 31 de diciembre de 2025. El archivo
+`treasury_pilot_report.json` incluye la URL, la huella del payload y la
+correspondencia de coordenadas. La evaluación usa un único conjunto de
+referencias para los cuatro modos y carga esas referencias tras la ejecución.
+
+[Resultados del piloto del 26 de noviembre de 2026](docs/pilot-2026-11-26.md)

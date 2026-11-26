@@ -12,6 +12,7 @@ dependencies = []
 [project.optional-dependencies]
 bge = ["sentence-transformers==5.1.2", "transformers==4.57.1"]
 graph = ["langgraph==1.2.0"]
+openai = ["langgraph==1.2.0", "langchain-openai==1.8.5", "openai==2.45.0", "httpx[socks]==0.28.1"]
 
 [tool.setuptools.packages.find]
 include = ["aegis", "aegis.*"]

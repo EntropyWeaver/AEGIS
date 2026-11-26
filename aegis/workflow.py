@@ -182,7 +182,11 @@ def _verify(state: _State, runtime: Runtime[_Context]) -> _State:
     request = state["request"]
     start = context.clock()
     after_read = "initial_verification" in state
-    stage = LookupStage.AFTER_READ if after_read else LookupStage.INITIAL
+    stage = LookupStage.INITIAL
+    if after_read:
+        stage = LookupStage.AFTER_READ
+    elif "agent" in state:
+        stage = LookupStage.AFTER_NAVIGATION
     result = evaluate_lookup(
         request.spec, context.index.snapshot, state.get("evidence", ()),
         _remaining(state, context), context.policy, stage=stage,

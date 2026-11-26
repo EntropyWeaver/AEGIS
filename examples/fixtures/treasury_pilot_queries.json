@@ -1,0 +1,21 @@
+{
+  "query_defaults": {
+    "entity": "us government",
+    "section": "table 1",
+    "unit": "usd"
+  },
+  "cases": [
+    {"id": "oct25-receipts", "text": "What were US government receipts in October FY 2025, in USD, per table 1?", "scope": {"concept": "receipts", "period": "october fy 2025", "value_kind": "value"}},
+    {"id": "oct26-receipts", "text": "How much money came in to the federal government in October of fiscal year 2026?", "scope": {"concept": "receipts", "period": "october fy 2026", "value_kind": "value"}},
+    {"id": "nov26-outlays", "text": "According to table 1, how much did the US government pay out in November FY 2026?", "scope": {"concept": "outlays", "period": "november fy 2026", "value_kind": "value"}},
+    {"id": "dec25-outlays", "text": "What was the FY 2025 December federal outlay figure, in dollars?", "scope": {"concept": "outlays", "period": "december fy 2025", "value_kind": "value"}},
+    {"id": "april-surplus", "text": "What is the signed deficit or surplus figure for April FY 2025?", "scope": {"concept": "deficit or surplus", "period": "april fy 2025", "value_kind": "value"}},
+    {"id": "sept-deficit", "text": "What does table 1 say for the signed budget deficit or surplus for September FY 2025?", "scope": {"concept": "deficit or surplus", "period": "september fy 2025", "value_kind": "value"}},
+    {"id": "ytd25-total", "text": "What were total receipts for the whole FY 2025 year to date row?", "scope": {"concept": "receipts", "period": "year-to-date fy 2025", "value_kind": "total"}},
+    {"id": "ytd26-outlays", "text": "As of this report, how much had the federal government spent so far in FY 2026?", "scope": {"concept": "outlays", "period": "year-to-date fy 2026", "value_kind": "total"}},
+    {"id": "missing-january-26", "text": "What were receipts in January FY 2026 according to this December edition?", "scope": {"concept": "receipts", "period": "january fy 2026", "value_kind": "value"}},
+    {"id": "missing-interest", "text": "What were November FY 2026 federal interest outlays in table 1?", "scope": {"concept": "interest outlays", "period": "november fy 2026", "value_kind": "value"}},
+    {"id": "ambiguous-october", "text": "What were the October federal government receipts?", "scope": {"concept": "receipts", "period": null, "value_kind": "value"}},
+    {"id": "ambiguous-measure", "text": "What was the number for November FY 2026?", "scope": {"concept": null, "period": "november fy 2026", "value_kind": "value"}}
+  ]
+}
