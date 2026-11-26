@@ -198,3 +198,45 @@ correspondencia de coordenadas. La evaluación usa un único conjunto de
 referencias para los cuatro modos y carga esas referencias tras la ejecución.
 
 [Resultados del piloto del 26 de noviembre de 2026](docs/pilot-2026-11-26.md)
+
+## Diagnóstico pareado del enrutador
+
+```text
+python -m pip install -e ".[graph]"
+python -m examples.run_routing_pairs --comparators | python -m examples.evaluate_routing_pairs
+```
+
+La fase 5.1 recupera un ranking híbrido por consulta. Compara la salida
+híbrida con una continuación que abre READ sobre las mismas citas y conserva
+el veredicto inicial. También observa la política de AEGIS y un control que
+empaqueta hasta 16 candidatos del mismo ranking con el mismo límite de
+contexto. `--comparators` añade READ autónomo y RAG agéntico como ejecuciones
+separadas. El runner usa un planificador simulado y el evaluador consulta las
+referencias en un proceso aparte.
+
+Las rutas sin observación llevan un motivo y quedan fuera del cálculo de
+oportunidades perdidas y arrepentimiento. El diagnóstico puede intentar READ
+con el presupuesto restante aunque la política no autorice su reserva
+completa. En ese caso registra el rescate posible como oportunidad bloqueada
+por presupuesto. El arrepentimiento de calidad compara la corrección de
+AEGIS con la mejor de las dos continuaciones observadas. Coste y latencia se
+reportan aparte. Las latencias del diagnóstico llevan el prefijo compartido
+y describen la ejecución local con planificador simulado.
+
+La demo usa una semilla para provocar casos de rescate, abstención y conflicto.
+Uno de los casos muestra un conflicto que permanece oculto con una sola
+cita. El paquete ampliado y READ encuentran los dos valores incompatibles.
+
+Para repetir la regresión del Tesoro con BGE real, instala el extra `bge` y
+ejecuta desde la raíz:
+
+```text
+python -m examples.run_routing_pairs --encoder bge --seed-k 8 --expanded-seed-k 16 --document examples/fixtures/treasury_pilot_report.json --queries examples/fixtures/treasury_pilot_queries.json > pairs.jsonl
+python -m examples.evaluate_routing_pairs pairs.jsonl --gold examples/fixtures/treasury_pilot_gold.json
+```
+
+En esa regresión, la cita de `oct26-receipts` quedó novena. El control de 16
+recuperó el mismo importe que READ sin abrir el planificador. En las diez
+consultas que llegaron a recuperación, el híbrido de ocho acertó nueve y el
+control de 16 acertó diez. Las dos aclaraciones se resolvieron antes de
+recuperar. El documento forma parte del conjunto de regresión.

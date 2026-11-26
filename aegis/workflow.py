@@ -2,7 +2,7 @@
 
 import operator
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from enum import StrEnum
 from time import perf_counter_ns
 from typing import Annotated, Literal, TypedDict
@@ -63,6 +63,16 @@ class Run:
     agent: AgentRun | None
     events: tuple[Event, ...]
     elapsed_ms: float
+    initial_elapsed_ns: int | None = None
+
+
+@dataclass(frozen=True)
+class PairedRun:
+    hybrid: Run
+    expanded: Run | None
+    with_read: Run | None
+    read_unobserved: str | None
+    adaptive: Run
 
 
 @dataclass(frozen=True)
@@ -82,6 +92,7 @@ class _State(TypedDict, total=False):
     retrieval_error: str
     evidence: tuple[EvidenceSpan, ...]
     initial_verification: LookupResult
+    initial_elapsed_ns: int
     final_verification: LookupResult
     answer: Answer
     events: Annotated[tuple[Event, ...], operator.add]
@@ -103,8 +114,12 @@ def _remaining(state: _State, context: _Context) -> Resources:
     )
 
 
-def _entry(state: _State) -> Literal["verify", "retrieve_hybrid", "navigate"]:
+def _entry(state: _State) -> Literal["verify", "retrieve_hybrid", "navigate", "read_more"]:
     request = state["request"]
+    if "initial_verification" in state:
+        return "read_more"
+    if "hybrid" in state:
+        return "verify"
     if request.spec.scope.missing_fields():
         return "verify"
     if request.mode in (SystemMode.HYBRID, SystemMode.AEGIS):
@@ -192,11 +207,14 @@ def _verify(state: _State, runtime: Runtime[_Context]) -> _State:
         _remaining(state, context), context.policy, stage=stage,
     )
     field = "final_verification" if after_read else "initial_verification"
-    return {
+    update = {
         field: result,
         "events": (Event("reverify" if after_read else "verify", _elapsed_ms(context, start),
                          result.decision.route),),
     }
+    if not after_read:
+        update["initial_elapsed_ns"] = context.clock() - context.started_ns
+    return update
 
 
 def _after_verify(state: _State) -> Literal["read_more", "finish"]:
@@ -267,11 +285,69 @@ class Workflow:
         self._graph = graph.compile()
 
     def run(self, request: Request) -> Run:
-        start = self.clock()
-        context = _Context(self.index, self.planner, self.policy, self.limits, self.clock, start)
-        state = self._graph.invoke({"request": request}, context=context)
+        return self._invoke({"request": request}, self.clock())
+
+    def _invoke(self, state: _State, started_ns: int) -> Run:
+        context = _Context(self.index, self.planner, self.policy, self.limits, self.clock, started_ns)
+        state = self._graph.invoke(state, context=context)
         return Run(
             state["answer"], state.get("initial_verification"), state.get("final_verification"),
             state.get("evidence", ()), state.get("hybrid"), state.get("agent"),
-            state["events"], _elapsed_ms(context, start),
+            state["events"], _elapsed_ms(context, started_ns), state.get("initial_elapsed_ns"),
         )
+
+    def compare(self, request: Request, *, expanded_seed_k: int = 16) -> PairedRun:
+        """Observe both continuations from one hybrid search and one initial gate."""
+        if self.planner is None:
+            raise ValueError("A paired diagnostic requires a planner")
+        if not self.index.config.seed_k < expanded_seed_k <= self.index.config.candidate_k:
+            raise ValueError("Expected seed_k < expanded_seed_k <= candidate_k")
+        base = replace(request, mode=SystemMode.HYBRID)
+        hybrid = self.run(base)
+        initial = hybrid.initial_verification
+        prefix_ns = hybrid.initial_elapsed_ns
+        if initial is None or prefix_ns is None:
+            raise RuntimeError("Hybrid run omitted its initial verification")
+        if hybrid.hybrid is None:
+            reason = "clarification" if initial.decision.route is Route.CLARIFY else "no_hybrid_trace"
+            return PairedRun(hybrid, None, None, reason, hybrid)
+
+        remaining_ns = request.budget.milliseconds * 1_000_000 - prefix_ns
+        reserve = self.policy.generate_and_validate
+        min_time_ns = (reserve.milliseconds + self.limits.verification_ms) * 1_000_000
+        reason = None
+        if EvidenceReason.INVALID_PROVENANCE in initial.gate.reasons:
+            reason = "invalid_provenance"
+        elif (remaining_ns <= min_time_ns or not request.budget.covers(reserve)
+                or self.policy.read_and_reverify.milliseconds <= self.limits.verification_ms):
+            reason = "insufficient_diagnostic_budget"
+
+        with_read = None
+        if reason is None:
+            # The branch clock includes the measured common prefix, but not diagnostic work
+            # done between branches. The original gate and decision stay frozen.
+            with_read = self._invoke({
+                "request": replace(request, mode=SystemMode.AEGIS),
+                "hybrid": hybrid.hybrid,
+                "evidence": hybrid.evidence,
+                "initial_verification": initial,
+                "initial_elapsed_ns": prefix_ns,
+                "events": hybrid.events[:-1],
+            }, self.clock() - prefix_ns)
+
+        expanded_trace = self.index.repack_hybrid(hybrid.hybrid, expanded_seed_k)
+        expanded = self._invoke({
+            "request": base,
+            "hybrid": expanded_trace,
+            "evidence": expanded_trace.citations,
+            "events": (Event("hybrid_repack", expanded_trace.retrieval_ms),),
+        }, self.clock() - round(expanded_trace.retrieval_ms * 1_000_000))
+        adaptive = hybrid
+        if initial.decision.route is Route.READ:
+            if with_read is None:
+                adaptive = replace(
+                    hybrid, answer=Answer(Outcome.ABSTAIN, "agent_budget_unavailable"),
+                )
+            else:
+                adaptive = with_read
+        return PairedRun(hybrid, expanded, with_read, reason, adaptive)

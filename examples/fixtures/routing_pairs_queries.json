@@ -1,0 +1,18 @@
+{
+  "query_defaults": {
+    "entity": "river county",
+    "period": "2024-25",
+    "section": "statement-3",
+    "unit": "thousand pounds",
+    "value_kind": "total"
+  },
+  "cases": [
+    {"id": "direct", "text": "River County statement-3 total revenue 2024-25 in thousand pounds", "scope": {"concept": "revenue"}},
+    {"id": "rescue", "text": "River County statement-3 revenue subtotal 2024-25 in thousand pounds", "scope": {"concept": "revenue"}},
+    {"id": "unresolved-unit", "text": "River County statement-3 total interest 2024-25 in thousand pounds", "scope": {"concept": "interest"}},
+    {"id": "clarify", "text": "What were the overall receipts?", "scope": {"concept": "revenue", "section": null}},
+    {"id": "budget-limited-rescue", "text": "River County statement-3 revenue subtotal 2024-25 in thousand pounds", "scope": {"concept": "revenue"}, "budget": [5000, 3000, 3000]},
+    {"id": "conflict", "text": "River County statement-3 borrowing subtotal 2024-25 in thousand pounds", "scope": {"concept": "borrowing"}},
+    {"id": "hidden-conflict", "text": "River County statement-3 total borrowing 2024-25 in thousand pounds", "scope": {"concept": "borrowing"}}
+  ]
+}

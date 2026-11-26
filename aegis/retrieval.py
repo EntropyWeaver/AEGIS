@@ -5,7 +5,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from collections.abc import Sequence
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from enum import StrEnum
 from math import isfinite, log1p, sqrt, sumprod
 from time import perf_counter_ns
@@ -245,6 +245,22 @@ class RetrievalIndex:
             total = count
             citations.append(self.snapshot.cite(address))
         return tuple(citations), tuple(skipped), total
+
+    def repack_hybrid(self, trace: SearchTrace, seed_k: int) -> SearchTrace:
+        """Change the packet cutoff of a ranking produced by this index."""
+        if not 1 <= seed_k <= self.config.candidate_k:
+            raise ValueError("Expected 1 <= seed_k <= candidate_k")
+        if trace.fusion_ms is None or trace.packing_ms is None:
+            raise ValueError("Expected a completed hybrid search")
+        start = perf_counter_ns()
+        seeds = tuple(hit.address for hit in trace.fused[:seed_k])
+        citations, skipped, count = self._pack(seeds)
+        elapsed = _elapsed_ms(start)
+        return replace(
+            trace, seeds=seeds, citations=citations, packet_exclusions=skipped,
+            packet_tokens=count, packing_ms=elapsed,
+            retrieval_ms=max(0.0, trace.retrieval_ms - trace.packing_ms) + elapsed,
+        )
 
     def search(self, text: str, mode: SearchMode, *, entity: str | None = None) -> SearchTrace:
         if not text.strip():

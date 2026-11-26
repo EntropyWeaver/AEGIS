@@ -1,0 +1,9 @@
+{
+  "direct": {"outcome": "answer", "value": "101314.84", "unit": "thousand pounds", "tolerance": "0", "citations": [[1, 11, 2]]},
+  "rescue": {"outcome": "answer", "value": "101314.84", "unit": "thousand pounds", "tolerance": "0", "citations": [[1, 11, 2]]},
+  "budget-limited-rescue": {"outcome": "answer", "value": "101314.84", "unit": "thousand pounds", "tolerance": "0", "citations": [[1, 11, 2]]},
+  "unresolved-unit": {"outcome": "abstain"},
+  "conflict": {"outcome": "abstain"},
+  "clarify": {"outcome": "clarify"},
+  "hidden-conflict": {"outcome": "abstain"}
+}
