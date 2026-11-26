@@ -33,15 +33,19 @@ def describe_step(result: LookupResult) -> dict:
     }
 
 
-def run_cases() -> None:
-    doc = json.loads((FIXTURES / "report.json").read_text(encoding="utf-8"))
-    snapshot = DocumentSnapshot(
+def load_snapshot(path: Path) -> DocumentSnapshot:
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    return DocumentSnapshot(
         doc["document_id"],
         tuple(
             SourceCell(CellAddress(*cell["address"]), cell["text"], parse_scope(cell["scope"]))
             for cell in doc["cells"]
         ),
     )
+
+
+def run_cases() -> None:
+    snapshot = load_snapshot(FIXTURES / "report.json")
     queries = json.loads((FIXTURES / "queries.json").read_text(encoding="utf-8"))
     for case in queries["cases"]:
         spec = QuerySpec(parse_scope(queries["query_defaults"] | case.get("query", {})))

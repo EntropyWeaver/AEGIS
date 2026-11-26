@@ -1,0 +1,14 @@
+{
+  "revenue-exact": {"required":[[1,11,2]],"value":"101314.84","route":"generate"},
+  "revenue-paraphrase": {"required":[[1,11,2]],"value":"101314.84","route":"generate"},
+  "tax-paraphrase": {"required":[[3,5,2]],"value":"24011.50","route":"generate"},
+  "road-paraphrase": {"required":[[3,6,2]],"value":"6420.20","route":"generate"},
+  "fire-paraphrase": {"required":[[3,7,2]],"value":"4009.65","route":"generate"},
+  "grant-code": {"required":[[3,8,2]],"value":"682.30","route":"generate"},
+  "revenue-prior-period": {"required":[[1,11,3]],"value":"99184.12","route":"generate"},
+  "revenue-statement-two": {"required":[[2,7,2]],"value":"101314.87","route":"generate"},
+  "revenue-subtotal": {"required":[[1,10,2]],"value":"101274.31","route":"generate"},
+  "unit-unresolved": {"required":[],"value":null,"route":"read"},
+  "concept-absent": {"required":[],"value":null,"route":"read"},
+  "section-ambiguous": {"required":[],"value":null,"route":"clarify"}
+}

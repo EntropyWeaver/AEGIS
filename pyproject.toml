@@ -9,5 +9,8 @@ description = "Evidence verification and routing for adaptive document retrieval
 requires-python = ">=3.12"
 dependencies = []
 
+[project.optional-dependencies]
+bge = ["sentence-transformers==5.1.2", "transformers==4.57.1"]
+
 [tool.setuptools.packages.find]
 include = ["aegis", "aegis.*"]

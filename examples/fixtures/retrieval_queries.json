@@ -1,0 +1,17 @@
+{
+  "query_defaults": {"entity":"river county","period":"2024-25","section":"statement-3","unit":"thousand pounds","value_kind":"total"},
+  "cases": [
+    {"id":"revenue-exact","text":"River County statement-3 total revenue 2024–25 in thousand pounds","scope":{"concept":"revenue"}},
+    {"id":"revenue-paraphrase","text":"What did the county take in overall this year? Use the third financial statement and give the figure in thousands of pounds.","scope":{"concept":"revenue"}},
+    {"id":"tax-paraphrase","text":"How much did River County collect from the levy households pay to local government?","scope":{"concept":"council tax"}},
+    {"id":"road-paraphrase","text":"What did the county spend keeping its roads in good condition?","scope":{"concept":"highway maintenance"}},
+    {"id":"fire-paraphrase","text":"How much did the county spend on services that prevent and respond to fires?","scope":{"concept":"fire protection"}},
+    {"id":"grant-code","text":"How much was the B-17 grant?","scope":{"concept":"grant B-17"}},
+    {"id":"revenue-prior-period","text":"River County statement-3 total revenue 2023-24 in thousand pounds","scope":{"concept":"revenue","period":"2023-24"}},
+    {"id":"revenue-statement-two","text":"River County statement-2 total revenue 2024-25 in thousand pounds","scope":{"concept":"revenue","section":"statement-2"}},
+    {"id":"revenue-subtotal","text":"River County statement-3 revenue subtotal 2024-25 in thousand pounds","scope":{"concept":"revenue","value_kind":"subtotal"}},
+    {"id":"unit-unresolved","text":"Statement-3 total interest for River County 2024-25 in thousand pounds","scope":{"concept":"interest"}},
+    {"id":"concept-absent","text":"What was total tidal power generation revenue in statement-3 for 2024-25?","scope":{"concept":"tidal power revenue"}},
+    {"id":"section-ambiguous","text":"What were the overall receipts?","scope":{"concept":"revenue","section":null}}
+  ]
+}
