@@ -297,3 +297,18 @@ python -m examples.evaluate_dev52 dev52.jsonl > dev52-metrics.json
 ```
 
 [Protocolo y resultados de la fase 5.2](docs/phase-5-2-development.md)
+
+### Recuperación local por alcance
+
+La fase 5.3 compara las rutas anteriores con un índice de campos
+canónicos. La prueba separa un hueco de recuperación, una ausencia
+confirmada dentro de un extracto con cobertura declarada y una
+ausencia que requiere seguir buscando. El mismo verificador comprueba
+las citas y los conflictos.
+
+```text
+python -m examples.run_scope53 --offline-encoder > scope53.jsonl
+python -m examples.evaluate_scope53 scope53.jsonl > scope53-metrics.json
+```
+
+[Protocolo, resultados y límites de la fase 5.3](docs/phase-5-3-scope.md)

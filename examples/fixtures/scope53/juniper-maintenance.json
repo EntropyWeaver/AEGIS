@@ -1,0 +1,121 @@
+{
+  "document_id": "juniper-maintenance",
+  "source": {
+    "edition": "synthetic control",
+    "scope_complete": false
+  },
+  "cells": [
+    {
+      "address": [
+        1,
+        1,
+        1
+      ],
+      "text": "6",
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "crane",
+        "period": "rev c",
+        "concept": "axial clearance",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        2,
+        1
+      ],
+      "text": "8",
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "crane",
+        "period": null,
+        "concept": "axial clearance",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        3,
+        1
+      ],
+      "text": "70",
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "crane",
+        "period": "rev c",
+        "concept": "sprocket diameter",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        4,
+        1
+      ],
+      "text": "75",
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "crane",
+        "period": "rev b",
+        "concept": "sprocket diameter",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        5,
+        1
+      ],
+      "text": "15",
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "crane",
+        "period": "rev c",
+        "concept": "lifting eye diameter",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        6,
+        1
+      ],
+      "text": "12",
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "gantry",
+        "period": "rev c",
+        "concept": "lifting eye diameter",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        7,
+        1
+      ],
+      "text": "26",
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "crane",
+        "period": "rev c",
+        "concept": "boom pin diameter",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    }
+  ]
+}

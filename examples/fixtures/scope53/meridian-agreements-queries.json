@@ -1,0 +1,49 @@
+{
+  "query_defaults": {
+    "entity": "meridian vendor",
+    "section": "standard tier",
+    "period": "edition 4",
+    "concept": null,
+    "unit": "days",
+    "value_kind": "value"
+  },
+  "cases": [
+    {
+      "id": "priority-tier",
+      "text": "When must a receipt be confirmed on the priority tier?",
+      "scope": {
+        "concept": "initial receipt confirmation",
+        "section": "priority tier"
+      }
+    },
+    {
+      "id": "current-edition",
+      "text": "Under edition 4, how long to fix an identified issue?",
+      "scope": {
+        "concept": "cure window"
+      }
+    },
+    {
+      "id": "different-unit",
+      "text": "What cancellation notice is listed directly in days?",
+      "scope": {
+        "concept": "cancellation notice"
+      }
+    },
+    {
+      "id": "unsupported-value-text",
+      "text": "How many days does the final acknowledgment take?",
+      "scope": {
+        "concept": "final acknowledgment"
+      }
+    },
+    {
+      "id": "different-kind",
+      "text": "What total appeal window is listed in days?",
+      "scope": {
+        "concept": "appeal window",
+        "value_kind": "total"
+      }
+    }
+  ]
+}

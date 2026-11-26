@@ -5,13 +5,13 @@ import unicodedata
 from collections import Counter, defaultdict
 from collections.abc import Sequence
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import dataclass, replace
+from dataclasses import dataclass, fields, replace
 from enum import StrEnum
 from math import isfinite, log1p, sqrt, sumprod
 from time import perf_counter_ns
 from typing import Protocol
 
-from aegis.evidence import CellAddress, DocumentSnapshot, EvidenceSpan, QuerySpec, SourceCell
+from aegis.evidence import CellAddress, DocumentSnapshot, EvidenceSpan, LookupScope, QuerySpec, SourceCell
 from aegis.lookup import LookupResult, evaluate_lookup
 from aegis.routing import Resources, RoutingPolicy
 
@@ -85,6 +85,47 @@ class SearchTrace:
     fusion_ms: float | None = None
     packing_ms: float | None = None
     retrieval_ms: float = 0.0
+
+
+class ScopePacketStatus(StrEnum):
+    PACKED = "packed"
+    EMPTY = "empty"
+    ABSENT_FROM_SNAPSHOT = "absent_from_snapshot"
+    PACKET_LIMIT = "scope_packet_limit"
+
+
+@dataclass(frozen=True)
+class ScopePacket:
+    status: ScopePacketStatus
+    candidates: int
+    citations: tuple[EvidenceSpan, ...] = ()
+    packet_tokens: int = 0
+
+
+class ScopeCatalog:
+    """Find all exact and partially labelled matches in a canonical snapshot."""
+
+    def __init__(self, snapshot: DocumentSnapshot, *, complete: bool = False) -> None:
+        self.snapshot = snapshot
+        self.complete = complete
+        self._exact: dict[LookupScope, list[CellAddress]] = defaultdict(list)
+        self._partial: dict[tuple[tuple[str, str], ...], list[CellAddress]] = defaultdict(list)
+        names = tuple(field.name for field in fields(LookupScope))
+        for cell in snapshot.cells:
+            labels = tuple((name, value) for name in names if (value := getattr(cell.scope, name)) is not None)
+            if len(labels) == len(names):
+                self._exact[cell.scope].append(cell.address)
+            else:
+                self._partial[labels].append(cell.address)
+
+    def candidates(self, scope: LookupScope) -> tuple[CellAddress, ...]:
+        if scope.missing_fields():
+            raise ValueError("A scope lookup requires all query fields")
+        addresses = list(self._exact.get(scope, ()))
+        for labels, cells in self._partial.items():
+            if all(getattr(scope, name) == value for name, value in labels):
+                addresses.extend(cells)
+        return tuple(sorted(addresses))
 
 
 def render_fragment(cell: SourceCell) -> Fragment:
@@ -245,6 +286,20 @@ class RetrievalIndex:
             total = count
             citations.append(self.snapshot.cite(address))
         return tuple(citations), tuple(skipped), total
+
+    def pack_scope(self, catalog: ScopeCatalog, scope: LookupScope, *, max_cells: int) -> ScopePacket:
+        if catalog.snapshot is not self.snapshot:
+            raise ValueError("The scope catalog must use the retrieval snapshot")
+        candidates = catalog.candidates(scope)
+        if not candidates:
+            status = ScopePacketStatus.ABSENT_FROM_SNAPSHOT if catalog.complete else ScopePacketStatus.EMPTY
+            return ScopePacket(status, 0)
+        if len(candidates) > max_cells:
+            return ScopePacket(ScopePacketStatus.PACKET_LIMIT, len(candidates))
+        citations, skipped, tokens = self._pack(candidates)
+        if skipped:
+            return ScopePacket(ScopePacketStatus.PACKET_LIMIT, len(candidates))
+        return ScopePacket(ScopePacketStatus.PACKED, len(candidates), citations, tokens)
 
     def repack_hybrid(self, trace: SearchTrace, seed_k: int) -> SearchTrace:
         """Change the packet cutoff of a ranking produced by this index."""

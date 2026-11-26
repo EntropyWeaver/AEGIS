@@ -13,7 +13,7 @@ from langgraph.runtime import Runtime
 from aegis.evidence import EvidencePlan, EvidenceReason, EvidenceSpan, QuerySpec
 from aegis.lookup import LookupResult, evaluate_lookup
 from aegis.navigation import AgentLimits, AgentRun, AgentStop, Planner, run_agent
-from aegis.retrieval import RetrievalIndex, SearchMode, SearchTrace
+from aegis.retrieval import RetrievalIndex, ScopeCatalog, ScopePacket, ScopePacketStatus, SearchMode, SearchTrace
 from aegis.routing import LookupStage, Resources, Route, RouteReason, RoutingPolicy, has_recoverable_gap
 
 
@@ -64,6 +64,7 @@ class Run:
     events: tuple[Event, ...]
     elapsed_ms: float
     initial_elapsed_ns: int | None = None
+    scope_packet: ScopePacket | None = None
 
 
 @dataclass(frozen=True)
@@ -88,6 +89,15 @@ class ExpansionRun:
 
 
 @dataclass(frozen=True)
+class ScopeComparison:
+    narrow: Run
+    narrow_read: Run
+    expand_read: Run
+    scope_read: Run
+    scope_only: Run
+
+
+@dataclass(frozen=True)
 class _Context:
     index: RetrievalIndex
     planner: Planner | None
@@ -95,6 +105,7 @@ class _Context:
     limits: AgentLimits
     clock: Callable[[], int]
     started_ns: int
+    scope_catalog: ScopeCatalog | None
 
 
 class _State(TypedDict, total=False):
@@ -102,6 +113,8 @@ class _State(TypedDict, total=False):
     hybrid: SearchTrace
     agent: AgentRun
     retrieval_error: str
+    lookup_scope: bool
+    scope_packet: ScopePacket
     evidence: tuple[EvidenceSpan, ...]
     initial_verification: LookupResult
     initial_elapsed_ns: int
@@ -126,13 +139,15 @@ def _remaining(state: _State, context: _Context) -> Resources:
     )
 
 
-def _entry(state: _State) -> Literal["verify", "retrieve_hybrid", "navigate", "read_more"]:
+def _entry(state: _State) -> Literal["verify", "retrieve_hybrid", "retrieve_scope", "navigate", "read_more"]:
     request = state["request"]
     if "initial_verification" in state:
         return "read_more"
-    if "hybrid" in state:
-        return "verify"
     if request.spec.scope.missing_fields():
+        return "verify"
+    if state.get("lookup_scope"):
+        return "retrieve_scope"
+    if "hybrid" in state:
         return "verify"
     if request.mode in (SystemMode.HYBRID, SystemMode.AEGIS):
         return "retrieve_hybrid"
@@ -157,6 +172,22 @@ def _retrieve_hybrid(state: _State, runtime: Runtime[_Context]) -> _State:
     return {
         "hybrid": trace, "evidence": trace.citations,
         "events": (Event("hybrid", _elapsed_ms(context, start)),),
+    }
+
+
+def _retrieve_scope(state: _State, runtime: Runtime[_Context]) -> _State:
+    context = runtime.context
+    start = context.clock()
+    remaining = _remaining(state, context)
+    if not remaining.milliseconds or not remaining.covers(context.policy.generate_and_validate):
+        return {"events": (Event("scope", 0, "budget_exhausted"),)}
+    assert context.scope_catalog is not None
+    packet = context.index.pack_scope(
+        context.scope_catalog, state["request"].spec.scope, max_cells=context.limits.cells,
+    )
+    return {
+        "scope_packet": packet, "evidence": packet.citations,
+        "events": (Event("scope", _elapsed_ms(context, start), packet.status),),
     }
 
 
@@ -230,10 +261,19 @@ def _verify(state: _State, runtime: Runtime[_Context]) -> _State:
 
 
 def _after_verify(state: _State) -> Literal["read_more", "finish"]:
+    if _scope_stop(state):
+        return "finish"
     if (state["request"].mode is SystemMode.AEGIS and not state.get("retrieval_error")
             and state["initial_verification"].decision.route is Route.READ):
         return "read_more"
     return "finish"
+
+
+def _scope_stop(state: _State) -> ScopePacketStatus | None:
+    packet = state.get("scope_packet")
+    if packet and packet.status in (ScopePacketStatus.ABSENT_FROM_SNAPSHOT, ScopePacketStatus.PACKET_LIMIT):
+        return packet.status
+    return None
 
 
 def _finish(state: _State, runtime: Runtime[_Context]) -> _State:
@@ -259,6 +299,9 @@ def _select_answer(state: _State, context: _Context) -> Answer:
     remaining = _remaining(state, context)
     if remaining.milliseconds == 0 or not remaining.covers(context.policy.generate_and_validate):
         return Answer(Outcome.ABSTAIN, "budget_exhausted")
+    stop = _scope_stop(state)
+    if stop:
+        return Answer(Outcome.ABSTAIN, stop)
     if decision.route is Route.GENERATE and verified.gate.plan is not None:
         return Answer(Outcome.ANSWER, decision.reason, verified.gate.plan)
     if EvidenceReason.CONFLICTING_EVIDENCE in verified.gate.reasons:
@@ -274,14 +317,19 @@ class Workflow:
     def __init__(
         self, index: RetrievalIndex, policy: RoutingPolicy, *, planner: Planner | None = None,
         limits: AgentLimits = AgentLimits(), clock: Callable[[], int] = perf_counter_ns,
+        scope_catalog: ScopeCatalog | None = None,
     ) -> None:
         self.index = index
         self.policy = policy
         self.planner = planner
         self.limits = limits
         self.clock = clock
+        if scope_catalog is not None and scope_catalog.snapshot is not index.snapshot:
+            raise ValueError("The scope catalog must use the retrieval snapshot")
+        self.scope_catalog = scope_catalog
         graph = StateGraph(_State, context_schema=_Context)
         graph.add_node("retrieve_hybrid", _retrieve_hybrid)
+        graph.add_node("retrieve_scope", _retrieve_scope)
         graph.add_node("navigate", _navigate)
         graph.add_node("verify", _verify)
         graph.add_node("read_more", _navigate)
@@ -289,6 +337,7 @@ class Workflow:
         graph.add_node("finish", _finish)
         graph.add_conditional_edges(START, _entry)
         graph.add_edge("retrieve_hybrid", "verify")
+        graph.add_edge("retrieve_scope", "verify")
         graph.add_edge("navigate", "verify")
         graph.add_conditional_edges("verify", _after_verify)
         graph.add_edge("read_more", "reverify")
@@ -300,12 +349,12 @@ class Workflow:
         return self._invoke({"request": request}, self.clock())
 
     def _invoke(self, state: _State, started_ns: int) -> Run:
-        context = _Context(self.index, self.planner, self.policy, self.limits, self.clock, started_ns)
+        context = _Context(self.index, self.planner, self.policy, self.limits, self.clock, started_ns, self.scope_catalog)
         state = self._graph.invoke(state, context=context)
         return Run(
             state["answer"], state.get("initial_verification"), state.get("final_verification"),
             state.get("evidence", ()), state.get("hybrid"), state.get("agent"),
-            state["events"], _elapsed_ms(context, started_ns), state.get("initial_elapsed_ns"),
+            state["events"], _elapsed_ms(context, started_ns), state.get("initial_elapsed_ns"), state.get("scope_packet"),
         )
 
     def _read_from(self, request: Request, run: Run) -> Run:
@@ -391,6 +440,31 @@ class Workflow:
             return replace(result, observed_narrow_read=result.narrow_read)
         observed, reason = self._observe_narrow_read(base, result.narrow)
         return replace(result, observed_narrow_read=observed, read_unobserved=reason)
+
+    def compare_scope(self, request: Request, *, expanded_seed_k: int = 16) -> ScopeComparison:
+        """Compare scope recovery with the paired 5.2 routes on a single hybrid search."""
+        if self.scope_catalog is None:
+            raise ValueError("A scope comparison requires a scope catalog")
+        compared = self.compare_expansion(request, expanded_seed_k=expanded_seed_k)
+        narrow = compared.narrow
+        fallback = compared.narrow_read
+        initial = narrow.initial_verification
+        scope_only = self._invoke({
+            "request": replace(request, mode=SystemMode.HYBRID), "lookup_scope": True,
+        }, self.clock())
+        if narrow.hybrid is not None and initial is not None and (
+            initial.decision.route is Route.GENERATE
+            or (
+                initial.decision.reason is not RouteReason.BUDGET_EXHAUSTED
+                and has_recoverable_gap(initial.gate)
+            )
+        ):
+            assert narrow.initial_elapsed_ns is not None
+            fallback = self._invoke({
+                "request": replace(request, mode=SystemMode.AEGIS),
+                "lookup_scope": True, "hybrid": narrow.hybrid, "events": narrow.events[:-1],
+            }, self.clock() - narrow.initial_elapsed_ns)
+        return ScopeComparison(narrow, compared.narrow_read, compared.expand_read, fallback, scope_only)
 
     def _compare_expansion(self, base: Request, expanded_seed_k: int) -> ExpansionRun:
         narrow = self.run(base)

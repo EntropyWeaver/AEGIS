@@ -1,0 +1,151 @@
+{
+  "aster-observatory": {
+    "paraphrase": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "18",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "wrong-dome": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "36",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    "conflicting-export": {
+      "outcome": "abstain",
+      "tag": "conflict"
+    },
+    "equivalent-values": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "29",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          1,
+          7,
+          1
+        ]
+      ]
+    },
+    "unlabelled-unit": {
+      "outcome": "abstain",
+      "tag": "unknown_scope"
+    },
+    "missing-metric": {
+      "outcome": "abstain",
+      "tag": "absent"
+    },
+    "missing-period": {
+      "outcome": "clarify",
+      "tag": "ambiguous"
+    }
+  },
+  "juniper-maintenance": {
+    "unverified-absence": {
+      "outcome": "abstain",
+      "tag": "absent"
+    },
+    "partial-label": {
+      "outcome": "abstain",
+      "tag": "unknown_scope"
+    },
+    "known-revision": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "70",
+      "unit": "mm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          3,
+          1
+        ]
+      ]
+    },
+    "known-location": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "12",
+      "unit": "mm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          6,
+          1
+        ]
+      ]
+    },
+    "ambiguous-location": {
+      "outcome": "clarify",
+      "tag": "ambiguous"
+    }
+  },
+  "meridian-agreements": {
+    "priority-tier": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "3",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    "current-edition": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "20",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          3,
+          1
+        ]
+      ]
+    },
+    "different-unit": {
+      "outcome": "abstain",
+      "tag": "absent"
+    },
+    "unsupported-value-text": {
+      "outcome": "abstain",
+      "tag": "unsupported_format"
+    },
+    "different-kind": {
+      "outcome": "abstain",
+      "tag": "absent"
+    }
+  }
+}

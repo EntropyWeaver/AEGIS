@@ -1,0 +1,30 @@
+{
+  "schema": "aegis-development-corpus-v1",
+  "split": "development",
+  "documents": [
+    {
+      "id": "aster-observatory",
+      "family": "aster-observatory",
+      "domain": "science",
+      "document": "aster-observatory.json",
+      "queries": "aster-observatory-queries.json",
+      "scope_complete": true
+    },
+    {
+      "id": "juniper-maintenance",
+      "family": "juniper-maintenance",
+      "domain": "technical",
+      "document": "juniper-maintenance.json",
+      "queries": "juniper-maintenance-queries.json",
+      "scope_complete": false
+    },
+    {
+      "id": "meridian-agreements",
+      "family": "meridian-agreements",
+      "domain": "contractual",
+      "document": "meridian-agreements.json",
+      "queries": "meridian-agreements-queries.json",
+      "scope_complete": true
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "document_id": "meridian-agreements",
+  "source": {
+    "edition": "synthetic control",
+    "scope_complete": true
+  },
+  "cells": [
+    {
+      "address": [
+        1,
+        1,
+        1
+      ],
+      "text": "4",
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "standard tier",
+        "period": "edition 4",
+        "concept": "initial receipt confirmation",
+        "unit": "days",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        2,
+        1
+      ],
+      "text": "3",
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "priority tier",
+        "period": "edition 4",
+        "concept": "initial receipt confirmation",
+        "unit": "days",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        3,
+        1
+      ],
+      "text": "20",
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "standard tier",
+        "period": "edition 4",
+        "concept": "cure window",
+        "unit": "days",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        4,
+        1
+      ],
+      "text": "10",
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "standard tier",
+        "period": "edition 3",
+        "concept": "cure window",
+        "unit": "days",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        5,
+        1
+      ],
+      "text": "12",
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "standard tier",
+        "period": "edition 4",
+        "concept": "cancellation notice",
+        "unit": "hours",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        6,
+        1
+      ],
+      "text": "twelve",
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "standard tier",
+        "period": "edition 4",
+        "concept": "final acknowledgment",
+        "unit": "days",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        7,
+        1
+      ],
+      "text": "2",
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "standard tier",
+        "period": "edition 4",
+        "concept": "appeal window",
+        "unit": "days",
+        "value_kind": "subtotal"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "query_defaults": {
+    "entity": "aster array",
+    "section": "east dome",
+    "period": "2042-q1",
+    "concept": null,
+    "unit": "seconds",
+    "value_kind": "value"
+  },
+  "cases": [
+    {
+      "id": "paraphrase",
+      "text": "How long from open to shut in the eastern enclosure this quarter?",
+      "scope": {
+        "concept": "shutter transition"
+      }
+    },
+    {
+      "id": "wrong-dome",
+      "text": "How fast does the shutter move in the west dome?",
+      "scope": {
+        "concept": "shutter transition",
+        "section": "west dome"
+      }
+    },
+    {
+      "id": "conflicting-export",
+      "text": "What cooldown is logged for the east dome lamp?",
+      "scope": {
+        "concept": "lamp cooldown"
+      }
+    },
+    {
+      "id": "equivalent-values",
+      "text": "How many seconds until the filter settles?",
+      "scope": {
+        "concept": "filter settling"
+      }
+    },
+    {
+      "id": "unlabelled-unit",
+      "text": "How many seconds does the controller pause after slewing?",
+      "scope": {
+        "concept": "slew pause"
+      }
+    },
+    {
+      "id": "missing-metric",
+      "text": "What is the telescope mirror alignment duration?",
+      "scope": {
+        "concept": "mirror alignment duration"
+      }
+    },
+    {
+      "id": "missing-period",
+      "text": "How long did the east shutter take, without a quarter specified?",
+      "scope": {
+        "concept": "shutter transition",
+        "period": null
+      }
+    }
+  ]
+}

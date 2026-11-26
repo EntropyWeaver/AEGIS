@@ -1,0 +1,49 @@
+{
+  "query_defaults": {
+    "entity": "juniper workshop",
+    "section": "crane",
+    "period": "rev c",
+    "concept": null,
+    "unit": "mm",
+    "value_kind": "value"
+  },
+  "cases": [
+    {
+      "id": "unverified-absence",
+      "text": "What is the eyelet length on this partial export?",
+      "scope": {
+        "concept": "eyelet length"
+      }
+    },
+    {
+      "id": "partial-label",
+      "text": "What is the axial clearance for revision C?",
+      "scope": {
+        "concept": "axial clearance"
+      }
+    },
+    {
+      "id": "known-revision",
+      "text": "What diameter does the crane sprocket have in revision C?",
+      "scope": {
+        "concept": "sprocket diameter"
+      }
+    },
+    {
+      "id": "known-location",
+      "text": "How wide is the lifting eye on the gantry?",
+      "scope": {
+        "concept": "lifting eye diameter",
+        "section": "gantry"
+      }
+    },
+    {
+      "id": "ambiguous-location",
+      "text": "What size is the lifting eye, with no section specified?",
+      "scope": {
+        "concept": "lifting eye diameter",
+        "section": null
+      }
+    }
+  ]
+}
