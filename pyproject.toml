@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-retrieval"
+version = "0.1.0"
+description = "Evidence verification and routing for adaptive document retrieval"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["aegis", "aegis.*"]

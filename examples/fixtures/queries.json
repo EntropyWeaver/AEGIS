@@ -1,0 +1,21 @@
+{
+  "query_defaults": {
+    "entity": "region-a",
+    "concept": "revenue",
+    "period": "2024-25",
+    "section": "statement-3",
+    "unit": "crore",
+    "value_kind": "total"
+  },
+  "cases": [
+    {"id": "valid-total", "initial": [[1, 11, 2]]},
+    {"id": "subtotal-rescued", "initial": [[1, 10, 2]], "after_read": [[1, 11, 2]]},
+    {"id": "wrong-section", "initial": [[2, 7, 2]]},
+    {"id": "wrong-period", "initial": [[1, 11, 3]]},
+    {"id": "unknown-unit", "query": {"concept": "interest"}, "initial": [[3, 4, 2]], "after_read": []},
+    {"id": "invalid-citation", "initial": [[1, 11, 2]], "replace_first_citation_text": "101314.85"},
+    {"id": "ambiguous-section", "query": {"section": null}, "initial": []},
+    {"id": "final-budget-exhausted", "initial": [[1, 11, 2]], "budget": [2000, 1000, 999]},
+    {"id": "cannot-reserve-read-and-final", "initial": [[1, 10, 2]], "budget": [6000, 3000, 3000]}
+  ]
+}

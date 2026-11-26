@@ -1,0 +1,10 @@
+{
+  "document_id": "synthetic-finance-report",
+  "cells": [
+    {"address": [1, 10, 2], "text": "101274.31", "scope": {"entity": "region-a", "concept": "revenue", "period": "2024-25", "section": "statement-3", "unit": "crore", "value_kind": "subtotal"}},
+    {"address": [1, 11, 2], "text": "101314.84", "scope": {"entity": "region-a", "concept": "revenue", "period": "2024-25", "section": "statement-3", "unit": "crore", "value_kind": "total"}},
+    {"address": [1, 11, 3], "text": "99184.12", "scope": {"entity": "region-a", "concept": "revenue", "period": "2023-24", "section": "statement-3", "unit": "crore", "value_kind": "total"}},
+    {"address": [2, 7, 2], "text": "101314.87", "scope": {"entity": "region-a", "concept": "revenue", "period": "2024-25", "section": "statement-2", "unit": "crore", "value_kind": "total"}},
+    {"address": [3, 4, 2], "text": "120.15", "scope": {"entity": "region-a", "concept": "interest", "period": "2024-25", "section": "statement-3", "unit": null, "value_kind": "total"}}
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "valid-total": {
+    "steps": [{"route": "generate", "reason": "evidence_verified", "gate": "pass", "evidence_reasons": ["supported"]}],
+    "fact": {"value": "101314.84", "unit": "crore", "addresses": [[1, 11, 2]]}
+  },
+  "subtotal-rescued": {
+    "steps": [
+      {"route": "read", "reason": "recoverable_evidence_gap", "gate": "fail", "evidence_reasons": ["wrong_value_kind"]},
+      {"route": "generate", "reason": "evidence_verified", "gate": "pass", "evidence_reasons": ["supported"]}
+    ],
+    "fact": {"value": "101314.84", "unit": "crore", "addresses": [[1, 11, 2]]}
+  },
+  "wrong-section": {
+    "steps": [{"route": "read", "reason": "recoverable_evidence_gap", "gate": "fail", "evidence_reasons": ["wrong_scope"]}],
+    "fact": null
+  },
+  "wrong-period": {
+    "steps": [{"route": "read", "reason": "recoverable_evidence_gap", "gate": "fail", "evidence_reasons": ["wrong_scope"]}],
+    "fact": null
+  },
+  "unknown-unit": {
+    "steps": [
+      {"route": "read", "reason": "recoverable_evidence_gap", "gate": "unknown", "evidence_reasons": ["unit_unknown"]},
+      {"route": "abstain", "reason": "read_exhausted", "gate": "unknown", "evidence_reasons": ["unit_unknown"]}
+    ],
+    "fact": null
+  },
+  "invalid-citation": {
+    "steps": [{"route": "abstain", "reason": "invalid_provenance", "gate": "fail", "evidence_reasons": ["invalid_provenance"]}],
+    "fact": null
+  },
+  "ambiguous-section": {
+    "steps": [{"route": "clarify", "reason": "ambiguous_query", "gate": "unknown", "evidence_reasons": ["ambiguous_query"], "missing_fields": ["section"]}],
+    "fact": null
+  },
+  "final-budget-exhausted": {
+    "steps": [{"route": "abstain", "reason": "budget_exhausted", "gate": "pass", "evidence_reasons": ["supported"]}],
+    "fact": null
+  },
+  "cannot-reserve-read-and-final": {
+    "steps": [{"route": "abstain", "reason": "read_budget_unavailable", "gate": "fail", "evidence_reasons": ["wrong_value_kind"]}],
+    "fact": null
+  }
+}
