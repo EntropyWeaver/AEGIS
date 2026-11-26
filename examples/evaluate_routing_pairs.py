@@ -148,6 +148,75 @@ def evaluate(records: list[dict], gold: dict) -> dict:
     }
 
 
+def evaluate_expansion(records: list[dict], gold: dict) -> dict:
+    manifest, *rows = records
+    by_id = {row["id"]: row for row in rows if row.get("type") == "expansion"}
+    if len(rows) != len(by_id) or set(by_id) != set(gold) or list(by_id) != manifest["cases"]:
+        raise ValueError("Unexpected, missing or duplicate expansion cases or labels")
+    arms = ("narrow_read", "wide_fixed", "expand_local", "expand_read")
+    comparators = manifest["comparators"]
+    results = {name: [] for name in (*arms, *comparators)}
+    verdicts = {name: [] for name in results}
+    expanded_cases, local_rescues, read_rescues = [], [], []
+    avoided_read, added_read, surfaced_conflicts = [], [], []
+    gains = {arm: [] for arm in arms[1:]}
+    losses = {arm: [] for arm in arms[1:]}
+    cases = []
+    for row in rows:
+        tag = row["id"]
+        if set(row["comparators"]) != set(comparators):
+            raise ValueError(f"Unexpected comparators for {tag}")
+        narrow, wide = row["narrow"], row["wide_fixed"]
+        if (narrow["hybrid"] is None) != (wide["hybrid"] is None) or (
+            narrow["hybrid"] is not None and narrow["hybrid"]["fused"] != wide["hybrid"]["fused"]
+        ):
+            raise ValueError(f"Expansion did not reuse the original ranking for {tag}")
+        modes = {arm: row[arm] for arm in arms} | row["comparators"]
+        correct_by_arm = {}
+        for name, arm in modes.items():
+            correct_by_arm[name] = _score(arm, gold[tag], manifest)
+            results[name].append(arm)
+            verdicts[name].append(correct_by_arm[name])
+        original = correct_by_arm["narrow_read"]
+        for arm in arms[1:]:
+            new = correct_by_arm[arm]
+            if new and not original:
+                gains[arm].append(tag)
+            if original and not new:
+                losses[arm].append(tag)
+        before_read = row["narrow_read"]["navigation"]
+        after_read = row["expand_read"]["navigation"]
+        if before_read and before_read["model_calls"] and not (after_read and after_read["model_calls"]):
+            avoided_read.append(tag)
+        if after_read and after_read["model_calls"] and not (before_read and before_read["model_calls"]):
+            added_read.append(tag)
+        if row["expanded"]:
+            expanded_cases.append(tag)
+            if not _score(narrow, gold[tag], manifest) and correct_by_arm["expand_local"]:
+                local_rescues.append(tag)
+        if after_read and correct_by_arm["expand_read"] and not correct_by_arm["expand_local"]:
+            read_rescues.append(tag)
+        if narrow["outcome"] == "answer" and wide["reason"] == "conflicting_evidence":
+            surfaced_conflicts.append(tag)
+        cases.append({
+            "id": tag, "expanded": row["expanded"], "correct": correct_by_arm,
+            "outcomes": {name: arm["outcome"] for name, arm in modes.items()},
+            "reasons": {name: arm["reason"] for name, arm in modes.items()},
+        })
+    return {
+        "manifest": manifest,
+        "by_arm": {name: _summary(results[name], verdicts[name]) for name in results},
+        "expansion": {
+            "expanded": expanded_cases, "local_corrections": local_rescues,
+            "read_corrections_after_expansion": read_rescues,
+            "queries_with_read_avoided": avoided_read, "queries_with_read_added": added_read,
+            "fixed_wide_conflicts_after_narrow_pass": surfaced_conflicts,
+            "gains_vs_narrow_read": gains, "losses_vs_narrow_read": losses,
+        },
+        "cases": cases,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("results", nargs="?", type=Path)
@@ -156,7 +225,11 @@ def main() -> None:
     args = parser.parse_args()
     gold = json.loads(args.gold.read_bytes())
     raw = args.results.read_text(encoding="utf-8-sig") if args.results else sys.stdin.read()
-    print(json.dumps(evaluate([json.loads(line) for line in raw.splitlines()], gold), indent=2))
+    records = [json.loads(line) for line in raw.splitlines()]
+    evaluator = (
+        evaluate_expansion if records and records[0].get("schema") == "aegis-expansion-v1" else evaluate
+    )
+    print(json.dumps(evaluator(records, gold), indent=2))
 
 
 if __name__ == "__main__":

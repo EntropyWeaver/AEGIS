@@ -2,13 +2,15 @@ import io
 import json
 import unittest
 from contextlib import redirect_stdout
+from dataclasses import replace
 from importlib.util import find_spec
 from unittest.mock import patch
 
-from aegis.evidence import QuerySpec
+from aegis.evidence import CellAddress, DocumentSnapshot, QuerySpec, SourceCell
+from aegis.navigation import Finish, Grep, PlannerReply, ReadRange
 from aegis.retrieval import RetrievalIndex, SearchConfig
 from aegis.routing import Resources, Route
-from examples.evaluate_routing_pairs import evaluate
+from examples.evaluate_routing_pairs import evaluate, evaluate_expansion
 from examples.run_lookup import DEMO_POLICY, FIXTURES, load_snapshot, parse_scope
 
 
@@ -67,3 +69,63 @@ class RoutingPairsTests(unittest.TestCase):
         conflict = next(case for case in report["cases"] if case["id"] == "conflict")
         self.assertEqual(conflict["reasons"]["with_read"], "conflicting_evidence")
         self.assertTrue(conflict["correct"]["adaptive"])
+
+    def test_expansion_matrix_keeps_pass_fast_and_separates_budget_from_local_recovery(self):
+        stream = io.StringIO()
+        with patch("sys.argv", ["run_routing_pairs", "--expansion"]), redirect_stdout(stream):
+            main()
+        records = [json.loads(line) for line in stream.getvalue().splitlines()]
+        gold = json.loads((FIXTURES / "routing_pairs_gold.json").read_bytes())
+        report = evaluate_expansion(records, gold)
+        arms = report["by_arm"]
+        self.assertEqual([arms[name]["correct"]["numerator"] for name in (
+            "narrow_read", "wide_fixed", "expand_local", "expand_read",
+        )], [5, 7, 6, 6])
+        self.assertEqual(report["expansion"]["fixed_wide_conflicts_after_narrow_pass"], ["hidden-conflict"])
+        self.assertIn("budget-limited-rescue", report["expansion"]["local_corrections"])
+        self.assertEqual(report["expansion"]["queries_with_read_avoided"], ["rescue", "conflict"])
+        self.assertEqual(arms["wide_fixed"]["planner_calls"], 0)
+        self.assertEqual(arms["expand_local"]["planner_calls"], 0)
+        narrow_pass = next(row for row in records[1:] if row["id"] == "hidden-conflict")
+        self.assertFalse(narrow_pass["expanded"])
+        self.assertIsNone(narrow_pass["expand_read"]["navigation"])
+
+    def test_read_can_rescue_a_citation_beyond_the_sixteenth_seed(self):
+        scope = self.request.spec.scope
+        target = SourceCell(CellAddress(2, 1, 1), "200", scope)
+        distractors = tuple(
+            SourceCell(CellAddress(1, line, 1), "180", replace(scope, period="2023-24"))
+            for line in range(1, 18)
+        )
+        index = RetrievalIndex(
+            DocumentSnapshot("larger-report", (*distractors, target)), FixtureEncoder(),
+            config=SearchConfig(seed_k=8),
+        )
+
+        def planner(request):
+            history = request.history
+            if not history:
+                action = Grep(request.spec.scope.period)
+            elif len(history) == 1:
+                address = history[0].result.locations[0].address
+                action = ReadRange(address.page, address.line, address.line)
+            else:
+                action = Finish(tuple(span.address for span in history[-1].result.citations))
+            return PlannerReply(action, tokens=0, usd_micros=0)
+
+        workflow = Workflow(index, DEMO_POLICY, planner=planner)
+        request = replace(self.request, question="river county total revenue 2023-24 in thousand pounds")
+        with patch.object(index, "search", wraps=index.search) as search:
+            result = workflow.compare_expansion(request)
+        self.assertEqual(search.call_count, 1)
+        self.assertIs(result.narrow.hybrid.fused, result.wide_fixed.hybrid.fused)
+        self.assertEqual(len(result.wide_fixed.hybrid.seeds), 16)
+        self.assertNotIn(target.address, result.wide_fixed.hybrid.seeds)
+        self.assertTrue(result.expanded)
+        self.assertEqual(result.expand_local.answer.outcome, "abstain")
+        self.assertEqual(str(result.expand_read.answer.plan.value), "200")
+        self.assertEqual(result.expand_read.agent.model_calls, 3)
+        self.assertEqual(
+            [event.stage for event in result.expand_read.events],
+            ["hybrid", "verify", "hybrid_repack", "verify", "read", "reverify", "finish"],
+        )

@@ -23,6 +23,7 @@ def main() -> None:
     parser.add_argument("--offline-encoder", action="store_true")
     parser.add_argument("--seed-k", type=int, default=1)
     parser.add_argument("--expanded-seed-k", type=int, default=16)
+    parser.add_argument("--expansion", action="store_true", help="Compare the four expansion policies")
     parser.add_argument("--comparators", action="store_true", help="Also run standalone READ and agentic RAG")
     args = parser.parse_args()
     config = SearchConfig(seed_k=args.seed_k)
@@ -39,18 +40,19 @@ def main() -> None:
     workflow = Workflow(index, DEMO_POLICY, planner=fixture_planner)
     comparators = [SystemMode.READ, SystemMode.AGENTIC_RAG] if args.comparators else []
     print(json.dumps({
-        "type": "manifest", "schema": "aegis-routing-pairs-v1",
+        "type": "manifest",
+        "schema": "aegis-expansion-v1" if args.expansion else "aegis-routing-pairs-v1",
         "document_id": snapshot.document_id, "snapshot_sha256": snapshot.sha256,
         "queries_sha256": hashlib.sha256(raw).hexdigest(), "cases": case_ids,
         "config": asdict(config), "expanded_seed_k": args.expanded_seed_k,
         "encoder": index.tokenizer_id, "planner": "fixture-v1", "comparators": comparators,
+        "expansion_policy": "recoverable-gap-v1" if args.expansion else None,
         "policy": asdict(DEMO_POLICY), "budget": asdict(WORKFLOW_BUDGET),
     }))
     for case in queries["cases"]:
         spec = QuerySpec(parse_scope(queries["query_defaults"] | case["scope"]))
         budget = Resources(*case["budget"]) if "budget" in case else WORKFLOW_BUDGET
         request = Request(case["text"], spec, SystemMode.AEGIS, budget)
-        pair = workflow.compare(request, expanded_seed_k=args.expanded_seed_k)
 
         def describe(run, mode, *, include_hybrid=False):
             if run is None:
@@ -60,6 +62,24 @@ def main() -> None:
                 row.pop("hybrid")
             return row
 
+        if args.expansion:
+            result = workflow.compare_expansion(request, expanded_seed_k=args.expanded_seed_k)
+            print(json.dumps({
+                "type": "expansion", "id": case["id"], "budget": asdict(budget),
+                "narrow": describe(result.narrow, SystemMode.HYBRID, include_hybrid=True),
+                "wide_fixed": describe(result.wide_fixed, SystemMode.HYBRID, include_hybrid=True),
+                "narrow_read": describe(result.narrow_read, SystemMode.AEGIS),
+                "expand_local": describe(result.expand_local, SystemMode.HYBRID),
+                "expand_read": describe(result.expand_read, SystemMode.AEGIS),
+                "expanded": result.expanded,
+                "comparators": {
+                    mode: describe(workflow.run(Request(case["text"], spec, mode, budget)), mode)
+                    for mode in comparators
+                },
+            }))
+            continue
+
+        pair = workflow.compare(request, expanded_seed_k=args.expanded_seed_k)
         print(json.dumps({
             "type": "pair", "id": case["id"], "budget": asdict(budget),
             "hybrid": describe(pair.hybrid, SystemMode.HYBRID, include_hybrid=True),

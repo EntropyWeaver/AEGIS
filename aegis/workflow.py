@@ -14,7 +14,7 @@ from aegis.evidence import EvidencePlan, EvidenceReason, EvidenceSpan, QuerySpec
 from aegis.lookup import LookupResult, evaluate_lookup
 from aegis.navigation import AgentLimits, AgentRun, AgentStop, Planner, run_agent
 from aegis.retrieval import RetrievalIndex, SearchMode, SearchTrace
-from aegis.routing import LookupStage, Resources, Route, RoutingPolicy
+from aegis.routing import LookupStage, Resources, Route, RouteReason, RoutingPolicy, has_recoverable_gap
 
 
 class SystemMode(StrEnum):
@@ -73,6 +73,16 @@ class PairedRun:
     with_read: Run | None
     read_unobserved: str | None
     adaptive: Run
+
+
+@dataclass(frozen=True)
+class ExpansionRun:
+    narrow: Run
+    narrow_read: Run
+    wide_fixed: Run
+    expand_local: Run
+    expand_read: Run
+    expanded: bool
 
 
 @dataclass(frozen=True)
@@ -296,12 +306,39 @@ class Workflow:
             state["events"], _elapsed_ms(context, started_ns), state.get("initial_elapsed_ns"),
         )
 
-    def compare(self, request: Request, *, expanded_seed_k: int = 16) -> PairedRun:
-        """Observe both continuations from one hybrid search and one initial gate."""
+    def _read_from(self, request: Request, run: Run) -> Run:
+        prefix_ns = run.initial_elapsed_ns
+        assert run.hybrid is not None and run.initial_verification is not None and prefix_ns is not None
+        return self._invoke({
+            "request": replace(request, mode=SystemMode.AEGIS),
+            "hybrid": run.hybrid,
+            "evidence": run.evidence,
+            "initial_verification": run.initial_verification,
+            "initial_elapsed_ns": prefix_ns,
+            "events": run.events[:-1],
+        }, self.clock() - prefix_ns)
+
+    def _wide_gate(self, request: Request, trace: SearchTrace, *, prefix: Run | None = None) -> Run:
+        if prefix is None:
+            time_ms = trace.retrieval_ms
+            events = (Event("hybrid_repack", time_ms),)
+        else:
+            assert prefix.initial_elapsed_ns is not None and trace.packing_ms is not None
+            time_ms = prefix.initial_elapsed_ns / 1_000_000 + trace.packing_ms
+            events = (*prefix.events[:-1], Event("hybrid_repack", trace.packing_ms))
+        return self._invoke({
+            "request": request, "hybrid": trace, "evidence": trace.citations, "events": events,
+        }, self.clock() - round(time_ms * 1_000_000))
+
+    def _require_comparison(self, expanded_seed_k: int) -> None:
         if self.planner is None:
             raise ValueError("A paired diagnostic requires a planner")
         if not self.index.config.seed_k < expanded_seed_k <= self.index.config.candidate_k:
             raise ValueError("Expected seed_k < expanded_seed_k <= candidate_k")
+
+    def compare(self, request: Request, *, expanded_seed_k: int = 16) -> PairedRun:
+        """Observe both continuations from one hybrid search and one initial gate."""
+        self._require_comparison(expanded_seed_k)
         base = replace(request, mode=SystemMode.HYBRID)
         hybrid = self.run(base)
         initial = hybrid.initial_verification
@@ -326,22 +363,10 @@ class Workflow:
         if reason is None:
             # The branch clock includes the measured common prefix, but not diagnostic work
             # done between branches. The original gate and decision stay frozen.
-            with_read = self._invoke({
-                "request": replace(request, mode=SystemMode.AEGIS),
-                "hybrid": hybrid.hybrid,
-                "evidence": hybrid.evidence,
-                "initial_verification": initial,
-                "initial_elapsed_ns": prefix_ns,
-                "events": hybrid.events[:-1],
-            }, self.clock() - prefix_ns)
+            with_read = self._read_from(base, hybrid)
 
         expanded_trace = self.index.repack_hybrid(hybrid.hybrid, expanded_seed_k)
-        expanded = self._invoke({
-            "request": base,
-            "hybrid": expanded_trace,
-            "evidence": expanded_trace.citations,
-            "events": (Event("hybrid_repack", expanded_trace.retrieval_ms),),
-        }, self.clock() - round(expanded_trace.retrieval_ms * 1_000_000))
+        expanded = self._wide_gate(base, expanded_trace)
         adaptive = hybrid
         if initial.decision.route is Route.READ:
             if with_read is None:
@@ -351,3 +376,33 @@ class Workflow:
             else:
                 adaptive = with_read
         return PairedRun(hybrid, expanded, with_read, reason, adaptive)
+
+    def compare_expansion(self, request: Request, *, expanded_seed_k: int = 16) -> ExpansionRun:
+        """Compare policies on one ranking, with no forced diagnostic READ."""
+        self._require_comparison(expanded_seed_k)
+        base = replace(request, mode=SystemMode.HYBRID)
+        narrow = self.run(base)
+        initial = narrow.initial_verification
+        if narrow.hybrid is None or initial is None:
+            return ExpansionRun(narrow, narrow, narrow, narrow, narrow, False)
+
+        trace = self.index.repack_hybrid(narrow.hybrid, expanded_seed_k)
+        wide_fixed = self._wide_gate(base, trace)
+        narrow_read = (
+            self._read_from(base, narrow) if initial.decision.route is Route.READ else narrow
+        )
+        should_expand = (
+            initial.decision.route is not Route.CLARIFY
+            and initial.decision.reason is not RouteReason.BUDGET_EXHAUSTED
+            and has_recoverable_gap(initial.gate)
+        )
+        if not should_expand:
+            return ExpansionRun(narrow, narrow_read, wide_fixed, narrow, narrow, False)
+
+        expanded = self._wide_gate(base, trace, prefix=narrow)
+        assert expanded.initial_verification is not None
+        with_read = (
+            self._read_from(base, expanded)
+            if expanded.initial_verification.decision.route is Route.READ else expanded
+        )
+        return ExpansionRun(narrow, narrow_read, wide_fixed, expanded, with_read, True)

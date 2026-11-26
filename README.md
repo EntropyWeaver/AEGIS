@@ -240,3 +240,45 @@ recuperó el mismo importe que READ sin abrir el planificador. En las diez
 consultas que llegaron a recuperación, el híbrido de ocho acertó nueve y el
 control de 16 acertó diez. Las dos aclaraciones se resolvieron antes de
 recuperar. El documento forma parte del conjunto de regresión.
+
+### Comparar la ampliación local antes de READ
+
+```text
+python -m examples.run_routing_pairs --expansion | python -m examples.evaluate_routing_pairs
+```
+
+El protocolo 5.1b compara cuatro brazos sobre un único ranking RRF
+y un mismo límite de contexto:
+
+| Brazo | Política |
+| --- | --- |
+| `narrow_read` | Verifica el paquete inicial y abre READ si la política actual lo autoriza. |
+| `wide_fixed` | Verifica directamente el paquete ampliado. Sirve también para auditar los `PASS` iniciales. |
+| `expand_local` | Amplía y verifica de nuevo ante una carencia recuperable. |
+| `expand_read` | Amplía igual que el anterior y abre READ si el segundo control lo autoriza. |
+
+Las rutas adaptativas mantienen la respuesta inmediata con un `PASS`.
+La carencia recuperable permite ampliar incluso cuando la reserva completa
+para READ no cabe. Un veto de procedencia o un conflicto detectado impide
+usar la ampliación como vía para autorizar la respuesta. El segundo control
+vuelve a aplicar los mismos requisitos.
+
+El informe compara corrección, cobertura, riesgo selectivo, llamadas al
+planificador y percentiles de latencia. Lista por consulta las correcciones
+locales, las correcciones que requirieron READ después de ampliar, las
+escaladas evitadas y las pérdidas frente a la política actual. Las latencias
+incluyen el prefijo compartido de cada brazo. Los tiempos del planificador
+simulado son locales.
+
+La demo usa una semilla inicial para hacer visibles las ramas. Verifica un
+rescate que la ampliación consigue con el presupuesto de READ bloqueado y un
+conflicto que el paquete fijo revela tras un `PASS` inicial. Una prueba
+adicional coloca la cita correcta después de la posición 16 y verifica que
+READ puede recuperarla. Para la regresión del Tesoro con 8 y 16 semillas,
+añade `--expansion` al comando de BGE anterior. El estudio de generalización
+usará documentos nuevos. Estas políticas viven en el runner de diagnóstico.
+
+En la regresión del Tesoro, los cuatro brazos acertaron las 12 consultas con
+BGE real y el planificador simulado. La ruta con expansión y READ bajó de
+10 a 6 llamadas al planificador frente a la ruta directa a READ. La diferencia
+fueron las cuatro llamadas evitadas en `oct26-receipts`.

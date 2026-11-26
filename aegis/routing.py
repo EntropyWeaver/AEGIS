@@ -81,6 +81,10 @@ _RECOVERABLE_REASONS = frozenset({
 })
 
 
+def has_recoverable_gap(gate: GateResult) -> bool:
+    return gate.status is not GateStatus.PASS and _RECOVERABLE_REASONS.issuperset(gate.reasons)
+
+
 def choose_route(
     spec: QuerySpec,
     gate: GateResult,
@@ -102,7 +106,7 @@ def choose_route(
         return RouteDecision(Route.ABSTAIN, RouteReason.READ_EXHAUSTED, policy.version)
     if stage is LookupStage.AFTER_NAVIGATION:
         return RouteDecision(Route.ABSTAIN, RouteReason.NAVIGATION_EXHAUSTED, policy.version)
-    if not _RECOVERABLE_REASONS.issuperset(gate.reasons):
+    if not has_recoverable_gap(gate):
         return RouteDecision(Route.ABSTAIN, RouteReason.UNRESOLVED_EVIDENCE, policy.version)
     if not budget.covers(policy.read_and_reverify + policy.generate_and_validate):
         return RouteDecision(Route.ABSTAIN, RouteReason.READ_BUDGET_UNAVAILABLE, policy.version)
