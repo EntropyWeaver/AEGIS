@@ -46,6 +46,7 @@ def main() -> None:
     parser.add_argument("--corpus", type=Path, default=SCOPE54 / "manifest.json")
     parser.add_argument("--encoder", choices=("bge", "fixture"), default="bge")
     parser.add_argument("--offline-encoder", action="store_true")
+    parser.add_argument("--audit", action="store_true", help="Keep retrieval packets in the trace")
     args = parser.parse_args()
     corpus, corpus_hash = load_corpus(args.corpus)
     config = SearchConfig()
@@ -86,7 +87,11 @@ def main() -> None:
                 text_run = workflow.run_text(case["text"], WORKFLOW_BUDGET, resolver, strategy=strategy)
                 request = Request(case["text"], text_run.resolution.spec, SystemMode.AEGIS, WORKFLOW_BUDGET)
                 run = describe_run(case["id"], request, text_run.run)
-                run.pop("hybrid")
+                if args.audit:
+                    packet = text_run.run.scope_packet
+                    run["scope_packet"] = asdict(packet) if packet is not None else None
+                else:
+                    run.pop("hybrid")
                 run["mode"] = strategy
                 run["resolution"] = [asdict(field) for field in text_run.resolution.fields]
                 runs[strategy] = run
