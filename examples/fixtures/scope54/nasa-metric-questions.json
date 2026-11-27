@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "mass-mars",
+      "text": "What mass does the sheet give for Mars in units of 10^24 kg?"
+    },
+    {
+      "id": "diameter-venus",
+      "text": "What is the diameter of Venus in km?"
+    },
+    {
+      "id": "density-saturn",
+      "text": "What is Saturn’s mean density? Give kg per cubic metre."
+    },
+    {
+      "id": "escape-neptune",
+      "text": "How fast must a craft be moving to escape Neptune, in km/s?"
+    },
+    {
+      "id": "mars-spin",
+      "text": "How many hours for the red planet to turn once about its axis?"
+    },
+    {
+      "id": "venus-day",
+      "text": "How long, in hours, between successive local noons on Venus?"
+    },
+    {
+      "id": "uranus-nearest",
+      "text": "In million km, what is the closest approach of Uranus to the Sun?"
+    },
+    {
+      "id": "pluto-year",
+      "text": "How many Earth days to make one trip around the Sun for Pluto?"
+    },
+    {
+      "id": "reflectivity",
+      "text": "What is the bolometric Bond albedo of Mars in this extract?"
+    },
+    {
+      "id": "magnetic-field",
+      "text": "What is the surface magnetic field of Neptune in this extract?"
+    },
+    {
+      "id": "which-body",
+      "text": "What is the metric diameter of the planet?"
+    },
+    {
+      "id": "day-type",
+      "text": "How many hours is a day on Venus?"
+    }
+  ]
+}

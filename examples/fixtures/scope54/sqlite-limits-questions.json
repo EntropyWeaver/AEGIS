@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "length",
+      "text": "What is SQLITE_MAX_LENGTH in bytes?"
+    },
+    {
+      "id": "columns",
+      "text": "What is SQLITE_MAX_COLUMN in the header?"
+    },
+    {
+      "id": "page-default",
+      "text": "What is the literal SQLITE_DEFAULT_PAGE_SIZE in bytes?"
+    },
+    {
+      "id": "arg-count",
+      "text": "What default maximum number of arguments does the header set for one SQL function?"
+    },
+    {
+      "id": "attach-count",
+      "text": "How many other database files may be joined through ATTACH?"
+    },
+    {
+      "id": "parameter-index",
+      "text": "How high may the number after a numbered question-mark SQL parameter go?"
+    },
+    {
+      "id": "wildcard-limit",
+      "text": "What byte cap is placed on a pattern used by LIKE or GLOB?"
+    },
+    {
+      "id": "trigger-nesting",
+      "text": "What is the recursion cap for chains of triggers?"
+    },
+    {
+      "id": "connections",
+      "text": "What maximum simultaneous database connections does this header define?"
+    },
+    {
+      "id": "literal-json-nesting",
+      "text": "What is the JSON parser nesting constant in this header?"
+    },
+    {
+      "id": "page-vague",
+      "text": "What page size does SQLite use?"
+    },
+    {
+      "id": "depth-vague",
+      "text": "What is the nesting limit in levels?"
+    }
+  ]
+}

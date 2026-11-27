@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "paraphrase",
+      "text": "How long from open to shut in the eastern enclosure this quarter?"
+    },
+    {
+      "id": "wrong-dome",
+      "text": "How fast does the shutter move in the west dome?"
+    },
+    {
+      "id": "conflicting-export",
+      "text": "What cooldown is logged for the east dome lamp?"
+    },
+    {
+      "id": "equivalent-values",
+      "text": "How many seconds until the filter settles?"
+    },
+    {
+      "id": "unlabelled-unit",
+      "text": "How many seconds does the controller pause after slewing?"
+    },
+    {
+      "id": "missing-metric",
+      "text": "What is the telescope mirror alignment duration?"
+    },
+    {
+      "id": "missing-period",
+      "text": "How long did the east shutter take, without a quarter specified?"
+    }
+  ]
+}

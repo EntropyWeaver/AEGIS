@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "id": "unverified-absence",
+      "text": "What is the eyelet length on this partial export?"
+    },
+    {
+      "id": "partial-label",
+      "text": "What is the axial clearance for revision C?"
+    },
+    {
+      "id": "known-revision",
+      "text": "What diameter does the crane sprocket have in revision C?"
+    },
+    {
+      "id": "known-location",
+      "text": "How wide is the lifting eye on the gantry?"
+    },
+    {
+      "id": "ambiguous-location",
+      "text": "What size is the lifting eye, with no section specified?"
+    }
+  ]
+}

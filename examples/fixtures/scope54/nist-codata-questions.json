@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "electron-mass",
+      "text": "What electron mass in kg is recommended by 2022 CODATA?"
+    },
+    {
+      "id": "proton-mass",
+      "text": "What mass does CODATA give for a proton in kg?"
+    },
+    {
+      "id": "neutron-mass",
+      "text": "What is the neutron mass in kilograms?"
+    },
+    {
+      "id": "planck-constant",
+      "text": "What value multiplies frequency in the photon energy equation? Give J s."
+    },
+    {
+      "id": "boltzmann",
+      "text": "What factor relates thermal energy to temperature, in J/K?"
+    },
+    {
+      "id": "alpha-radius",
+      "text": "What is the rms electric charge radius of the helium-4 nucleus in metres?"
+    },
+    {
+      "id": "fine-structure",
+      "text": "What is the dimensionless electromagnetic coupling constant?"
+    },
+    {
+      "id": "avogadro",
+      "text": "How many elementary entities are there in a mole, in mol^-1?"
+    },
+    {
+      "id": "proton-lifetime",
+      "text": "Does this table give a numerical proton lifetime in seconds?"
+    },
+    {
+      "id": "dark-matter",
+      "text": "What value does CODATA give for the dark matter particle mass in kilograms?"
+    },
+    {
+      "id": "particle-unspecified",
+      "text": "What is the particle’s mass in kilograms?"
+    },
+    {
+      "id": "which-unit",
+      "text": "What is the electron mass, without specifying which tabulated unit?"
+    }
+  ]
+}

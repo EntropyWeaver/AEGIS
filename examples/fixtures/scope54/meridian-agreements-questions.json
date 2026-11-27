@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "id": "priority-tier",
+      "text": "When must a receipt be confirmed on the priority tier?"
+    },
+    {
+      "id": "current-edition",
+      "text": "Under edition 4, how long to fix an identified issue?"
+    },
+    {
+      "id": "different-unit",
+      "text": "What cancellation notice is listed directly in days?"
+    },
+    {
+      "id": "unsupported-value-text",
+      "text": "How many days does the final acknowledgment take?"
+    },
+    {
+      "id": "different-kind",
+      "text": "What total appeal window is listed in days?"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "document_id": "cobalt-inspection",
+  "source": {
+    "edition": "synthetic development control"
+  },
+  "cells": [
+    {
+      "address": [
+        1,
+        1,
+        1
+      ],
+      "text": "5",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        2,
+        1
+      ],
+      "text": "4",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 3",
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        3,
+        1
+      ],
+      "text": "11",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "south wing",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        4,
+        1
+      ],
+      "text": "0.5",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "cm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        5,
+        1
+      ],
+      "text": "82",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "box count",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "boxes",
+        "value_kind": "total"
+      }
+    },
+    {
+      "address": [
+        1,
+        6,
+        1
+      ],
+      "text": "51",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "box count",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "boxes",
+        "value_kind": "subtotal"
+      }
+    },
+    {
+      "address": [
+        1,
+        7,
+        1
+      ],
+      "text": "2",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "calibration drift",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    {
+      "address": [
+        1,
+        8,
+        1
+      ],
+      "text": "3",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "calibration drift",
+        "period": "edition 3",
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    }
+  ]
+}

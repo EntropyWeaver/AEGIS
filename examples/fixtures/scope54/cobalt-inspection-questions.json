@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "id": "north-v4",
+      "text": "What is the rotor clearance in millimetres in the north wing for edition 4?"
+    },
+    {
+      "id": "north-v3",
+      "text": "What is the rotor clearance in millimetres in the north wing for edition 3?"
+    },
+    {
+      "id": "south-v4",
+      "text": "Give rotor clearance for the south wing in edition 4, in mm."
+    },
+    {
+      "id": "north-v4-cm",
+      "text": "Give rotor clearance for the north wing in edition 4, measured in centimeters."
+    },
+    {
+      "id": "different-same-unit",
+      "text": "What is calibration drift in mm in the north wing for edition 3?"
+    },
+    {
+      "id": "total",
+      "text": "Which total box count, in boxes, is recorded in edition 4 for the north wing?"
+    },
+    {
+      "id": "subtotal",
+      "text": "Which subtotal box count, in boxes, is recorded in edition 4 for the north wing?"
+    },
+    {
+      "id": "missing-kind",
+      "text": "What is the box count in boxes in the north wing for edition 4?"
+    },
+    {
+      "id": "missing-edition",
+      "text": "What is the rotor clearance in millimetres in the north wing?"
+    },
+    {
+      "id": "missing-section",
+      "text": "What is the rotor clearance in millimetres for edition 4?"
+    },
+    {
+      "id": "missing-unit",
+      "text": "What is the rotor clearance for the north wing in edition 4?"
+    },
+    {
+      "id": "unmapped-edition",
+      "text": "What is the rotor clearance in millimetres in the north wing for edition 9?"
+    },
+    {
+      "id": "unmapped-section",
+      "text": "What is the rotor clearance in millimetres in the east wing for edition 4?"
+    },
+    {
+      "id": "unmapped-entity",
+      "text": "What is the rotor clearance for site Helios in millimetres in the north wing for edition 4?"
+    },
+    {
+      "id": "unmapped-unit",
+      "text": "What is the rotor clearance in inches in the north wing for edition 4?"
+    },
+    {
+      "id": "negation",
+      "text": "What is the north wing rotor clearance in millimetres, excluding edition 4?"
+    },
+    {
+      "id": "comparison",
+      "text": "Give the difference between edition 4 and edition 3 for the rotor clearance in millimetres in the north wing."
+    },
+    {
+      "id": "unseen-paraphrase",
+      "text": "What is the gap around the rotating part in mm in the north wing for edition 4?"
+    }
+  ]
+}

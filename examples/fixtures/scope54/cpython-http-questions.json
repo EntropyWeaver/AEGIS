@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "not-found",
+      "text": "What enum number is HTTPStatus.NOT_FOUND?"
+    },
+    {
+      "id": "accepted",
+      "text": "What code is HTTPStatus.ACCEPTED?"
+    },
+    {
+      "id": "early-hints",
+      "text": "What number is EARLY_HINTS in the HTTPStatus enum?"
+    },
+    {
+      "id": "temp-redirect",
+      "text": "What is the code for a temporary move that keeps the request method?"
+    },
+    {
+      "id": "no-content",
+      "text": "The operation succeeds, but there is no response body. Which status?"
+    },
+    {
+      "id": "rate-limit",
+      "text": "Which numeric status means the client must slow down after sending too many requests?"
+    },
+    {
+      "id": "gateway-timeout",
+      "text": "What code indicates a proxy waited too long for its upstream?"
+    },
+    {
+      "id": "precondition",
+      "text": "Which status says the request’s condition evaluated false?"
+    },
+    {
+      "id": "undefined-cache-status",
+      "text": "What number does this enum assign to the invented status Cache Refresh Scheduled?"
+    },
+    {
+      "id": "undefined-handshake",
+      "text": "What status is named Handshake Rejected in this enum?"
+    },
+    {
+      "id": "not-available",
+      "text": "What code should I use when something is not available?"
+    },
+    {
+      "id": "redirect",
+      "text": "What is the code for a redirect?"
+    }
+  ]
+}

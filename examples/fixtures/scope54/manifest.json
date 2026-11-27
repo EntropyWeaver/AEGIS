@@ -1,0 +1,86 @@
+{
+  "schema": "aegis-text-scope-corpus-v1",
+  "split": "development",
+  "documents": [
+    {
+      "id": "nasa-metric",
+      "family": "nasa-metric",
+      "group": "regression-dev52",
+      "document": "../dev52/nasa-metric.json",
+      "questions": "nasa-metric-questions.json",
+      "scope_complete": false
+    },
+    {
+      "id": "nist-codata",
+      "family": "nist-codata",
+      "group": "regression-dev52",
+      "document": "../dev52/nist-codata.json",
+      "questions": "nist-codata-questions.json",
+      "scope_complete": false
+    },
+    {
+      "id": "cpython-http",
+      "family": "cpython-http",
+      "group": "regression-dev52",
+      "document": "../dev52/cpython-http.json",
+      "questions": "cpython-http-questions.json",
+      "scope_complete": false
+    },
+    {
+      "id": "sqlite-limits",
+      "family": "sqlite-limits",
+      "group": "regression-dev52",
+      "document": "../dev52/sqlite-limits.json",
+      "questions": "sqlite-limits-questions.json",
+      "scope_complete": false
+    },
+    {
+      "id": "iana-ports",
+      "family": "iana-ports",
+      "group": "regression-dev52",
+      "document": "../dev52/iana-ports.json",
+      "questions": "iana-ports-questions.json",
+      "scope_complete": false
+    },
+    {
+      "id": "far-prompt-payment",
+      "family": "far-prompt-payment",
+      "group": "regression-dev52",
+      "document": "../dev52/far-prompt-payment.json",
+      "questions": "far-prompt-payment-questions.json",
+      "scope_complete": false
+    },
+    {
+      "id": "aster-observatory",
+      "family": "aster-observatory",
+      "group": "regression-scope53",
+      "document": "../scope53/aster-observatory.json",
+      "questions": "aster-observatory-questions.json",
+      "scope_complete": true
+    },
+    {
+      "id": "juniper-maintenance",
+      "family": "juniper-maintenance",
+      "group": "regression-scope53",
+      "document": "../scope53/juniper-maintenance.json",
+      "questions": "juniper-maintenance-questions.json",
+      "scope_complete": false
+    },
+    {
+      "id": "meridian-agreements",
+      "family": "meridian-agreements",
+      "group": "regression-scope53",
+      "document": "../scope53/meridian-agreements.json",
+      "questions": "meridian-agreements-questions.json",
+      "scope_complete": true
+    },
+    {
+      "id": "cobalt-inspection",
+      "family": "cobalt-inspection",
+      "group": "contrast-controls",
+      "document": "cobalt-inspection.json",
+      "questions": "cobalt-inspection-questions.json",
+      "scope_complete": true
+    }
+  ]
+}

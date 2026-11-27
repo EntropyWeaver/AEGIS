@@ -15,6 +15,7 @@ from aegis.lookup import LookupResult, evaluate_lookup
 from aegis.navigation import AgentLimits, AgentRun, AgentStop, Planner, run_agent
 from aegis.retrieval import RetrievalIndex, ScopeCatalog, ScopePacket, ScopePacketStatus, SearchMode, SearchTrace
 from aegis.routing import LookupStage, Resources, Route, RouteReason, RoutingPolicy, has_recoverable_gap
+from aegis.scope_resolution import ScopeResolution, ScopeResolver
 
 
 class SystemMode(StrEnum):
@@ -22,6 +23,12 @@ class SystemMode(StrEnum):
     READ = "read"
     AGENTIC_RAG = "agentic_rag"
     AEGIS = "aegis"
+
+
+class TextStrategy(StrEnum):
+    HYBRID_READ = "hybrid_read"
+    SCOPED_READ = "scoped_read"
+    SCOPE_ONLY = "scope_only"
 
 
 class Outcome(StrEnum):
@@ -65,6 +72,12 @@ class Run:
     elapsed_ms: float
     initial_elapsed_ns: int | None = None
     scope_packet: ScopePacket | None = None
+
+
+@dataclass(frozen=True)
+class TextRun:
+    resolution: ScopeResolution
+    run: Run
 
 
 @dataclass(frozen=True)
@@ -348,6 +361,30 @@ class Workflow:
     def run(self, request: Request) -> Run:
         return self._invoke({"request": request}, self.clock())
 
+    def run_text(
+        self, question: str, budget: Resources, resolver: ScopeResolver,
+        *, strategy: TextStrategy = TextStrategy.SCOPED_READ,
+    ) -> TextRun:
+        """Resolve the question and run the selected route under the same deadline."""
+        if not isinstance(strategy, TextStrategy):
+            raise ValueError(f"Unknown text strategy: {strategy}")
+        if resolver.snapshot_sha256 != self.index.snapshot.sha256:
+            raise ValueError("The resolver must use the retrieval snapshot")
+        if strategy is not TextStrategy.HYBRID_READ and self.scope_catalog is None:
+            raise ValueError("The text strategy requires a scope catalog")
+        started = self.clock()
+        resolution = resolver.resolve(question)
+        mode = SystemMode.AEGIS if strategy is TextStrategy.HYBRID_READ else SystemMode.HYBRID
+        request = Request(question, resolution.spec, mode, budget)
+        state = _State(
+            request=request, lookup_scope=strategy is TextStrategy.SCOPE_ONLY,
+            events=(Event("resolve_scope", (self.clock() - started) / 1_000_000),),
+        )
+        run = self._invoke(state, started)
+        if strategy is TextStrategy.SCOPED_READ:
+            run = self._scope_after_hybrid(request, run) or run
+        return TextRun(resolution, run)
+
     def _invoke(self, state: _State, started_ns: int) -> Run:
         context = _Context(self.index, self.planner, self.policy, self.limits, self.clock, started_ns, self.scope_catalog)
         state = self._graph.invoke(state, context=context)
@@ -447,11 +484,14 @@ class Workflow:
             raise ValueError("A scope comparison requires a scope catalog")
         compared = self.compare_expansion(request, expanded_seed_k=expanded_seed_k)
         narrow = compared.narrow
-        fallback = compared.narrow_read
-        initial = narrow.initial_verification
         scope_only = self._invoke({
             "request": replace(request, mode=SystemMode.HYBRID), "lookup_scope": True,
         }, self.clock())
+        scope_read = self._scope_after_hybrid(request, narrow) or compared.narrow_read
+        return ScopeComparison(narrow, compared.narrow_read, compared.expand_read, scope_read, scope_only)
+
+    def _scope_after_hybrid(self, request: Request, narrow: Run) -> Run | None:
+        initial = narrow.initial_verification
         if narrow.hybrid is not None and initial is not None and (
             initial.decision.route is Route.GENERATE
             or (
@@ -460,11 +500,11 @@ class Workflow:
             )
         ):
             assert narrow.initial_elapsed_ns is not None
-            fallback = self._invoke({
+            return self._invoke({
                 "request": replace(request, mode=SystemMode.AEGIS),
                 "lookup_scope": True, "hybrid": narrow.hybrid, "events": narrow.events[:-1],
             }, self.clock() - narrow.initial_elapsed_ns)
-        return ScopeComparison(narrow, compared.narrow_read, compared.expand_read, fallback, scope_only)
+        return None
 
     def _compare_expansion(self, base: Request, expanded_seed_k: int) -> ExpansionRun:
         narrow = self.run(base)

@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "invoice-due",
+      "text": "Under (a)(1)(i)(A), what day after receipt of a proper invoice is named?"
+    },
+    {
+      "id": "fish-due",
+      "text": "What is the cutoff stated for payment after delivery of fresh or frozen fish?"
+    },
+    {
+      "id": "fast-payment",
+      "text": "How many days after invoice receipt does the fast payment clause state?"
+    },
+    {
+      "id": "bad-fish",
+      "text": "How quickly must the billing office send a defective fish bill back after receiving it?"
+    },
+    {
+      "id": "dairy-return",
+      "text": "What return window applies to a defective invoice for milk products?"
+    },
+    {
+      "id": "deemed-accepted",
+      "text": "For interest calculations, when is compliant delivery treated as accepted by default?"
+    },
+    {
+      "id": "additional-threshold",
+      "text": "What dollar amount of interest already owed is the lower threshold for an additional penalty?"
+    },
+    {
+      "id": "postmark",
+      "text": "How many days from payment of the principal can the supplier wait to mail the extra penalty demand?"
+    },
+    {
+      "id": "fixed-interest",
+      "text": "What fixed percentage interest rate per annum is directly stated in this clause?"
+    },
+    {
+      "id": "financing-days",
+      "text": "How many days after receipt does (b) set for financing in every contract?"
+    },
+    {
+      "id": "no-trigger",
+      "text": "How many days until payment is due under the clause?"
+    },
+    {
+      "id": "no-product",
+      "text": "What is the return window for the defective invoice if the product type is unspecified?"
+    }
+  ]
+}

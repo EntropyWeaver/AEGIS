@@ -312,3 +312,17 @@ python -m examples.evaluate_scope53 scope53.jsonl > scope53-metrics.json
 ```
 
 [Protocolo, resultados y límites de la fase 5.3](docs/phase-5-3-scope.md)
+
+### Resolver el alcance desde la pregunta
+
+La fase 5.4 incorpora `Workflow.run_text` como entrada experimental.
+Resuelve los campos de `QuerySpec` a partir del texto y los rótulos de
+la instantánea. La evaluación puntúa por separado el alcance inferido,
+la decisión final y la fundamentación de las citas.
+
+```text
+python -m examples.run_scope54 --offline-encoder > scope54.jsonl
+python -m examples.evaluate_scope54 scope54.jsonl > scope54-metrics.json
+```
+
+[Protocolo, resultados y errores de alcance de la fase 5.4](docs/phase-5-4-text-scope.md)

@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "ssh",
+      "text": "What is the IANA assigned port for the ssh service over TCP?"
+    },
+    {
+      "id": "nntp",
+      "text": "What TCP port is assigned to nntp?"
+    },
+    {
+      "id": "imap",
+      "text": "What is the TCP port for the imap registry entry?"
+    },
+    {
+      "id": "dns",
+      "text": "On what UDP port should a resolver send a normal name lookup?"
+    },
+    {
+      "id": "time",
+      "text": "Which UDP port is assigned to synchronize clocks with Network Time Protocol?"
+    },
+    {
+      "id": "mail-tls",
+      "text": "What TCP port serves encrypted IMAP sessions?"
+    },
+    {
+      "id": "smtp-submit",
+      "text": "What TCP port is assigned for the client to submit outbound email to a mail server?"
+    },
+    {
+      "id": "dhcp-v6-client",
+      "text": "Which UDP port is assigned to the DHCP version 6 client endpoint?"
+    },
+    {
+      "id": "unknown-service",
+      "text": "What TCP port is assigned to the fictional quantummail-standalone service?"
+    },
+    {
+      "id": "bad-proto",
+      "text": "Which DCCP port does this TCP/UDP excerpt give for NNTP?"
+    },
+    {
+      "id": "which-transport",
+      "text": "Which transport-specific HTTPS registry entry should I cite, and what is its port?"
+    },
+    {
+      "id": "which-role",
+      "text": "What UDP port does DHCPv6 use, with no client or server role specified?"
+    }
+  ]
+}

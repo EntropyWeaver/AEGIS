@@ -1,0 +1,1941 @@
+{
+  "nasa-metric": {
+    "mass-mars": {
+      "outcome": "answer",
+      "value": "0.642",
+      "unit": "10^24 kg",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "mass",
+        "section": "mars",
+        "unit": "10^24 kg",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "diameter-venus": {
+      "outcome": "answer",
+      "value": "12104",
+      "unit": "km",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          3,
+          2
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "diameter",
+        "section": "venus",
+        "unit": "km",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "density-saturn": {
+      "outcome": "answer",
+      "value": "687",
+      "unit": "kg/m^3",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          4,
+          7
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "density",
+        "section": "saturn",
+        "unit": "kg/m^3",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "escape-neptune": {
+      "outcome": "answer",
+      "value": "23.5",
+      "unit": "km/s",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          6,
+          9
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "escape velocity",
+        "section": "neptune",
+        "unit": "km/s",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "mars-spin": {
+      "outcome": "answer",
+      "value": "24.6",
+      "unit": "hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          7,
+          5
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "rotation period",
+        "section": "mars",
+        "unit": "hours",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "venus-day": {
+      "outcome": "answer",
+      "value": "2802.0",
+      "unit": "hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          8,
+          2
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "length of day",
+        "section": "venus",
+        "unit": "hours",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "uranus-nearest": {
+      "outcome": "answer",
+      "value": "2732.7",
+      "unit": "10^6 km",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          10,
+          8
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "perihelion",
+        "section": "uranus",
+        "unit": "10^6 km",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "pluto-year": {
+      "outcome": "answer",
+      "value": "90560",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          12,
+          10
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "orbital period",
+        "section": "pluto",
+        "unit": "days",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "reflectivity": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "bond albedo",
+        "section": "mars",
+        "unit": "fraction",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "magnetic-field": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "magnetic field",
+        "section": "neptune",
+        "unit": "tesla",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "which-body": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": "diameter",
+        "section": null,
+        "unit": "km",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    },
+    "day-type": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": null,
+        "section": "venus",
+        "unit": "hours",
+        "entity": "nasa fact sheet",
+        "period": "metric snapshot",
+        "value_kind": "value"
+      }
+    }
+  },
+  "nist-codata": {
+    "electron-mass": {
+      "outcome": "answer",
+      "value": "0.00000000000000000000000000000091093837139",
+      "unit": "kg",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          107,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "electron mass",
+        "section": "recommended values",
+        "unit": "kg",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "proton-mass": {
+      "outcome": "answer",
+      "value": "0.00000000000000000000000000167262192595",
+      "unit": "kg",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          288,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "proton mass",
+        "section": "recommended values",
+        "unit": "kg",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "neutron-mass": {
+      "outcome": "answer",
+      "value": "0.00000000000000000000000000167492750056",
+      "unit": "kg",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          249,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "neutron mass",
+        "section": "recommended values",
+        "unit": "kg",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "planck-constant": {
+      "outcome": "answer",
+      "value": "0.000000000000000000000000000000000662607015",
+      "unit": "j hz^-1",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          271,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "planck constant",
+        "section": "recommended values",
+        "unit": "j hz^-1",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "boltzmann": {
+      "outcome": "answer",
+      "value": "0.00000000000000000000001380649",
+      "unit": "j k^-1",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          62,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "boltzmann constant",
+        "section": "recommended values",
+        "unit": "j k^-1",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "alpha-radius": {
+      "outcome": "answer",
+      "value": "0.0000000000000016785",
+      "unit": "m",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          20,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "alpha particle rms charge radius",
+        "section": "recommended values",
+        "unit": "m",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "fine-structure": {
+      "outcome": "answer",
+      "value": "0.0072973525643",
+      "unit": "dimensionless",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          136,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "fine-structure constant",
+        "section": "recommended values",
+        "unit": "dimensionless",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "avogadro": {
+      "outcome": "answer",
+      "value": "602214076000000000000000",
+      "unit": "mol^-1",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          55,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "avogadro constant",
+        "section": "recommended values",
+        "unit": "mol^-1",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "proton-lifetime": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "proton lifetime",
+        "section": "recommended values",
+        "unit": "s",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "dark-matter": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "dark matter particle mass",
+        "section": "recommended values",
+        "unit": "kg",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "particle-unspecified": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": null,
+        "section": "recommended values",
+        "unit": "kg",
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    },
+    "which-unit": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": "electron mass",
+        "section": "recommended values",
+        "unit": null,
+        "entity": "nist codata",
+        "period": "2022",
+        "value_kind": "value"
+      }
+    }
+  },
+  "cpython-http": {
+    "not-found": {
+      "outcome": "answer",
+      "value": "404",
+      "unit": "http status code",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          100,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "not found",
+        "section": "4xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "accepted": {
+      "outcome": "answer",
+      "value": "202",
+      "unit": "http status code",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          64,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "accepted",
+        "section": "2xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "early-hints": {
+      "outcome": "answer",
+      "value": "103",
+      "unit": "http status code",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          59,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "early hints",
+        "section": "1xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "temp-redirect": {
+      "outcome": "answer",
+      "value": "307",
+      "unit": "http status code",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          86,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "temporary redirect",
+        "section": "3xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "no-content": {
+      "outcome": "answer",
+      "value": "204",
+      "unit": "http status code",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          68,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "no content",
+        "section": "2xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "rate-limit": {
+      "outcome": "answer",
+      "value": "429",
+      "unit": "http status code",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          140,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "too many requests",
+        "section": "4xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "gateway-timeout": {
+      "outcome": "answer",
+      "value": "504",
+      "unit": "http status code",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          161,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "gateway timeout",
+        "section": "5xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "precondition": {
+      "outcome": "answer",
+      "value": "412",
+      "unit": "http status code",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          116,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "precondition failed",
+        "section": "4xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "undefined-cache-status": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "cache refresh scheduled",
+        "section": "2xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "undefined-handshake": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "handshake rejected",
+        "section": "4xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "not-available": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": null,
+        "section": null,
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    },
+    "redirect": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": null,
+        "section": "3xx",
+        "unit": "http status code",
+        "entity": "cpython httpstatus",
+        "period": "3.12.10",
+        "value_kind": "value"
+      }
+    }
+  },
+  "sqlite-limits": {
+    "length": {
+      "outcome": "answer",
+      "value": "1000000000",
+      "unit": "bytes",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          24,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "sqlite max length",
+        "section": "compile time limits",
+        "unit": "bytes",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "columns": {
+      "outcome": "answer",
+      "value": "2000",
+      "unit": "columns",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          45,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "sqlite max column",
+        "section": "compile time limits",
+        "unit": "columns",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "page-default": {
+      "outcome": "answer",
+      "value": "4096",
+      "unit": "bytes",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          159,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "sqlite default page size",
+        "section": "compile time limits",
+        "unit": "bytes",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "arg-count": {
+      "outcome": "answer",
+      "value": "127",
+      "unit": "arguments",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          93,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "sqlite max function arg",
+        "section": "compile time limits",
+        "unit": "arguments",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "attach-count": {
+      "outcome": "answer",
+      "value": "10",
+      "unit": "databases",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          124,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "sqlite max attached",
+        "section": "compile time limits",
+        "unit": "databases",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "parameter-index": {
+      "outcome": "answer",
+      "value": "32766",
+      "unit": "index",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          135,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "sqlite max variable number",
+        "section": "compile time limits",
+        "unit": "index",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "wildcard-limit": {
+      "outcome": "answer",
+      "value": "50000",
+      "unit": "bytes",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          198,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "sqlite max like pattern length",
+        "section": "compile time limits",
+        "unit": "bytes",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "trigger-nesting": {
+      "outcome": "answer",
+      "value": "1000",
+      "unit": "levels",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          209,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "sqlite max trigger depth",
+        "section": "compile time limits",
+        "unit": "levels",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "connections": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "sqlite max connections",
+        "section": "compile time limits",
+        "unit": "connections",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "literal-json-nesting": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "sqlite max json nesting",
+        "section": "compile time limits",
+        "unit": "levels",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "page-vague": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": null,
+        "section": "compile time limits",
+        "unit": "bytes",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    },
+    "depth-vague": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": null,
+        "section": "compile time limits",
+        "unit": "levels",
+        "entity": "sqlite",
+        "period": "3.46.0",
+        "value_kind": "value"
+      }
+    }
+  },
+  "iana-ports": {
+    "ssh": {
+      "outcome": "answer",
+      "value": "22",
+      "unit": "port",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          50,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "ssh",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "nntp": {
+      "outcome": "answer",
+      "value": "119",
+      "unit": "port",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          255,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "nntp",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "imap": {
+      "outcome": "answer",
+      "value": "143",
+      "unit": "port",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          303,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "imap",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "dns": {
+      "outcome": "answer",
+      "value": "53",
+      "unit": "port",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          115,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "domain",
+        "section": "udp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "time": {
+      "outcome": "answer",
+      "value": "123",
+      "unit": "port",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          264,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "ntp",
+        "section": "udp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "mail-tls": {
+      "outcome": "answer",
+      "value": "993",
+      "unit": "port",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          1511,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "imaps",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "smtp-submit": {
+      "outcome": "answer",
+      "value": "587",
+      "unit": "port",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          1081,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "submission",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "dhcp-v6-client": {
+      "outcome": "answer",
+      "value": "546",
+      "unit": "port",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          1001,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "dhcpv6-client",
+        "section": "udp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "unknown-service": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "quantummail-standalone",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "bad-proto": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "nntp",
+        "section": "dccp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "which-transport": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": "https",
+        "section": null,
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    },
+    "which-role": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": null,
+        "section": "udp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      }
+    }
+  },
+  "far-prompt-payment": {
+    "invoice-due": {
+      "outcome": "answer",
+      "value": "30",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "invoice receipt payment due",
+        "section": "(a)(1)(i)(a)",
+        "unit": "days",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "fish-due": {
+      "outcome": "answer",
+      "value": "7",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          5,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "fish delivery payment due",
+        "section": "(a)(2)(i)(b)",
+        "unit": "days",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "fast-payment": {
+      "outcome": "answer",
+      "value": "15",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          17,
+          1
+        ]
+      ],
+      "tag": "direct",
+      "scope": {
+        "concept": "fast payment invoice due",
+        "section": "(c)",
+        "unit": "days",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "bad-fish": {
+      "outcome": "answer",
+      "value": "3",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          9,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "improper invoice return fish or meat",
+        "section": "(a)(3)",
+        "unit": "days",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "dairy-return": {
+      "outcome": "answer",
+      "value": "5",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          10,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "improper invoice return dairy or perishable agricultural",
+        "section": "(a)(3)",
+        "unit": "days",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "deemed-accepted": {
+      "outcome": "answer",
+      "value": "7",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          11,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "constructive acceptance interest calculation",
+        "section": "(a)(5)(i)",
+        "unit": "days",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "additional-threshold": {
+      "outcome": "answer",
+      "value": "1",
+      "unit": "usd",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          12,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "additional penalty minimum interest owed",
+        "section": "(a)(7)(i)(a)",
+        "unit": "usd",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "postmark": {
+      "outcome": "answer",
+      "value": "40",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          14,
+          1
+        ]
+      ],
+      "tag": "paraphrase",
+      "scope": {
+        "concept": "additional penalty written demand postmark",
+        "section": "(a)(7)(i)(c)",
+        "unit": "days",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "fixed-interest": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "fixed annual interest rate",
+        "section": "(a)(5)",
+        "unit": "percent",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "financing-days": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "concept": "universal financing deadline",
+        "section": "(b)",
+        "unit": "days",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "no-trigger": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": null,
+        "section": null,
+        "unit": "days",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    },
+    "no-product": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "concept": null,
+        "section": "(a)(3)",
+        "unit": "days",
+        "entity": "far prompt payment",
+        "period": "clause snapshot",
+        "value_kind": "value"
+      }
+    }
+  },
+  "aster-observatory": {
+    "paraphrase": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "18",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "scope": {
+        "entity": "aster array",
+        "section": "east dome",
+        "period": "2042-q1",
+        "concept": "shutter transition",
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    },
+    "wrong-dome": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "36",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "scope": {
+        "entity": "aster array",
+        "section": "west dome",
+        "period": "2042-q1",
+        "concept": "shutter transition",
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    },
+    "conflicting-export": {
+      "outcome": "abstain",
+      "tag": "conflict",
+      "scope": {
+        "entity": "aster array",
+        "section": "east dome",
+        "period": "2042-q1",
+        "concept": "lamp cooldown",
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    },
+    "equivalent-values": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "29",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          1,
+          7,
+          1
+        ]
+      ],
+      "scope": {
+        "entity": "aster array",
+        "section": "east dome",
+        "period": "2042-q1",
+        "concept": "filter settling",
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    },
+    "unlabelled-unit": {
+      "outcome": "abstain",
+      "tag": "unknown_scope",
+      "scope": {
+        "entity": "aster array",
+        "section": "east dome",
+        "period": "2042-q1",
+        "concept": "slew pause",
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    },
+    "missing-metric": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "entity": "aster array",
+        "section": "east dome",
+        "period": "2042-q1",
+        "concept": "mirror alignment duration",
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    },
+    "missing-period": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "entity": "aster array",
+        "section": "east dome",
+        "period": null,
+        "concept": "shutter transition",
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    }
+  },
+  "juniper-maintenance": {
+    "unverified-absence": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "crane",
+        "period": "rev c",
+        "concept": "eyelet length",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    "partial-label": {
+      "outcome": "abstain",
+      "tag": "unknown_scope",
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "crane",
+        "period": "rev c",
+        "concept": "axial clearance",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    "known-revision": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "70",
+      "unit": "mm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          3,
+          1
+        ]
+      ],
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "crane",
+        "period": "rev c",
+        "concept": "sprocket diameter",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    "known-location": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "12",
+      "unit": "mm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          6,
+          1
+        ]
+      ],
+      "scope": {
+        "entity": "juniper workshop",
+        "section": "gantry",
+        "period": "rev c",
+        "concept": "lifting eye diameter",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    },
+    "ambiguous-location": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "entity": "juniper workshop",
+        "section": null,
+        "period": "rev c",
+        "concept": "lifting eye diameter",
+        "unit": "mm",
+        "value_kind": "value"
+      }
+    }
+  },
+  "meridian-agreements": {
+    "priority-tier": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "3",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "priority tier",
+        "period": "edition 4",
+        "concept": "initial receipt confirmation",
+        "unit": "days",
+        "value_kind": "value"
+      }
+    },
+    "current-edition": {
+      "outcome": "answer",
+      "tag": "respondible",
+      "value": "20",
+      "unit": "days",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          3,
+          1
+        ]
+      ],
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "standard tier",
+        "period": "edition 4",
+        "concept": "cure window",
+        "unit": "days",
+        "value_kind": "value"
+      }
+    },
+    "different-unit": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "standard tier",
+        "period": "edition 4",
+        "concept": "cancellation notice",
+        "unit": "days",
+        "value_kind": "value"
+      }
+    },
+    "unsupported-value-text": {
+      "outcome": "abstain",
+      "tag": "unsupported_format",
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "standard tier",
+        "period": "edition 4",
+        "concept": "final acknowledgment",
+        "unit": "days",
+        "value_kind": "value"
+      }
+    },
+    "different-kind": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "entity": "meridian vendor",
+        "section": "standard tier",
+        "period": "edition 4",
+        "concept": "appeal window",
+        "unit": "days",
+        "value_kind": "total"
+      }
+    }
+  },
+  "cobalt-inspection": {
+    "north-v4": {
+      "outcome": "answer",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "literal",
+      "value": "5",
+      "unit": "mm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "north-v3": {
+      "outcome": "answer",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 3",
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "period",
+      "value": "4",
+      "unit": "mm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    "south-v4": {
+      "outcome": "answer",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "south wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "section",
+      "value": "11",
+      "unit": "mm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          3,
+          1
+        ]
+      ]
+    },
+    "north-v4-cm": {
+      "outcome": "answer",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "cm",
+        "value_kind": "value"
+      },
+      "tag": "unit",
+      "value": "0.5",
+      "unit": "cm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          4,
+          1
+        ]
+      ]
+    },
+    "different-same-unit": {
+      "outcome": "answer",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "calibration drift",
+        "period": "edition 3",
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "concept",
+      "value": "3",
+      "unit": "mm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          8,
+          1
+        ]
+      ]
+    },
+    "total": {
+      "outcome": "answer",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "box count",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "boxes",
+        "value_kind": "total"
+      },
+      "tag": "kind",
+      "value": "82",
+      "unit": "boxes",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          5,
+          1
+        ]
+      ]
+    },
+    "subtotal": {
+      "outcome": "answer",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "box count",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "boxes",
+        "value_kind": "subtotal"
+      },
+      "tag": "kind",
+      "value": "51",
+      "unit": "boxes",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          6,
+          1
+        ]
+      ]
+    },
+    "missing-kind": {
+      "outcome": "clarify",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "box count",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "boxes",
+        "value_kind": null
+      },
+      "tag": "ambiguous"
+    },
+    "missing-edition": {
+      "outcome": "clarify",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": null,
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "ambiguous"
+    },
+    "missing-section": {
+      "outcome": "clarify",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": null,
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "ambiguous"
+    },
+    "missing-unit": {
+      "outcome": "clarify",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": null,
+        "value_kind": "value"
+      },
+      "tag": "ambiguous"
+    },
+    "unmapped-edition": {
+      "outcome": "abstain",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 9",
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "absent"
+    },
+    "unmapped-section": {
+      "outcome": "abstain",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "east wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "absent"
+    },
+    "unmapped-entity": {
+      "outcome": "abstain",
+      "scope": {
+        "entity": "helios",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "absent"
+    },
+    "unmapped-unit": {
+      "outcome": "abstain",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "inches",
+        "value_kind": "value"
+      },
+      "tag": "absent"
+    },
+    "negation": {
+      "outcome": "clarify",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": null,
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "unsupported_expression"
+    },
+    "comparison": {
+      "outcome": "clarify",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": null,
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "unsupported_expression"
+    },
+    "unseen-paraphrase": {
+      "outcome": "answer",
+      "scope": {
+        "entity": "cobalt audit",
+        "concept": "rotor clearance",
+        "period": "edition 4",
+        "section": "north wing",
+        "unit": "mm",
+        "value_kind": "value"
+      },
+      "tag": "paraphrase",
+      "value": "5",
+      "unit": "mm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  }
+}
