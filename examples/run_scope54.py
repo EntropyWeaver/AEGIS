@@ -10,7 +10,7 @@ from pathlib import Path
 from time import perf_counter_ns
 
 from aegis.bge import BGEEncoder
-from aegis.retrieval import RetrievalIndex, ScopeCatalog, SearchConfig
+from aegis.retrieval import Encoder, RetrievalIndex, ScopeCatalog, SearchConfig
 from aegis.scope_resolution import ScopeResolver
 from aegis.workflow import Request, SystemMode, TextStrategy, Workflow
 from examples.run_lookup import DEMO_POLICY, FIXTURES, load_snapshot
@@ -41,6 +41,61 @@ def load_questions(path: Path) -> tuple[list[dict], str]:
     return questions, hashlib.sha256(raw).hexdigest()
 
 
+def build_encoder(name: str, offline: bool) -> tuple[Encoder, float]:
+    start = perf_counter_ns()
+    encoder = BGEEncoder(local_files_only=offline) if name == "bge" else FixtureEncoder()
+    return encoder, (perf_counter_ns() - start) / 1_000_000
+
+
+def collection_manifest(corpus: dict, corpus_hash: str, config: SearchConfig,
+                        encoder: Encoder, encoder_load_ms: float) -> dict:
+    return {
+        "type": "collection", "schema": "aegis-text-scope-run-v1", "split": corpus["split"],
+        "corpus_sha256": corpus_hash, "document_ids": [doc["id"] for doc in corpus["documents"]],
+        "strategies": list(TextStrategy), "resolver": ScopeResolver.version, "planner": "fixture-v1",
+        "encoder": encoder.tokenizer_id, "encoder_load_ms": encoder_load_ms,
+        "python": platform.python_version(), "langgraph": version("langgraph"),
+        "torch": version("torch") if isinstance(encoder, BGEEncoder) else None,
+        "config": asdict(config), "policy": asdict(DEMO_POLICY), "budget": asdict(WORKFLOW_BUDGET),
+    }
+
+
+def iter_documents(corpus_path: Path, corpus: dict, encoder: Encoder, config: SearchConfig):
+    for doc in corpus["documents"]:
+        snapshot = load_snapshot(corpus_path.parent / doc["document"])
+        if snapshot.document_id != doc["id"]:
+            raise ValueError(f"Unexpected snapshot ID for {doc['id']}")
+        questions, questions_hash = load_questions(corpus_path.parent / doc["questions"])
+        index = RetrievalIndex(snapshot, encoder, config=config)
+        catalog = ScopeCatalog(snapshot, complete=doc["scope_complete"])
+        start = perf_counter_ns()
+        resolver = ScopeResolver(snapshot)
+        build_ms = (perf_counter_ns() - start) / 1_000_000
+        workflow = Workflow(index, DEMO_POLICY, planner=fixture_planner, scope_catalog=catalog)
+        manifest = {
+            "type": "manifest", "document_id": doc["id"], "group": doc["group"],
+            "snapshot_sha256": snapshot.sha256, "questions_sha256": questions_hash,
+            "scope_complete": catalog.complete, "resolver_build_ms": build_ms,
+            "dense_build_ms": index.bge_build_ms, "case_ids": [case["id"] for case in questions],
+        }
+        yield manifest, workflow, resolver, questions
+
+
+def text_run_record(workflow: Workflow, resolver: ScopeResolver, case: dict,
+                    strategy: TextStrategy, *, audit: bool) -> dict:
+    text_run = workflow.run_text(case["text"], WORKFLOW_BUDGET, resolver, strategy=strategy)
+    request = Request(case["text"], text_run.resolution.spec, SystemMode.AEGIS, WORKFLOW_BUDGET)
+    run = describe_run(case["id"], request, text_run.run)
+    if audit:
+        packet = text_run.run.scope_packet
+        run["scope_packet"] = asdict(packet) if packet is not None else None
+    else:
+        run.pop("hybrid")
+    run["mode"] = strategy
+    run["resolution"] = [asdict(field) for field in text_run.resolution.fields]
+    return run
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--corpus", type=Path, default=SCOPE54 / "manifest.json")
@@ -50,51 +105,18 @@ def main() -> None:
     args = parser.parse_args()
     corpus, corpus_hash = load_corpus(args.corpus)
     config = SearchConfig()
-    start = perf_counter_ns()
-    encoder = BGEEncoder(local_files_only=args.offline_encoder) if args.encoder == "bge" else FixtureEncoder()
-    print(json.dumps({
-        "type": "collection", "schema": "aegis-text-scope-run-v1", "split": corpus["split"],
-        "corpus_sha256": corpus_hash, "document_ids": [doc["id"] for doc in corpus["documents"]],
-        "strategies": list(TextStrategy), "resolver": ScopeResolver.version, "planner": "fixture-v1",
-        "encoder": encoder.tokenizer_id, "encoder_load_ms": (perf_counter_ns() - start) / 1_000_000,
-        "python": platform.python_version(), "langgraph": version("langgraph"),
-        "torch": version("torch") if args.encoder == "bge" else None,
-        "config": asdict(config), "policy": asdict(DEMO_POLICY), "budget": asdict(WORKFLOW_BUDGET),
-    }))
-    for doc in corpus["documents"]:
-        snapshot = load_snapshot(args.corpus.parent / doc["document"])
-        if snapshot.document_id != doc["id"]:
-            raise ValueError(f"Unexpected snapshot ID for {doc['id']}")
-        questions, questions_hash = load_questions(args.corpus.parent / doc["questions"])
-        index = RetrievalIndex(snapshot, encoder, config=config)
-        catalog = ScopeCatalog(snapshot, complete=doc["scope_complete"])
-        start = perf_counter_ns()
-        resolver = ScopeResolver(snapshot)
-        build_ms = (perf_counter_ns() - start) / 1_000_000
-        workflow = Workflow(index, DEMO_POLICY, planner=fixture_planner, scope_catalog=catalog)
-        print(json.dumps({
-            "type": "manifest", "document_id": doc["id"], "group": doc["group"],
-            "snapshot_sha256": snapshot.sha256, "questions_sha256": questions_hash,
-            "scope_complete": catalog.complete, "resolver_build_ms": build_ms,
-            "dense_build_ms": index.bge_build_ms, "case_ids": [case["id"] for case in questions],
-        }))
+    encoder, load_ms = build_encoder(args.encoder, args.offline_encoder)
+    print(json.dumps(collection_manifest(corpus, corpus_hash, config, encoder, load_ms)))
+    for manifest, workflow, resolver, questions in iter_documents(args.corpus, corpus, encoder, config):
+        print(json.dumps(manifest))
         for i, case in enumerate(questions):
             strategies = tuple(TextStrategy)
             # Rotate arm order so the same route is not always first after loading.
             order = strategies[i % len(strategies):] + strategies[:i % len(strategies)]
-            runs = {}
-            for strategy in order:
-                text_run = workflow.run_text(case["text"], WORKFLOW_BUDGET, resolver, strategy=strategy)
-                request = Request(case["text"], text_run.resolution.spec, SystemMode.AEGIS, WORKFLOW_BUDGET)
-                run = describe_run(case["id"], request, text_run.run)
-                if args.audit:
-                    packet = text_run.run.scope_packet
-                    run["scope_packet"] = asdict(packet) if packet is not None else None
-                else:
-                    run.pop("hybrid")
-                run["mode"] = strategy
-                run["resolution"] = [asdict(field) for field in text_run.resolution.fields]
-                runs[strategy] = run
+            runs = {
+                strategy: text_run_record(workflow, resolver, case, strategy, audit=args.audit)
+                for strategy in order
+            }
             print(json.dumps({"type": "case", "id": case["id"], "runs": runs}))
 
 
