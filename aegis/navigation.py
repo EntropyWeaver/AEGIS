@@ -143,12 +143,16 @@ _DENSE_TOOLS = (DenseSearch,)
 
 
 class NavigationTools:
-    def __init__(self, index: RetrievalIndex, spec: QuerySpec, limits: AgentLimits) -> None:
+    def __init__(
+        self, index: RetrievalIndex, spec: QuerySpec, limits: AgentLimits, *,
+        allow_unknown_entity: bool = False,
+    ) -> None:
         self.index = index
         self.limits = limits
         entity = spec.scope.entity
         self.cells = tuple(
-            cell for cell in index.snapshot.cells if cell.scope.entity in (None, entity)
+            cell for cell in index.snapshot.cells
+            if (allow_unknown_entity and entity is None) or cell.scope.entity in (None, entity)
         )
         self.entity = entity
 
@@ -192,13 +196,14 @@ def run_agent(
     question: str, spec: QuerySpec, index: RetrievalIndex, planner: Planner,
     *, dense: bool, limits: AgentLimits, budget: Resources, clock: Callable[[], int],
     deadline_ns: int, unresolved: tuple[str, ...] = (),
+    allow_unknown_entity: bool = False,
 ) -> AgentRun:
     """Collect only evidence actually returned by the allowed tools."""
     start = clock()
     deadline = min(deadline_ns, start + budget.milliseconds * 1_000_000)
     tools = _DENSE_TOOLS if dense else _READ_TOOLS
     names = tuple(tool.name for tool in tools)
-    navigation = NavigationTools(index, spec, limits)
+    navigation = NavigationTools(index, spec, limits, allow_unknown_entity=allow_unknown_entity)
     history: list[ToolExchange] = []
     observed: dict[CellAddress, EvidenceSpan] = {}
     model_calls = tool_calls = tokens = cost = 0
