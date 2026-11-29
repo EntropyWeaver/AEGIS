@@ -24,6 +24,7 @@ def _decode(data: bytes) -> list[dict]:
 
 def evaluate_repair(
     records: list[dict], raw_source: bytes, raw_baseline: bytes, corpus_path: Path, raw_gold: bytes, cohorts: dict,
+    *, schema: str = EXPERIMENT,
 ) -> dict:
     source, baseline = _decode(raw_source), _decode(raw_baseline)
     base_eval = evaluate_forced_retrieval(source, corpus_path, raw_gold, cohorts)
@@ -35,7 +36,7 @@ def evaluate_repair(
     if len(history) != len(baseline_rows) or set(history) != {case["id"] for case in base_eval["cases"]}:
         raise ValueError("Baseline cases do not match the retrieval trace")
     checks = {
-        "type": "collection", "schema": EXPERIMENT, "corpus_sha256": source[0]["corpus_sha256"],
+        "type": "collection", "schema": schema, "corpus_sha256": source[0]["corpus_sha256"],
         "source_mode": "bge", "min_shared_terms": MIN_SHARED_TERMS, "encoder": source[0]["encoder"],
         "source_trace_sha256": hashlib.sha256(raw_source).hexdigest(), "known_usd_micros": 0, "planner_calls": 0,
     }
@@ -72,7 +73,13 @@ def evaluate_repair(
             raise ValueError(f"Inconsistent repair for {case_id}")
         if eligible and before["run"]["outcome"] != "clarify":
             raise ValueError(f"Expected the original clarification for {case_id}")
-        if fact is None:
+        intent = repair.get("intent") if schema != EXPERIMENT else None
+        if intent is not None and intent["outcome"] == "abstain":
+            inferred = prior["scope"] | {"concept": intent["requested_concept"]}
+            after_outcome, after_correct = "abstain", inferred == label["scope"] and correct(
+                {"outcome": "abstain", "fact": None}, label, manifest,
+            )
+        elif fact is None:
             after_outcome, after_correct = before["run"]["outcome"], before["correct"]
         else:
             recorded_packet = prior["retrieval"]["bge"]["trace"]

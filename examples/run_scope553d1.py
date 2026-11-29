@@ -4,12 +4,13 @@ import argparse
 import hashlib
 import json
 import re
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from dataclasses import asdict, dataclass, replace
 from pathlib import Path
 from time import perf_counter_ns
+from typing import Literal
 
-from aegis.evidence import CellAddress, DocumentSnapshot, EvidenceSpan, GateResult, QuerySpec, verify_lookup
+from aegis.evidence import CellAddress, DocumentSnapshot, EvidenceSpan, GateResult, LookupScope, QuerySpec, verify_lookup
 from aegis.scope_resolution import ResolutionBasis, ScopeResolution, ScopeResolver, _normalize
 from examples.run_lookup import load_snapshot
 from examples.run_scope54 import SCOPE54, load_corpus, load_questions
@@ -32,11 +33,22 @@ class ConceptCandidate:
 
 
 @dataclass(frozen=True)
+class IntentCheck:
+    outcome: Literal["supported", "clarify", "abstain"]
+    reason: str
+    requested_concept: str | None = None
+
+
+IntentGuard = Callable[[str, LookupScope, DocumentSnapshot, tuple[ConceptCandidate, ...], str], IntentCheck]
+
+
+@dataclass(frozen=True)
 class RepairResult:
     reason: str
     candidates: tuple[ConceptCandidate, ...] = ()
     proposal: str | None = None
     gate: GateResult | None = None
+    intent: IntentCheck | None = None
 
 
 def _terms(text: str) -> set[str]:
@@ -52,6 +64,7 @@ def _scaled_unit_mention(text: str, unit: str) -> bool:
 
 def repair_concept(
     question: str, resolution: ScopeResolution, snapshot: DocumentSnapshot, packet: Sequence[EvidenceSpan],
+    *, intent_guard: IntentGuard | None = None,
 ) -> RepairResult:
     scope = resolution.spec.scope
     if scope.missing_fields() != ("concept",):
@@ -85,8 +98,11 @@ def repair_concept(
     if len(supported) > 1:
         return RepairResult("competing_concepts", candidates)
     concept = supported[0]
+    intent = intent_guard(question, scope, snapshot, candidates, concept) if intent_guard else None
+    if intent is not None and intent.outcome != "supported":
+        return RepairResult("intent_rejected", candidates, concept, intent=intent)
     gate = verify_lookup(QuerySpec(replace(scope, concept=concept)), snapshot, packet)
-    return RepairResult("verified" if gate.plan is not None else "verifier_rejected", candidates, concept, gate)
+    return RepairResult("verified" if gate.plan is not None else "verifier_rejected", candidates, concept, gate, intent)
 
 
 def _span(item: dict) -> EvidenceSpan:
@@ -96,16 +112,19 @@ def _span(item: dict) -> EvidenceSpan:
 def _repair_record(result: RepairResult) -> dict:
     gate = result.gate
     plan = gate.plan if gate is not None else None
-    return {
+    record = {
         "reason": result.reason, "candidates": [asdict(item) for item in result.candidates],
         "proposal": result.proposal,
         "gate": {"status": gate.status, "reasons": gate.reasons} if gate is not None else None,
         "fact": {"value": str(plan.value), "unit": plan.scope.unit,
                  "citations": [asdict(span) for span in plan.citations]} if plan is not None else None,
     }
+    if result.intent is not None:
+        record["intent"] = asdict(result.intent)
+    return record
 
 
-def replay(raw_trace: bytes, corpus_path: Path):
+def replay(raw_trace: bytes, corpus_path: Path, *, intent_guard: IntentGuard | None = None):
     corpus, digest = load_corpus(corpus_path)
     rows = iter(json.loads(line) for line in raw_trace.decode("utf-8-sig").splitlines())
     header = next(rows, {})
@@ -142,7 +161,7 @@ def replay(raw_trace: bytes, corpus_path: Path):
             trace = row["retrieval"]["bge"]["trace"]
             packet = tuple(_span(item) for item in trace["citations"]) if trace is not None else ()
             start = perf_counter_ns()
-            result = repair_concept(question["text"], resolution, snapshot, packet)
+            result = repair_concept(question["text"], resolution, snapshot, packet, intent_guard=intent_guard)
             elapsed_ms = (perf_counter_ns() - start) / 1_000_000
             yield {
                 "type": "case", "id": question["id"], "question": question["text"], "scope": scope,

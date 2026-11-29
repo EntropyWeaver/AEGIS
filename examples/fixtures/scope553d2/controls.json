@@ -1,0 +1,66 @@
+{
+  "schema": "aegis-concept-intent-controls-v1",
+  "documents": [
+    {
+      "id": "synthetic-particle-register",
+      "scope": {"entity": "lab register", "concept": null, "period": "2026", "section": "measured values", "unit": "kg", "value_kind": "value"},
+      "cells": [
+        {"concept": "alpha particle mass", "text": "4"},
+        {"concept": "beta particle mass", "text": "2"}
+      ],
+      "cases": [
+        {"id": "alpha", "question": "What is the alpha particle mass in kg?", "packet": [1], "expected": "answer", "value": "4"},
+        {"id": "unspecified", "question": "What is the particle mass in kg?", "packet": [1], "expected": "clarify"},
+        {"id": "dark-matter", "question": "What is the dark matter particle mass in kg?", "packet": [1], "expected": "abstain"},
+        {"id": "beta-absent-packet", "question": "What is the beta particle mass in kg?", "packet": [1], "expected": "abstain"},
+        {"id": "beta-present-packet", "question": "What is the beta particle mass in kg?", "packet": [2], "expected": "answer", "value": "2"},
+        {"id": "negated", "question": "What is the particle mass in kg, excluding the alpha particle mass?", "packet": [1], "expected": "clarify"}
+      ]
+    },
+    {
+      "id": "synthetic-observatory",
+      "scope": {"entity": "observatory", "concept": null, "period": "2026", "section": "orbit ledger", "unit": "km", "value_kind": "value"},
+      "cells": [
+        {"concept": "saturn orbital radius", "text": "1434000000"},
+        {"concept": "saturn orbital radius", "text": "1434", "unit": "million km"},
+        {"concept": "jupiter orbital radius", "text": "779000000"}
+      ],
+      "cases": [
+        {"id": "km", "question": "What is the Saturn orbital radius in km?", "packet": [1, 2], "expected": "answer", "value": "1434000000"},
+        {"id": "unresolved-million-km", "question": "What is the Saturn orbital radius in million km?", "packet": [1, 2], "expected": "clarify"},
+        {"id": "resolved-million-km", "question": "What is the Saturn orbital radius in million km?", "scope": {"unit": "million km"}, "packet": [1, 2], "expected": "answer", "value": "1434"},
+        {"id": "unspecified-orbit", "question": "What is the orbital radius in km?", "packet": [1], "expected": "clarify"}
+      ]
+    },
+    {
+      "id": "synthetic-device-manual",
+      "scope": {"entity": "device manual", "concept": null, "period": "edition 2", "section": "timing table", "unit": "seconds", "value_kind": "value"},
+      "cells": [
+        {"concept": "automatic retry delay", "text": "8"},
+        {"concept": "automatic retry delay", "text": "12", "period": "edition 3"},
+        {"concept": "manual retry delay", "text": "6"}
+      ],
+      "cases": [
+        {"id": "edition-2", "question": "What is the automatic retry delay in edition 2?", "packet": [1, 2], "expected": "answer", "value": "8"},
+        {"id": "edition-3", "question": "What is the automatic retry delay in edition 3?", "scope": {"period": "edition 3"}, "packet": [1, 2], "expected": "answer", "value": "12"},
+        {"id": "edition-3-absent-packet", "question": "What is the automatic retry delay in edition 3?", "scope": {"period": "edition 3"}, "packet": [1], "expected": "clarify"},
+        {"id": "unspecified-retry", "question": "What is the retry delay in edition 2?", "packet": [1], "expected": "clarify"}
+      ]
+    },
+    {
+      "id": "synthetic-lease",
+      "scope": {"entity": "sample lease", "concept": null, "period": "current edition", "section": "(5)(b)(2)", "unit": "days", "value_kind": "value"},
+      "cells": [
+        {"concept": "tenant breach notice deadline", "text": "21"},
+        {"concept": "landlord breach notice deadline", "text": "14", "section": "(5)(b)(3)"},
+        {"concept": "tenant consent notice deadline", "text": "28", "section": "(5)(b)(3)"}
+      ],
+      "cases": [
+        {"id": "unique-section", "question": "Under (5)(b)(2), how long is allowed for the breach notice?", "packet": [1, 2], "expected": "answer", "value": "21"},
+        {"id": "missing-section-anchor", "question": "How long is allowed for the breach notice?", "packet": [1], "expected": "clarify"},
+        {"id": "multiple-concepts-in-section", "question": "Under (5)(b)(3), how long is allowed for the breach notice?", "scope": {"section": "(5)(b)(3)"}, "packet": [2], "expected": "clarify"},
+        {"id": "rival-explicit-section", "question": "Under (5)(b)(3), how long is allowed for the breach notice?", "packet": [1, 2], "expected": "clarify"}
+      ]
+    }
+  ]
+}
