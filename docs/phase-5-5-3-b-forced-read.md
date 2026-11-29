@@ -6,6 +6,51 @@ Las referencias, las 45 pérdidas respondibles y los 62 controles
 se cargan en el evaluador. El runner recibe las preguntas originales,
 los documentos asignados y lo que infiere `literal-scope-v2`.
 
+## Resultados
+
+La corrida cubrió los 107 casos y la suite completa aprobó 73 pruebas,
+incluida la prueba de BGE real. READ usó el tokenizer del mismo
+encoder que A y un planificador determinista. Hubo 399 decisiones
+simuladas, 292 llamadas a herramientas locales y 0 USD de API.
+
+| Resultado en las 45 pérdidas respondibles | Casos |
+| --- | ---: |
+| Cita de referencia entre los localizadores de Grep | 22/45 |
+| Cita de referencia leída por ReadRange | 20/45 |
+| Cita de referencia en el paquete de READ | 19/45 |
+
+Tres citas localizadas quedaron fuera de la ventana elegida.
+En el caso del año de Plutón, la ventana leyó la cita esperada aunque
+Grep no la localizó. La celda quedó después de las ocho semillas
+seleccionadas para el paquete, que ocupó 274 tokens.
+
+| Referencia en A | Cita en su paquete | Aciertos compartidos con READ | Solo READ | Solo la referencia |
+| --- | ---: | ---: | ---: | ---: |
+| BM25 | 34/45 | 17 | 2 | 17 |
+| BGE | 40/45 | 18 | 1 | 22 |
+| RRF | 38/45 | 18 | 1 | 20 |
+
+La precondición fallida de CPython fue el único acierto exclusivo de
+READ frente a los tres paquetes de A. Grep buscó `condition`,
+localizó la fila y la ventana la llevó al paquete. La unión
+retrospectiva de todos los paquetes pasó de 42/45 a 43/45. Esa unión
+combina paquetes distintos. La resolución DNS y el envío de correo
+por el cliente siguieron fuera de los paquetes medidos.
+
+READ conservó las citas de las 18 respuestas previas correctas.
+En 10 de las 45 pérdidas, READ y BGE encontraron la cita de
+referencia y READ aportó al menos una celda adicional. Su utilidad
+semántica sigue sin evaluar. En los 44 controles restantes, READ
+produjo 28 paquetes y 16 búsquedas vacías de Grep. En todo el
+conjunto hubo 29 búsquedas vacías y cero fallos operativos.
+
+La latencia local p50/p95 de navegación y empaquetado fue
+0,80/3,08 ms sobre 107 casos y 0,77/3,13 ms sobre las 45 pérdidas.
+Corresponde a esta política local de un único Grep y una ventana
+de hasta cinco líneas. Los resultados caracterizan su capacidad de
+entregar evidencia. La medición de respuestas correctamente
+fundamentadas requiere resolver y verificar el alcance.
+
 ## Política experimental
 
 Se llama a `run_agent` con un planificador local, sin proveedor de API.
@@ -52,7 +97,7 @@ etiqueta para afirmar que ese contexto resuelve la intención.
 python -m pip install -e ".[graph,bge]"
 mkdir -p runs
 export LANGSMITH_TRACING=false OMP_NUM_THREADS=2 MKL_NUM_THREADS=2
-python -m unittest discover -s tests -v
+AEGIS_TEST_BGE=1 python -m unittest discover -s tests -v
 python -m examples.run_scope553b --offline-encoder > runs/AEGIS-5.5.3-B-read.jsonl
 python -m examples.evaluate_scope553b runs/AEGIS-5.5.3-B-read.jsonl \
   --local runs/AEGIS-5.5.3-A-recuperacion-local.jsonl > runs/scope553b-summary.json
@@ -60,9 +105,8 @@ python -m examples.evaluate_scope553b runs/AEGIS-5.5.3-B-read.jsonl \
 
 La traza de A corresponde a la corrida con BGE publicada en
 su informe. Se puede reproducir con `examples.run_scope553a`.
-Omite `--offline-encoder` en la primera corrida si BGE aún no está
-en caché. El intérprete y los paquetes deben estar disponibles
-para ejecutar la suite y medir el resultado real.
+Si los pesos aún no están en caché, carga el modelo antes de la prueba
+opcional de BGE con `python -c 'from aegis.bge import BGEEncoder; BGEEncoder()'`.
 
-Estado actual del checkpoint. Implementación preparada para pruebas
-y corrida. Las métricas de READ están pendientes de ejecución.
+- SHA-256 de la traza READ `60143a0bfe7dc940e9cd36824209bb89f160edd6a7de3347379bae7b558bc2e0`
+- SHA-256 de la traza A `c763a25cfcffb99d9caf89fea196a79ebef8c2d8317d4cb74b35117b9a96f62a`
