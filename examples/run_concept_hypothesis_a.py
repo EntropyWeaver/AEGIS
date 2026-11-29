@@ -164,7 +164,7 @@ def replay(raw_source: bytes, raw_d2: bytes, corpus_path: Path, *, raw_descripti
         raise ValueError("Unexpected entries after final document")
 
 
-def conservative_rank(scores: dict[str, float], expected: str) -> int | None:
+def conservative_rank[Label](scores: dict[Label, float], expected: Label) -> int | None:
     """Score ties at their last position to avoid credit from alphabetical order."""
     if expected not in scores:
         return None
