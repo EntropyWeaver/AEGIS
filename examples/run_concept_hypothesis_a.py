@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from collections import defaultdict
+from collections.abc import Mapping, Sequence
 from dataclasses import asdict, dataclass, replace
 from math import isclose
 from pathlib import Path
@@ -20,6 +21,8 @@ from examples.run_scope553d2 import EXPERIMENT as D2_SCHEMA
 
 
 EXPERIMENT = "aegis-concept-catalog-ranking-v1"
+ENRICHMENT_EXPERIMENT = "aegis-concept-description-ranking-v1"
+DESCRIPTION_SCHEMA = "aegis-concept-descriptions-v1"
 MIN_LEAD_TERMS = 2
 LEAD_RATIO = 1.5
 
@@ -33,11 +36,14 @@ class Candidate:
 
 
 class ConceptRanker:
-    def __init__(self, snapshot: DocumentSnapshot) -> None:
+    def __init__(self, snapshot: DocumentSnapshot, descriptions: Mapping[str, Sequence[str]] | None = None) -> None:
         labels = sorted({cell.scope.concept for cell in snapshot.cells if cell.scope.concept is not None})
+        descriptions = descriptions or {}
+        if not descriptions.keys() <= set(labels):
+            raise ValueError("Description contains a concept outside the existing catalog")
         self.addresses = {label: CellAddress(1, i, 1) for i, label in enumerate(labels, 1)}
         self.labels = {address: label for label, address in self.addresses.items()}
-        self.terms = {label: _terms(label) for label in labels}
+        self.terms = {label: _terms(label) | set(descriptions.get(label, ())) for label in labels}
         self.compatible: dict[LookupScope, set[str]] = defaultdict(set)
         for cell in snapshot.cells:
             if cell.scope.concept is not None:
@@ -76,7 +82,7 @@ def _matches(row: dict, expected: dict) -> bool:
     return all(row.get(key) == value for key, value in expected.items())
 
 
-def replay(raw_source: bytes, raw_d2: bytes, corpus_path: Path):
+def replay(raw_source: bytes, raw_d2: bytes, corpus_path: Path, *, raw_descriptions: bytes | None = None):
     source, d2 = _decode(raw_source), _decode(raw_d2)
     corpus, corpus_hash = load_corpus(corpus_path)
     source_hash = hashlib.sha256(raw_source).hexdigest()
@@ -87,11 +93,20 @@ def replay(raw_source: bytes, raw_d2: bytes, corpus_path: Path):
         "schema": D2_SCHEMA, "corpus_sha256": corpus_hash, "source_trace_sha256": source_hash, "source_mode": "bge",
     }):
         raise ValueError("Expected paired source and D.2 traces")
-    yield {
+    header = {
         "type": "collection", "schema": EXPERIMENT, "corpus_sha256": corpus_hash, "source_sha256": source_hash,
         "d2_sha256": hashlib.sha256(raw_d2).hexdigest(), "min_lead_terms": MIN_LEAD_TERMS, "lead_ratio": LEAD_RATIO,
         "planner_calls": 0, "known_usd_micros": 0,
     }
+    description_docs = {}
+    if raw_descriptions is not None:
+        descriptions = json.loads(raw_descriptions)
+        description_docs = descriptions["documents"]
+        if (descriptions["schema"] != DESCRIPTION_SCHEMA or not description_docs
+                or description_docs.keys() - set(source[0]["document_ids"])):
+            raise ValueError("Expected descriptions for existing documents")
+        header |= {"schema": ENRICHMENT_EXPERIMENT, "description_sha256": hashlib.sha256(raw_descriptions).hexdigest()}
+    yield header
     paired = iter(zip(source[1:], d2[1:], strict=True))
     for doc in corpus["documents"]:
         snapshot = load_snapshot(corpus_path.parent / doc["document"])
@@ -105,7 +120,21 @@ def replay(raw_source: bytes, raw_d2: bytes, corpus_path: Path):
             raise ValueError(f"Unexpected manifest for {doc['id']}")
         started = perf_counter_ns()
         ranker = ConceptRanker(snapshot)
-        yield manifest | {"index_ms": (perf_counter_ns() - started) / 1_000_000}
+        manifest["index_ms"] = (perf_counter_ns() - started) / 1_000_000
+        rankers = {"packet": ranker, "catalog": ranker}
+        if raw_descriptions is not None:
+            supplement = description_docs.get(doc["id"])
+            terms = {name: item["terms"] for name, item in supplement["concepts"].items()} if supplement else {}
+            if supplement:
+                fixture = json.loads((corpus_path.parent / doc["document"]).read_bytes())
+                if supplement["snapshot_source_sha256"] != fixture["source"]["payload_sha256"]:
+                    raise ValueError(f"Description provenance does not match {doc['id']}")
+            started = perf_counter_ns()
+            rankers["enriched"] = ConceptRanker(snapshot, terms)
+            manifest["enriched_index_ms"] = (perf_counter_ns() - started) / 1_000_000
+            manifest["description_basis"] = supplement["basis"] if supplement else None
+            manifest["described_concepts"] = sorted(name for name, words in terms.items() if words)
+        yield manifest
         for question in questions:
             before, frozen = next(paired)
             common = {"type": "case", "id": question["id"], "question": question["text"], "scope": frozen["scope"]}
@@ -123,9 +152,9 @@ def replay(raw_source: bytes, raw_d2: bytes, corpus_path: Path):
                     raise ValueError(f"Invalid packet provenance for {doc['id']}/{question['id']}")
                 packet = {cell.scope.concept for cell in cells
                           if cell.scope.concept is not None and replace(cell.scope, concept=None) == scope}
-                for arm in ("packet", "catalog"):
+                for arm, active in rankers.items():
                     started = perf_counter_ns()
-                    ranking = ranker.rank(question["text"], scope, packet, catalog=arm == "catalog")
+                    ranking = active.rank(question["text"], scope, packet, catalog=arm != "packet")
                     lead = strong_lead(ranking)
                     elapsed = (perf_counter_ns() - started) / 1_000_000
                     output["arms"][arm] = {"leader": ranking[0].concept if lead else None,
@@ -148,8 +177,10 @@ def main() -> None:
     parser.add_argument("source", type=Path)
     parser.add_argument("d2", type=Path)
     parser.add_argument("--corpus", type=Path, default=SCOPE54 / "manifest.json")
+    parser.add_argument("--descriptions", type=Path)
     args = parser.parse_args()
-    for row in replay(args.source.read_bytes(), args.d2.read_bytes(), args.corpus):
+    raw_descriptions = args.descriptions.read_bytes() if args.descriptions is not None else None
+    for row in replay(args.source.read_bytes(), args.d2.read_bytes(), args.corpus, raw_descriptions=raw_descriptions):
         print(json.dumps(row))
 
 

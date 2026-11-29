@@ -50,3 +50,25 @@ class ConceptRankingTests(unittest.TestCase):
         self.assertEqual(conservative_rank(ranks, "alpha particle mass"), 2)
         self.assertEqual(conservative_rank(ranks, "beta particle mass"), 2)
         self.assertIsNone(conservative_rank(ranks, "gamma particle mass"))
+
+    def test_descriptions_add_vocabulary_with_the_same_scope_and_catalog(self):
+        snapshot = DocumentSnapshot("sample", (
+            self.cell(1, "orbital period"),
+            self.cell(2, "rotation period"),
+            self.cell(3, "length of day", unit="hours"),
+        ))
+        question = "What is the time between successive meridian crossings?"
+        baseline = ConceptRanker(snapshot)
+        tested = ConceptRanker(snapshot, {
+            "orbital period": ("year", "trajectory"),
+            "rotation period": ("meridian", "crossings"),
+            "length of day": ("meridian", "crossings"),
+        })
+        self.assertEqual(baseline.addresses, tested.addresses)
+        self.assertEqual(baseline.compatible, tested.compatible)
+        self.assertEqual(baseline.rank(question, self.scope, set(), catalog=True), ())
+        ranking = tested.rank(question, self.scope, set(), catalog=True)
+        self.assertEqual([candidate.concept for candidate in ranking], ["rotation period"])
+        self.assertEqual(ranking[0].shared_terms, ("crossings", "meridian"))
+        with self.assertRaises(ValueError):
+            ConceptRanker(snapshot, {"absent concept": ("new",)})

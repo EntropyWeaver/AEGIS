@@ -1,0 +1,1253 @@
+{
+  "schema": "aegis-concept-descriptions-v1",
+  "documents": {
+    "cpython-http": {
+      "basis": "original_bytes",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Lib/http/__init__.py",
+      "capture_sha256": "17f4f6832cfc84b5b9600414bab80b77e67ccb611bdfed10a3f2beca9d0d568b",
+      "snapshot_source_sha256": "17f4f6832cfc84b5b9600414bab80b77e67ccb611bdfed10a3f2beca9d0d568b",
+      "concepts": {
+        "accepted": {
+          "locator": "L64-L65",
+          "terms": [
+            "continues",
+            "line",
+            "off",
+            "processing",
+            "request"
+          ]
+        },
+        "already reported": {
+          "locator": "L72-L72",
+          "terms": []
+        },
+        "bad gateway": {
+          "locator": "L157-L158",
+          "terms": [
+            "another",
+            "invalid",
+            "proxy",
+            "responses",
+            "server"
+          ]
+        },
+        "bad request": {
+          "locator": "L92-L93",
+          "terms": [
+            "method",
+            "syntax",
+            "unsupported"
+          ]
+        },
+        "conflict": {
+          "locator": "L111-L111",
+          "terms": [
+            "request"
+          ]
+        },
+        "continue": {
+          "locator": "L55-L55",
+          "terms": [
+            "please",
+            "received",
+            "request"
+          ]
+        },
+        "created": {
+          "locator": "L63-L63",
+          "terms": [
+            "document",
+            "follows",
+            "url"
+          ]
+        },
+        "early hints": {
+          "locator": "L59-L59",
+          "terms": []
+        },
+        "expectation failed": {
+          "locator": "L127-L128",
+          "terms": [
+            "be",
+            "condition",
+            "could",
+            "expect",
+            "not",
+            "satisfied"
+          ]
+        },
+        "failed dependency": {
+          "locator": "L135-L135",
+          "terms": []
+        },
+        "forbidden": {
+          "locator": "L98-L99",
+          "terms": [
+            "authorization",
+            "help",
+            "not",
+            "request",
+            "will"
+          ]
+        },
+        "found": {
+          "locator": "L80-L80",
+          "terms": [
+            "list",
+            "moved",
+            "object",
+            "see",
+            "temporarily",
+            "uri"
+          ]
+        },
+        "gateway timeout": {
+          "locator": "L161-L162",
+          "terms": [
+            "not",
+            "receive",
+            "response",
+            "server",
+            "timely"
+          ]
+        },
+        "gone": {
+          "locator": "L112-L113",
+          "terms": [
+            "been",
+            "exists",
+            "has",
+            "longer",
+            "no",
+            "permanently",
+            "removed",
+            "uri"
+          ]
+        },
+        "http version not supported": {
+          "locator": "L163-L164",
+          "terms": [
+            "cannot",
+            "fulfill",
+            "request"
+          ]
+        },
+        "im a teapot": {
+          "locator": "L129-L130",
+          "terms": [
+            "because",
+            "brew",
+            "coffee",
+            "refuses",
+            "server"
+          ]
+        },
+        "im used": {
+          "locator": "L73-L73",
+          "terms": []
+        },
+        "insufficient storage": {
+          "locator": "L166-L166",
+          "terms": []
+        },
+        "internal server error": {
+          "locator": "L153-L154",
+          "terms": [
+            "got",
+            "itself",
+            "trouble"
+          ]
+        },
+        "length required": {
+          "locator": "L114-L115",
+          "terms": [
+            "client",
+            "content",
+            "must",
+            "specify"
+          ]
+        },
+        "locked": {
+          "locator": "L134-L134",
+          "terms": []
+        },
+        "loop detected": {
+          "locator": "L167-L167",
+          "terms": []
+        },
+        "method not allowed": {
+          "locator": "L102-L103",
+          "terms": [
+            "invalid",
+            "resource",
+            "specified",
+            "this"
+          ]
+        },
+        "misdirected request": {
+          "locator": "L131-L132",
+          "terms": [
+            "able",
+            "not",
+            "produce",
+            "response",
+            "server"
+          ]
+        },
+        "moved permanently": {
+          "locator": "L78-L79",
+          "terms": [
+            "list",
+            "object",
+            "see",
+            "uri"
+          ]
+        },
+        "multi status": {
+          "locator": "L71-L71",
+          "terms": []
+        },
+        "multiple choices": {
+          "locator": "L76-L77",
+          "terms": [
+            "has",
+            "list",
+            "object",
+            "resources",
+            "see",
+            "several",
+            "uri"
+          ]
+        },
+        "network authentication required": {
+          "locator": "L169-L171",
+          "terms": [
+            "access",
+            "authenticate",
+            "client",
+            "gain",
+            "needs"
+          ]
+        },
+        "no content": {
+          "locator": "L68-L68",
+          "terms": [
+            "follows",
+            "fulfilled",
+            "nothing",
+            "request"
+          ]
+        },
+        "non authoritative information": {
+          "locator": "L66-L67",
+          "terms": [
+            "cache",
+            "fulfilled",
+            "request"
+          ]
+        },
+        "not acceptable": {
+          "locator": "L104-L105",
+          "terms": [
+            "available",
+            "format",
+            "preferred",
+            "uri"
+          ]
+        },
+        "not extended": {
+          "locator": "L168-L168",
+          "terms": []
+        },
+        "not found": {
+          "locator": "L100-L101",
+          "terms": [
+            "given",
+            "matches",
+            "nothing",
+            "uri"
+          ]
+        },
+        "not implemented": {
+          "locator": "L155-L156",
+          "terms": [
+            "operation",
+            "server",
+            "support",
+            "this"
+          ]
+        },
+        "not modified": {
+          "locator": "L82-L83",
+          "terms": [
+            "changed",
+            "document",
+            "given",
+            "has",
+            "since",
+            "time"
+          ]
+        },
+        "ok": {
+          "locator": "L62-L62",
+          "terms": [
+            "document",
+            "follows",
+            "fulfilled",
+            "request"
+          ]
+        },
+        "partial content": {
+          "locator": "L70-L70",
+          "terms": [
+            "follows"
+          ]
+        },
+        "payment required": {
+          "locator": "L96-L97",
+          "terms": [
+            "charging",
+            "no",
+            "schemes",
+            "see"
+          ]
+        },
+        "permanent redirect": {
+          "locator": "L88-L89",
+          "terms": [
+            "list",
+            "moved",
+            "object",
+            "permanently",
+            "see",
+            "uri"
+          ]
+        },
+        "precondition failed": {
+          "locator": "L116-L117",
+          "terms": [
+            "false",
+            "headers"
+          ]
+        },
+        "precondition required": {
+          "locator": "L138-L139",
+          "terms": [
+            "be",
+            "conditional",
+            "origin",
+            "request",
+            "requires",
+            "server"
+          ]
+        },
+        "processing": {
+          "locator": "L58-L58",
+          "terms": []
+        },
+        "proxy authentication required": {
+          "locator": "L106-L108",
+          "terms": [
+            "authenticate",
+            "before",
+            "must",
+            "proceeding",
+            "this",
+            "you"
+          ]
+        },
+        "request entity too large": {
+          "locator": "L118-L119",
+          "terms": []
+        },
+        "request header fields too large": {
+          "locator": "L143-L146",
+          "terms": [
+            "because",
+            "its",
+            "process",
+            "server",
+            "unwilling"
+          ]
+        },
+        "request timeout": {
+          "locator": "L109-L110",
+          "terms": [
+            "again",
+            "later",
+            "out",
+            "timed",
+            "try"
+          ]
+        },
+        "request uri too long": {
+          "locator": "L120-L121",
+          "terms": []
+        },
+        "requested range not satisfiable": {
+          "locator": "L124-L126",
+          "terms": [
+            "cannot",
+            "request",
+            "satisfy"
+          ]
+        },
+        "reset content": {
+          "locator": "L69-L69",
+          "terms": [
+            "clear",
+            "form",
+            "further",
+            "input"
+          ]
+        },
+        "see other": {
+          "locator": "L81-L81",
+          "terms": [
+            "list",
+            "method",
+            "moved",
+            "object",
+            "url"
+          ]
+        },
+        "service unavailable": {
+          "locator": "L159-L160",
+          "terms": [
+            "cannot",
+            "due",
+            "high",
+            "load",
+            "process",
+            "request",
+            "server"
+          ]
+        },
+        "switching protocols": {
+          "locator": "L56-L57",
+          "terms": [
+            "header",
+            "new",
+            "obey",
+            "protocol",
+            "upgrade"
+          ]
+        },
+        "temporary redirect": {
+          "locator": "L86-L87",
+          "terms": [
+            "list",
+            "moved",
+            "object",
+            "see",
+            "temporarily",
+            "uri"
+          ]
+        },
+        "too early": {
+          "locator": "L136-L136",
+          "terms": []
+        },
+        "too many requests": {
+          "locator": "L140-L142",
+          "terms": [
+            "amount",
+            "given",
+            "has",
+            "limiting",
+            "rate",
+            "sent",
+            "time",
+            "user"
+          ]
+        },
+        "unauthorized": {
+          "locator": "L94-L95",
+          "terms": [
+            "authorization",
+            "no",
+            "permission",
+            "schemes",
+            "see"
+          ]
+        },
+        "unavailable for legal reasons": {
+          "locator": "L147-L150",
+          "terms": [
+            "access",
+            "consequence",
+            "demand",
+            "denying",
+            "resource",
+            "server"
+          ]
+        },
+        "unprocessable entity": {
+          "locator": "L133-L133",
+          "terms": []
+        },
+        "unsupported media type": {
+          "locator": "L122-L123",
+          "terms": [
+            "body",
+            "entity",
+            "format"
+          ]
+        },
+        "upgrade required": {
+          "locator": "L137-L137",
+          "terms": []
+        },
+        "use proxy": {
+          "locator": "L84-L85",
+          "terms": [
+            "access",
+            "location",
+            "must",
+            "resource",
+            "specified",
+            "this",
+            "you"
+          ]
+        },
+        "variant also negotiates": {
+          "locator": "L165-L165",
+          "terms": []
+        }
+      }
+    },
+    "sqlite-limits": {
+      "basis": "original_bytes",
+      "url": "https://raw.githubusercontent.com/sqlite/sqlite/version-3.46.0/src/sqliteLimit.h",
+      "capture_sha256": "146e9167129425c4dbbb45573404f5f4766f9325524f1d046881903cdc3f867c",
+      "snapshot_source_sha256": "146e9167129425c4dbbb45573404f5f4766f9325524f1d046881903cdc3f867c",
+      "concepts": {
+        "sqlite default cache size": {
+          "locator": "L96-L104",
+          "terms": [
+            "altered",
+            "be",
+            "bytes",
+            "can",
+            "compile",
+            "database",
+            "implementation",
+            "limited",
+            "main",
+            "maximum",
+            "means",
+            "memory",
+            "number",
+            "options",
+            "pages",
+            "suggested",
+            "table",
+            "tables",
+            "temporary",
+            "time",
+            "use",
+            "using"
+          ]
+        },
+        "sqlite default page size": {
+          "locator": "L155-L157",
+          "terms": [
+            "database"
+          ]
+        },
+        "sqlite default wal autocheckpoint": {
+          "locator": "L109-L112",
+          "terms": [
+            "accumulate",
+            "before",
+            "checkpointing",
+            "database",
+            "file",
+            "frames",
+            "log",
+            "mode",
+            "number"
+          ]
+        },
+        "sqlite max attached": {
+          "locator": "L117-L122",
+          "terms": [
+            "allow",
+            "be",
+            "because",
+            "between",
+            "bit",
+            "bound",
+            "counted",
+            "counts",
+            "databases",
+            "extra",
+            "has",
+            "have",
+            "integer",
+            "main",
+            "maximum",
+            "must",
+            "number",
+            "signed",
+            "temp",
+            "this",
+            "upper",
+            "using",
+            "value",
+            "we"
+          ]
+        },
+        "sqlite max column": {
+          "locator": "L27-L43",
+          "terms": [
+            "above",
+            "any",
+            "case",
+            "clause",
+            "clauses",
+            "columns",
+            "database",
+            "described",
+            "dozen",
+            "few",
+            "group",
+            "hard",
+            "have",
+            "having",
+            "here",
+            "if",
+            "index",
+            "insert",
+            "limit",
+            "maximum",
+            "more",
+            "most",
+            "no",
+            "normalized",
+            "not",
+            "number",
+            "order",
+            "other",
+            "people",
+            "point",
+            "result",
+            "select",
+            "set",
+            "should",
+            "situations",
+            "so",
+            "statement",
+            "table",
+            "tell",
+            "terms",
+            "than",
+            "that",
+            "there",
+            "this",
+            "update",
+            "upper",
+            "usually",
+            "values",
+            "view",
+            "well",
+            "will",
+            "you"
+          ]
+        },
+        "sqlite max compound select": {
+          "locator": "L69-L76",
+          "terms": [
+            "any",
+            "can",
+            "code",
+            "disable",
+            "each",
+            "generator",
+            "has",
+            "if",
+            "large",
+            "level",
+            "limit",
+            "maximum",
+            "more",
+            "most",
+            "never",
+            "number",
+            "one",
+            "overflow",
+            "practice",
+            "recursion",
+            "result",
+            "sql",
+            "stack",
+            "statement",
+            "statements",
+            "term",
+            "terms",
+            "than",
+            "too",
+            "use",
+            "value"
+          ]
+        },
+        "sqlite max default page size": {
+          "locator": "L166-L172",
+          "terms": [
+            "atomic",
+            "based",
+            "certain",
+            "characteristics",
+            "choose",
+            "constant",
+            "creates",
+            "databases",
+            "device",
+            "explicitly",
+            "however",
+            "if",
+            "its",
+            "larger",
+            "maximum",
+            "may",
+            "no",
+            "ordinarily",
+            "own",
+            "provided",
+            "sector",
+            "support",
+            "this",
+            "value",
+            "will",
+            "write"
+          ]
+        },
+        "sqlite max expr depth": {
+          "locator": "L59-L64",
+          "terms": [
+            "but",
+            "complexity",
+            "expression",
+            "extent",
+            "length",
+            "limit",
+            "limited",
+            "limits",
+            "maximum",
+            "means",
+            "more",
+            "no",
+            "place",
+            "severe",
+            "some",
+            "sometime",
+            "sql",
+            "that",
+            "there",
+            "this",
+            "tree",
+            "value",
+            "want",
+            "you"
+          ]
+        },
+        "sqlite max function arg": {
+          "locator": "L89-L91",
+          "terms": [
+            "arguments",
+            "maximum",
+            "number",
+            "sql"
+          ]
+        },
+        "sqlite max length": {
+          "locator": "L16-L22",
+          "terms": [
+            "ability",
+            "also",
+            "bit",
+            "blob",
+            "bytes",
+            "count",
+            "hard",
+            "index",
+            "integer",
+            "limit",
+            "limits",
+            "maximum",
+            "row",
+            "signed",
+            "size",
+            "table",
+            "text",
+            "this"
+          ]
+        },
+        "sqlite max like pattern length": {
+          "locator": "L193-L196",
+          "terms": [
+            "bytes",
+            "glob",
+            "maximum",
+            "operator"
+          ]
+        },
+        "sqlite max page count": {
+          "locator": "L182-L188",
+          "terms": [
+            "be",
+            "can",
+            "database",
+            "default",
+            "file",
+            "just",
+            "lowered",
+            "macro",
+            "maximum",
+            "number",
+            "one",
+            "pages",
+            "pragma",
+            "raised",
+            "really",
+            "run",
+            "that",
+            "this",
+            "time",
+            "using",
+            "value"
+          ]
+        },
+        "sqlite max page size": {
+          "locator": "L138-L148",
+          "terms": [
+            "able",
+            "aborted",
+            "allowed",
+            "be",
+            "bit",
+            "bound",
+            "bytes",
+            "change",
+            "compile",
+            "compiled",
+            "corruption",
+            "could",
+            "crashes",
+            "creates",
+            "database",
+            "default",
+            "different",
+            "each",
+            "earlier",
+            "grounds",
+            "if",
+            "imposed",
+            "incompatible",
+            "instance",
+            "lead",
+            "library",
+            "limit",
+            "longer",
+            "maximum",
+            "no",
+            "not",
+            "offsets",
+            "operating",
+            "permitted",
+            "process",
+            "rollback",
+            "technically",
+            "that",
+            "then",
+            "this",
+            "time",
+            "transaction",
+            "upper",
+            "use",
+            "user",
+            "value",
+            "versions",
+            "will",
+            "within"
+          ]
+        },
+        "sqlite max sql length": {
+          "locator": "L48-L54",
+          "terms": [
+            "be",
+            "bytes",
+            "case",
+            "limit",
+            "longer",
+            "maximum",
+            "no",
+            "not",
+            "off",
+            "possible",
+            "setting",
+            "single",
+            "statement",
+            "that",
+            "this",
+            "true",
+            "turn",
+            "used",
+            "value",
+            "zero"
+          ]
+        },
+        "sqlite max trigger depth": {
+          "locator": "L201-L207",
+          "terms": [
+            "able",
+            "all",
+            "any",
+            "be",
+            "executed",
+            "fire",
+            "itself",
+            "maximum",
+            "may",
+            "means",
+            "no",
+            "not",
+            "program",
+            "programs",
+            "recursion",
+            "that",
+            "triggers",
+            "value",
+            "will"
+          ]
+        },
+        "sqlite max variable number": {
+          "locator": "L128-L133",
+          "terms": [
+            "accept",
+            "be",
+            "believe",
+            "bit",
+            "but",
+            "can",
+            "exceeds",
+            "expr",
+            "extra",
+            "hold",
+            "if",
+            "integer",
+            "large",
+            "maximum",
+            "nnn",
+            "otherwise",
+            "parser",
+            "required",
+            "signed",
+            "space",
+            "structure",
+            "that",
+            "then",
+            "value",
+            "we",
+            "wildcard",
+            "will"
+          ]
+        },
+        "sqlite max vdbe op": {
+          "locator": "L81-L84",
+          "terms": [
+            "currently",
+            "enforced",
+            "maximum",
+            "not",
+            "number",
+            "opcodes",
+            "program"
+          ]
+        }
+      }
+    },
+    "nasa-metric": {
+      "basis": "official_linked_notes",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html",
+      "capture_sha256": "8f049131552bb5b2df1ee22abb6f6727b996e6eec8aa9d499671b984db5e73c1",
+      "snapshot_source_sha256": "4eec48c665260ca52ba0fcefe30bfb0a04fba2fff28c4a5f4236f0b6dad81518",
+      "concepts": {
+        "aphelion": {
+          "locator": "Perihelion, Aphelion",
+          "terms": [
+            "about",
+            "above",
+            "closest",
+            "distance",
+            "furthest",
+            "orbit",
+            "planet",
+            "points",
+            "see",
+            "sun"
+          ]
+        },
+        "density": {
+          "locator": "Density",
+          "terms": [
+            "atmosphere",
+            "average",
+            "but",
+            "cubic",
+            "divided",
+            "earth",
+            "foot",
+            "gravity",
+            "here",
+            "including",
+            "kilograms",
+            "mass",
+            "material",
+            "measures",
+            "meter",
+            "not",
+            "one",
+            "planet",
+            "planets",
+            "pound",
+            "pounds",
+            "represent",
+            "speaking",
+            "strictly",
+            "terrestrial",
+            "under",
+            "used",
+            "volume",
+            "weight",
+            "whole"
+          ]
+        },
+        "diameter": {
+          "locator": "Diameter",
+          "terms": [
+            "center",
+            "distance",
+            "equator",
+            "kilometers",
+            "miles",
+            "one",
+            "opposite",
+            "planet",
+            "point",
+            "side",
+            "through"
+          ]
+        },
+        "distance from sun": {
+          "locator": "Distance from Sun",
+          "terms": [
+            "all",
+            "also",
+            "aphelion",
+            "average",
+            "axis",
+            "between",
+            "circular",
+            "closest",
+            "elliptical",
+            "furthest",
+            "have",
+            "kilometers",
+            "known",
+            "major",
+            "midway",
+            "miles",
+            "millions",
+            "not",
+            "orbit",
+            "orbits",
+            "perfectly",
+            "perihelion",
+            "planet",
+            "planets",
+            "point",
+            "semi",
+            "so",
+            "there",
+            "these",
+            "this",
+            "two",
+            "values"
+          ]
+        },
+        "escape velocity": {
+          "locator": "Escape Velocity",
+          "terms": [
+            "atmospheric",
+            "bar",
+            "body",
+            "drag",
+            "gas",
+            "giants",
+            "gravitational",
+            "ignoring",
+            "initial",
+            "kilometers",
+            "level",
+            "miles",
+            "needed",
+            "pressure",
+            "pull",
+            "second",
+            "surface"
+          ]
+        },
+        "gravity": {
+          "locator": "Gravity",
+          "terms": [
+            "acceleration",
+            "atmosphere",
+            "bar",
+            "designated",
+            "earth",
+            "effects",
+            "equator",
+            "fact",
+            "feet",
+            "gas",
+            "giant",
+            "given",
+            "gives",
+            "gravitational",
+            "including",
+            "level",
+            "meters",
+            "other",
+            "planets",
+            "pressure",
+            "ratio",
+            "rotation",
+            "second",
+            "sheets",
+            "so",
+            "squared",
+            "surface"
+          ]
+        },
+        "length of day": {
+          "locator": "Length of Day",
+          "terms": [
+            "average",
+            "back",
+            "equator",
+            "hours",
+            "move",
+            "noon",
+            "point",
+            "position",
+            "same",
+            "sky",
+            "sun",
+            "time"
+          ]
+        },
+        "mass": {
+          "locator": "Mass",
+          "terms": [
+            "but",
+            "earth",
+            "followed",
+            "gravity",
+            "here",
+            "kilograms",
+            "material",
+            "measures",
+            "not",
+            "one",
+            "planet",
+            "represent",
+            "septillion",
+            "sextillion",
+            "speaking",
+            "strictly",
+            "this",
+            "ton",
+            "tons",
+            "under",
+            "used",
+            "weight",
+            "zeros"
+          ]
+        },
+        "orbital period": {
+          "locator": "Orbital Period",
+          "terms": [
+            "also",
+            "days",
+            "earth",
+            "equal",
+            "equinox",
+            "known",
+            "next",
+            "one",
+            "orbit",
+            "planet",
+            "sun",
+            "this",
+            "time",
+            "tropical",
+            "vernal"
+          ]
+        },
+        "orbital velocity": {
+          "locator": "Orbital Velocity",
+          "terms": [
+            "average",
+            "kilometers",
+            "miles",
+            "orbits",
+            "planet",
+            "second",
+            "speed",
+            "sun"
+          ]
+        },
+        "perihelion": {
+          "locator": "Perihelion, Aphelion",
+          "terms": [
+            "about",
+            "above",
+            "closest",
+            "distance",
+            "furthest",
+            "orbit",
+            "planet",
+            "points",
+            "see",
+            "sun"
+          ]
+        },
+        "rotation period": {
+          "locator": "Rotation Period",
+          "terms": [
+            "background",
+            "backwards",
+            "complete",
+            "earth",
+            "fixed",
+            "hours",
+            "indicate",
+            "negative",
+            "not",
+            "numbers",
+            "one",
+            "planet",
+            "relative",
+            "retrograde",
+            "stars",
+            "sun",
+            "takes",
+            "this",
+            "time"
+          ]
+        }
+      }
+    }
+  }
+}
