@@ -1,0 +1,17 @@
+{
+  "rfc3986": {
+    "escaped-byte": "2.1", "strip-dot": "5.2.4", "merge": "5.2.3", "recompose": "5.3",
+    "lowercase": "6.2.2.1", "source-base": "5.1.3", "same-document": "4.4", "query": "3.4",
+    "ambiguous-case": "clarify", "unavailable": "abstain"
+  },
+  "rfc5322": {
+    "limits": "2.1.1", "wrap": "2.2.3", "quote": "3.2.4", "date-field": "3.6.1",
+    "blind-copy": "3.6.3", "thread": "3.6.4", "reroute": "3.6.6", "optional": "3.6.8",
+    "ambiguous-address": "clarify", "unavailable": "abstain"
+  },
+  "rfc5545": {
+    "uid": "3.8.4.7", "skip-instance": "3.8.5.1", "extra-instance": "3.8.5.2", "alarm": "3.8.6.3",
+    "timezone": "3.6.5", "presence": "3.8.2.7", "coordinates": "3.8.1.6", "completion": "3.8.1.8",
+    "ambiguous-status": "clarify", "unavailable": "abstain"
+  }
+}

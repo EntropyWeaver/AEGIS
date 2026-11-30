@@ -62,10 +62,14 @@ class SectionIndex:
             raise ValueError("BGE excluded pairs from the fixed comparison")
         return index
 
-    def rank_dense(self, query: str, terms: set[str], index: DenseIndex) -> dict:
-        hits = index.search(query, set(self.pairs), len(self.pairs))
-        if len(hits) != len(self.pairs):
-            raise ValueError("BGE did not rank the complete compatible set")
+    def rank_dense(
+        self, query: str, terms: set[str], index: DenseIndex, *, shortlist: set[str] | None = None,
+    ) -> dict:
+        allowed = {address for address, (section, _) in self.pairs.items()
+                   if shortlist is None or section in shortlist}
+        hits = index.search(query, allowed, len(allowed))
+        if len(hits) != len(allowed):
+            raise ValueError("BGE did not rank the complete requested set")
         sections = {}
         ranking = []
         for hit in hits:
@@ -73,20 +77,24 @@ class SectionIndex:
             sections.setdefault(section, hit.score)
             ranking.append(PairHit(section, concept, hit.score, tuple(sorted(terms & self.words[hit.address]))))
         return {
-            "sections": sections, "eligible_pairs": len(self.pairs), "ranking": [asdict(hit) for hit in ranking],
+            "sections": sections, "eligible_pairs": len(allowed), "ranking": [asdict(hit) for hit in ranking],
             "top2_gap": ranking[0].score - ranking[1].score if len(ranking) >= 2 else None,
         }
+
+    def shortlist(self, query: str) -> tuple[dict[str, float], set[str]]:
+        hits = self.section_index.search(query, set(self.sections), len(self.sections))
+        sections = {self.sections[hit.address]: hit.score for hit in hits}
+        if not hits:
+            return sections, set()
+        cutoff = hits[min(SECTION_CUT, len(hits)) - 1].score
+        return sections, {section for section, score in sections.items() if score >= cutoff or isclose(score, cutoff)}
 
     def rank(self, terms: set[str], *, hierarchical: bool) -> dict:
         query = " ".join(sorted(terms))
         candidates = set(self.pairs)
         shortlisted = {section for section, _ in self.pairs.values()}
         if hierarchical:
-            hits = self.section_index.search(query, set(self.sections), len(self.sections))
-            sections = {self.sections[hit.address]: hit.score for hit in hits}
-            cutoff = hits[min(SECTION_CUT, len(hits)) - 1].score if hits else None
-            shortlisted = {section for section, score in sections.items()
-                           if cutoff is not None and (score >= cutoff or isclose(score, cutoff))}
+            sections, shortlisted = self.shortlist(query)
             candidates = {address for address, (section, _) in self.pairs.items() if section in shortlisted}
         ranking = []
         for hit in self.pair_index.search(query, candidates, len(candidates)):

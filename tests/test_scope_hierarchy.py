@@ -71,6 +71,9 @@ class ScopeHierarchyTests(unittest.TestCase):
                                             "Section: planet. Concept: orbital period."])
         self.assertEqual(encoder.query, question)
         self.assertEqual(ranked["top2_gap"], 1)
+        filtered = index.rank_dense(question, {"trip", "sun"}, dense, shortlist=set())
+        self.assertEqual(filtered["eligible_pairs"], 0)
+        self.assertEqual(filtered["ranking"], [])
 
         encoder.max_tokens = 1
         with self.assertRaisesRegex(ValueError, "excluded pairs"):

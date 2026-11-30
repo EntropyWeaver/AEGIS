@@ -1,0 +1,55 @@
+{
+  "documents": [
+    {
+      "id": "rfc3986",
+      "title": "Uniform Resource Identifier",
+      "sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+      "questions": {
+        "escaped-byte": "How is an octet written using a percent sign and two hexadecimal digits?",
+        "strip-dot": "Where does the algorithm eliminate the current-directory and parent-directory markers from a path?",
+        "merge": "When resolving a relative reference, how do I merge its path with the base path?",
+        "recompose": "How are the resolved components put together again into a URI string?",
+        "lowercase": "Which pieces of an identifier can be converted to lowercase as part of case normalization?",
+        "source-base": "If a retrieved representation has no base declared inside it, when can the address it came from establish the base?",
+        "same-document": "Where does the specification describe references to the very document I am already reading?",
+        "query": "What is the syntax of the query component after the question mark?",
+        "ambiguous-case": "Where is normalization explained?",
+        "unavailable": "How do I choose the cache expiration in an HTTP response?"
+      }
+    },
+    {
+      "id": "rfc5322",
+      "title": "Internet Message Format",
+      "sha256": "cb459acca15a2aa895863eaeff6f1d5b9c4ca15578ae3e3706f757787a385969",
+      "questions": {
+        "limits": "What are the hard and recommended line length limits for an email message?",
+        "wrap": "Where can I find the rule for breaking a long header across physical lines?",
+        "quote": "How do I put an escaped double quote inside a quoted string?",
+        "date-field": "Which header records when the author marked the message ready to send?",
+        "blind-copy": "Where does it define the header for recipients whose addresses should stay hidden?",
+        "thread": "Which fields carry the identifiers needed to link a reply to earlier messages?",
+        "reroute": "What headers are added when a user reintroduces a message into the transport system?",
+        "optional": "Which production permits an optional custom header field?",
+        "ambiguous-address": "How do addresses work?",
+        "unavailable": "What authentication command should an SMTP client send to the server?"
+      }
+    },
+    {
+      "id": "rfc5545",
+      "title": "Internet Calendaring and Scheduling",
+      "sha256": "c256f809479d98aa23d71bbd1658b3800ea9f13f41ca56e59c8d2de1b31cbfcb",
+      "questions": {
+        "uid": "Which component property gives a calendar entry a stable identity across systems?",
+        "skip-instance": "How can I leave a particular occurrence out of an otherwise repeating event?",
+        "extra-instance": "Which property supplies additional occurrence dates beyond a repeating pattern?",
+        "alarm": "Where does the TRIGGER property specify when a reminder fires?",
+        "timezone": "Which component describes the transitions between standard and daylight time?",
+        "presence": "Which property determines whether a scheduled event blocks a free/busy search?",
+        "coordinates": "What is the syntax of the component property for latitude and longitude?",
+        "completion": "Which property says what fraction of a to-do item has been completed?",
+        "ambiguous-status": "Where is status defined?",
+        "unavailable": "Which OAuth scope lets a client write to a calendar server?"
+      }
+    }
+  ]
+}
