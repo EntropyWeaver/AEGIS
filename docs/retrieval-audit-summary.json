@@ -1,0 +1,135 @@
+{
+  "n": 107,
+  "answerable": 63,
+  "resolved_scope": 19,
+  "correct_decisions": {
+    "scoped_read": 39,
+    "scope_only": 39,
+    "d2": 41
+  },
+  "same_decisions_direct_scoped": 107,
+  "failed_answerables": {
+    "bm25": 33,
+    "bge": 39,
+    "hybrid": 37
+  },
+  "first_divergence_failures": {
+    "resolve_scope": 66
+  },
+  "repair_stop_failed_answerables": {
+    "insufficient_question_support": 6,
+    "ineligible_scope": 32,
+    "scaled_unit_unresolved": 1,
+    "competing_concepts": 2,
+    "resolver_veto": 3
+  },
+  "scoped_route_with_hybrid": 19,
+  "packet_comparisons": {
+    "bm25": {
+      "hit": 52,
+      "gained_vs_hybrid": [],
+      "lost_vs_hybrid": [
+        "aster-observatory/paraphrase",
+        "iana-ports/mail-tls",
+        "sqlite-limits/attach-count",
+        "sqlite-limits/trigger-nesting"
+      ],
+      "local_ms": {
+        "n": 107,
+        "p50": 2.597165,
+        "p95": 4.737846
+      }
+    },
+    "bge": {
+      "hit": 58,
+      "gained_vs_hybrid": [
+        "cpython-http/gateway-timeout",
+        "iana-ports/time",
+        "nasa-metric/uranus-nearest",
+        "nist-codata/planck-constant"
+      ],
+      "lost_vs_hybrid": [
+        "nist-codata/boltzmann",
+        "nist-codata/fine-structure"
+      ],
+      "local_ms": {
+        "n": 107,
+        "p50": 56.196353,
+        "p95": 75.537461
+      }
+    },
+    "hybrid": {
+      "hit": 56,
+      "gained_vs_hybrid": [],
+      "lost_vs_hybrid": [],
+      "local_ms": {
+        "n": 107,
+        "p50": 52.824398,
+        "p95": 72.727849
+      }
+    },
+    "rrf_k10": {
+      "hit": 56,
+      "gained_vs_hybrid": [],
+      "lost_vs_hybrid": []
+    },
+    "candidate_k8": {
+      "hit": 58,
+      "gained_vs_hybrid": [
+        "cpython-http/gateway-timeout",
+        "iana-ports/time"
+      ],
+      "lost_vs_hybrid": []
+    },
+    "seed_k16": {
+      "hit": 57,
+      "gained_vs_hybrid": [
+        "nasa-metric/uranus-nearest"
+      ],
+      "lost_vs_hybrid": []
+    }
+  },
+  "hybrid_stage_ms": {
+    "bm25": {
+      "n": 107,
+      "p50": 0.132444,
+      "p95": 0.825845
+    },
+    "bge": {
+      "n": 107,
+      "p50": 49.315035,
+      "p95": 67.735653
+    },
+    "fusion": {
+      "n": 107,
+      "p50": 0.074038,
+      "p95": 0.249316
+    },
+    "packing": {
+      "n": 107,
+      "p50": 2.521787,
+      "p95": 4.247338
+    }
+  },
+  "resolved_wall_ms": {
+    "scope_only": {
+      "n": 19,
+      "p50": 2.197921,
+      "p95": 2.982723
+    },
+    "scoped_read": {
+      "n": 19,
+      "p50": 59.639183,
+      "p95": 82.965596
+    }
+  },
+  "frozen_parity": {
+    "cases": 107,
+    "ordered_packets": 321,
+    "sources_sha256": {
+      "AEGIS-5.5.1-auditoria.jsonl": "c72dde760c96d16c3b426068fd546ed37fb1e1caa76721f041d08da0ca09888c",
+      "AEGIS-5.5.3-A-recuperacion-local.jsonl": "c763a25cfcffb99d9caf89fea196a79ebef8c2d8317d4cb74b35117b9a96f62a",
+      "AEGIS-5.5.3-D2-auditoria.jsonl": "77f521e820ce448b739fafae3076ca6611ce7c69e45ed0911f75728373faedd5"
+    }
+  }
+}

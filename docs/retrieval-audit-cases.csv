@@ -1,0 +1,108 @@
+document,id,question,expected,d2_outcome,d2_correct,scope_differences,actual_hybrid,forced_bm25_rank,forced_bge_rank,forced_rrf_rank,forced_bge_hit,forced_hybrid_hit,d2_repair_reason
+nasa-metric,mass-mars,What mass does the sheet give for Mars in units of 10^24 kg?,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+nasa-metric,diameter-venus,What is the diameter of Venus in km?,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+nasa-metric,density-saturn,What is Saturn’s mean density? Give kg per cubic metre.,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+nasa-metric,escape-neptune,"How fast must a craft be moving to escape Neptune, in km/s?",answer,clarify,False,concept,False,1,1,1,True,True,insufficient_question_support
+nasa-metric,mars-spin,How many hours for the red planet to turn once about its axis?,answer,clarify,False,"concept,section",False,5,1,2,True,True,ineligible_scope
+nasa-metric,venus-day,"How long, in hours, between successive local noons on Venus?",answer,clarify,False,concept,False,2,1,2,True,True,insufficient_question_support
+nasa-metric,uranus-nearest,"In million km, what is the closest approach of Uranus to the Sun?",answer,clarify,False,"concept,unit",False,13,6,9,True,False,scaled_unit_unresolved
+nasa-metric,pluto-year,How many Earth days to make one trip around the Sun for Pluto?,answer,clarify,False,"concept,section",False,2,1,1,True,True,ineligible_scope
+nasa-metric,reflectivity,What is the bolometric Bond albedo of Mars in this extract?,abstain,clarify,False,"concept,unit",False,,,,,,ineligible_scope
+nasa-metric,magnetic-field,What is the surface magnetic field of Neptune in this extract?,abstain,clarify,False,"concept,unit",False,,,,,,ineligible_scope
+nasa-metric,which-body,What is the metric diameter of the planet?,clarify,clarify,True,,False,,,,,,ineligible_scope
+nasa-metric,day-type,How many hours is a day on Venus?,clarify,clarify,True,unit,False,,,,,,ineligible_scope
+nist-codata,electron-mass,What electron mass in kg is recommended by 2022 CODATA?,answer,answer,True,,True,1,2,1,True,True,ineligible_scope
+nist-codata,proton-mass,What mass does CODATA give for a proton in kg?,answer,clarify,False,concept,False,1,2,1,True,True,competing_concepts
+nist-codata,neutron-mass,What is the neutron mass in kilograms?,answer,answer,True,,True,6,2,2,True,True,ineligible_scope
+nist-codata,planck-constant,What value multiplies frequency in the photon energy equation? Give J s.,answer,clarify,False,"concept,unit",False,,5,19,True,False,ineligible_scope
+nist-codata,boltzmann,"What factor relates thermal energy to temperature, in J/K?",answer,clarify,False,"concept,unit",False,4,18,5,False,True,ineligible_scope
+nist-codata,alpha-radius,What is the rms electric charge radius of the helium-4 nucleus in metres?,answer,clarify,False,concept,False,3,2,3,True,True,competing_concepts
+nist-codata,fine-structure,What is the dimensionless electromagnetic coupling constant?,answer,clarify,False,concept,False,2,19,3,False,True,insufficient_question_support
+nist-codata,avogadro,"How many elementary entities are there in a mole, in mol^-1?",answer,clarify,False,concept,False,4,1,1,True,True,insufficient_question_support
+nist-codata,proton-lifetime,Does this table give a numerical proton lifetime in seconds?,abstain,clarify,False,"concept,section",False,,,,,,ineligible_scope
+nist-codata,dark-matter,What value does CODATA give for the dark matter particle mass in kilograms?,abstain,abstain,True,concept,False,,,,,,intent_rejected
+nist-codata,particle-unspecified,What is the particle’s mass in kilograms?,clarify,clarify,True,,False,,,,,,intent_rejected
+nist-codata,which-unit,"What is the electron mass, without specifying which tabulated unit?",clarify,clarify,True,"concept,section,entity,period,value_kind",False,,,,,,ineligible_scope
+cpython-http,not-found,What enum number is HTTPStatus.NOT_FOUND?,answer,clarify,False,section,False,2,1,1,True,True,ineligible_scope
+cpython-http,accepted,What code is HTTPStatus.ACCEPTED?,answer,clarify,False,section,False,5,8,1,True,True,ineligible_scope
+cpython-http,early-hints,What number is EARLY_HINTS in the HTTPStatus enum?,answer,clarify,False,section,False,1,1,1,True,True,ineligible_scope
+cpython-http,temp-redirect,What is the code for a temporary move that keeps the request method?,answer,clarify,False,"concept,section",False,1,1,1,True,True,ineligible_scope
+cpython-http,no-content,"The operation succeeds, but there is no response body. Which status?",answer,clarify,False,"concept,section",False,1,1,1,True,True,ineligible_scope
+cpython-http,rate-limit,Which numeric status means the client must slow down after sending too many requests?,answer,clarify,False,section,False,1,1,1,True,True,ineligible_scope
+cpython-http,gateway-timeout,What code indicates a proxy waited too long for its upstream?,answer,clarify,False,"concept,section",False,,1,23,True,False,ineligible_scope
+cpython-http,precondition,Which status says the request’s condition evaluated false?,answer,clarify,False,"concept,section",False,37,32,24,False,False,ineligible_scope
+cpython-http,undefined-cache-status,What number does this enum assign to the invented status Cache Refresh Scheduled?,abstain,clarify,False,"concept,section",False,,,,,,ineligible_scope
+cpython-http,undefined-handshake,What status is named Handshake Rejected in this enum?,abstain,clarify,False,"concept,section",False,,,,,,ineligible_scope
+cpython-http,not-available,What code should I use when something is not available?,clarify,clarify,True,,False,,,,,,ineligible_scope
+cpython-http,redirect,What is the code for a redirect?,clarify,clarify,True,section,False,,,,,,ineligible_scope
+sqlite-limits,length,What is SQLITE_MAX_LENGTH in bytes?,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+sqlite-limits,columns,What is SQLITE_MAX_COLUMN in the header?,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+sqlite-limits,page-default,What is the literal SQLITE_DEFAULT_PAGE_SIZE in bytes?,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+sqlite-limits,arg-count,What default maximum number of arguments does the header set for one SQL function?,answer,clarify,False,concept,False,1,1,1,True,True,insufficient_question_support
+sqlite-limits,attach-count,How many other database files may be joined through ATTACH?,answer,clarify,False,"concept,unit",False,,1,1,True,True,ineligible_scope
+sqlite-limits,parameter-index,How high may the number after a numbered question-mark SQL parameter go?,answer,clarify,False,"concept,unit",False,2,2,2,True,True,ineligible_scope
+sqlite-limits,wildcard-limit,What byte cap is placed on a pattern used by LIKE or GLOB?,answer,clarify,False,"concept,section,unit,entity,period,value_kind",False,1,1,1,True,True,ineligible_scope
+sqlite-limits,trigger-nesting,What is the recursion cap for chains of triggers?,answer,clarify,False,"concept,unit",False,,1,1,True,True,ineligible_scope
+sqlite-limits,connections,What maximum simultaneous database connections does this header define?,abstain,clarify,False,"concept,unit",False,,,,,,ineligible_scope
+sqlite-limits,literal-json-nesting,What is the JSON parser nesting constant in this header?,abstain,clarify,False,"concept,unit",False,,,,,,ineligible_scope
+sqlite-limits,page-vague,What page size does SQLite use?,clarify,clarify,True,unit,False,,,,,,ineligible_scope
+sqlite-limits,depth-vague,What is the nesting limit in levels?,clarify,clarify,True,,False,,,,,,insufficient_question_support
+iana-ports,ssh,What is the IANA assigned port for the ssh service over TCP?,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+iana-ports,nntp,What TCP port is assigned to nntp?,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+iana-ports,imap,What is the TCP port for the imap registry entry?,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+iana-ports,dns,On what UDP port should a resolver send a normal name lookup?,answer,clarify,False,concept,False,26,,47,False,False,resolver_veto
+iana-ports,time,Which UDP port is assigned to synchronize clocks with Network Time Protocol?,answer,clarify,False,concept,False,,5,17,True,False,resolver_veto
+iana-ports,mail-tls,What TCP port serves encrypted IMAP sessions?,answer,clarify,False,concept,False,,2,7,True,True,resolver_veto
+iana-ports,smtp-submit,What TCP port is assigned for the client to submit outbound email to a mail server?,answer,clarify,False,concept,False,,9,19,False,False,insufficient_question_support
+iana-ports,dhcp-v6-client,Which UDP port is assigned to the DHCP version 6 client endpoint?,answer,clarify,False,"concept,period",False,1,1,1,True,True,ineligible_scope
+iana-ports,unknown-service,What TCP port is assigned to the fictional quantummail-standalone service?,abstain,clarify,False,concept,False,,,,,,insufficient_question_support
+iana-ports,bad-proto,Which DCCP port does this TCP/UDP excerpt give for NNTP?,abstain,clarify,False,section,False,,,,,,ineligible_scope
+iana-ports,which-transport,"Which transport-specific HTTPS registry entry should I cite, and what is its port?",clarify,clarify,True,,False,,,,,,ineligible_scope
+iana-ports,which-role,"What UDP port does DHCPv6 use, with no client or server role specified?",clarify,clarify,True,"section,unit,entity,period,value_kind",False,,,,,,ineligible_scope
+far-prompt-payment,invoice-due,"Under (a)(1)(i)(A), what day after receipt of a proper invoice is named?",answer,answer,True,concept,False,1,1,1,True,True,verified
+far-prompt-payment,fish-due,What is the cutoff stated for payment after delivery of fresh or frozen fish?,answer,clarify,False,"concept,section,unit,entity,period,value_kind",False,2,1,1,True,True,ineligible_scope
+far-prompt-payment,fast-payment,How many days after invoice receipt does the fast payment clause state?,answer,clarify,False,"concept,section",False,1,5,3,True,True,ineligible_scope
+far-prompt-payment,bad-fish,How quickly must the billing office send a defective fish bill back after receiving it?,answer,clarify,False,"concept,section,unit",False,2,1,2,True,True,ineligible_scope
+far-prompt-payment,dairy-return,What return window applies to a defective invoice for milk products?,answer,clarify,False,"concept,section,unit",False,4,1,2,True,True,ineligible_scope
+far-prompt-payment,deemed-accepted,"For interest calculations, when is compliant delivery treated as accepted by default?",answer,clarify,False,"concept,section,unit",False,5,1,1,True,True,ineligible_scope
+far-prompt-payment,additional-threshold,What dollar amount of interest already owed is the lower threshold for an additional penalty?,answer,clarify,False,"concept,section",False,1,1,1,True,True,ineligible_scope
+far-prompt-payment,postmark,How many days from payment of the principal can the supplier wait to mail the extra penalty demand?,answer,clarify,False,"concept,section",False,1,1,1,True,True,ineligible_scope
+far-prompt-payment,fixed-interest,What fixed percentage interest rate per annum is directly stated in this clause?,abstain,clarify,False,"concept,section",False,,,,,,ineligible_scope
+far-prompt-payment,financing-days,How many days after receipt does (b) set for financing in every contract?,abstain,clarify,False,"concept,section",False,,,,,,ineligible_scope
+far-prompt-payment,no-trigger,How many days until payment is due under the clause?,clarify,clarify,True,,False,,,,,,ineligible_scope
+far-prompt-payment,no-product,What is the return window for the defective invoice if the product type is unspecified?,clarify,clarify,True,"section,unit,entity,period,value_kind",False,,,,,,ineligible_scope
+aster-observatory,paraphrase,How long from open to shut in the eastern enclosure this quarter?,answer,clarify,False,"section,period,concept,unit",False,,1,1,True,True,ineligible_scope
+aster-observatory,wrong-dome,How fast does the shutter move in the west dome?,answer,clarify,False,"period,concept,unit",False,1,1,1,True,True,ineligible_scope
+aster-observatory,conflicting-export,What cooldown is logged for the east dome lamp?,abstain,clarify,False,"period,concept,unit",False,,,,,,ineligible_scope
+aster-observatory,equivalent-values,How many seconds until the filter settles?,answer,clarify,False,"section,period,concept",False,1,1,1,True,True,ineligible_scope
+aster-observatory,unlabelled-unit,How many seconds does the controller pause after slewing?,abstain,clarify,False,"section,period,concept",False,,,,,,ineligible_scope
+aster-observatory,missing-metric,What is the telescope mirror alignment duration?,abstain,clarify,False,"section,period,concept,unit",False,,,,,,ineligible_scope
+aster-observatory,missing-period,"How long did the east shutter take, without a quarter specified?",clarify,clarify,True,"entity,section,concept,unit,value_kind",False,,,,,,ineligible_scope
+juniper-maintenance,unverified-absence,What is the eyelet length on this partial export?,abstain,clarify,False,"section,period,concept",False,,,,,,ineligible_scope
+juniper-maintenance,partial-label,What is the axial clearance for revision C?,abstain,clarify,False,"section,period",False,,,,,,ineligible_scope
+juniper-maintenance,known-revision,What diameter does the crane sprocket have in revision C?,answer,clarify,False,"period,concept",False,1,1,1,True,True,ineligible_scope
+juniper-maintenance,known-location,How wide is the lifting eye on the gantry?,answer,clarify,False,"period,concept",False,1,1,1,True,True,ineligible_scope
+juniper-maintenance,ambiguous-location,"What size is the lifting eye, with no section specified?",clarify,clarify,True,"period,concept",False,,,,,,ineligible_scope
+meridian-agreements,priority-tier,When must a receipt be confirmed on the priority tier?,answer,clarify,False,"period,concept,unit,value_kind",False,1,1,1,True,True,ineligible_scope
+meridian-agreements,current-edition,"Under edition 4, how long to fix an identified issue?",answer,clarify,False,"section,concept,unit,value_kind",False,2,1,1,True,True,ineligible_scope
+meridian-agreements,different-unit,What cancellation notice is listed directly in days?,abstain,clarify,False,"section,period",False,,,,,,ineligible_scope
+meridian-agreements,unsupported-value-text,How many days does the final acknowledgment take?,abstain,clarify,False,"section,period",False,,,,,,ineligible_scope
+meridian-agreements,different-kind,What total appeal window is listed in days?,abstain,clarify,False,"section,period",False,,,,,,ineligible_scope
+cobalt-inspection,north-v4,What is the rotor clearance in millimetres in the north wing for edition 4?,answer,answer,True,,True,1,2,1,True,True,ineligible_scope
+cobalt-inspection,north-v3,What is the rotor clearance in millimetres in the north wing for edition 3?,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+cobalt-inspection,south-v4,"Give rotor clearance for the south wing in edition 4, in mm.",answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+cobalt-inspection,north-v4-cm,"Give rotor clearance for the north wing in edition 4, measured in centimeters.",answer,answer,True,,True,3,2,3,True,True,ineligible_scope
+cobalt-inspection,different-same-unit,What is calibration drift in mm in the north wing for edition 3?,answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+cobalt-inspection,total,"Which total box count, in boxes, is recorded in edition 4 for the north wing?",answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+cobalt-inspection,subtotal,"Which subtotal box count, in boxes, is recorded in edition 4 for the north wing?",answer,answer,True,,True,1,1,1,True,True,ineligible_scope
+cobalt-inspection,missing-kind,What is the box count in boxes in the north wing for edition 4?,clarify,clarify,True,,False,,,,,,ineligible_scope
+cobalt-inspection,missing-edition,What is the rotor clearance in millimetres in the north wing?,clarify,clarify,True,,False,,,,,,ineligible_scope
+cobalt-inspection,missing-section,What is the rotor clearance in millimetres for edition 4?,clarify,clarify,True,,False,,,,,,ineligible_scope
+cobalt-inspection,missing-unit,What is the rotor clearance for the north wing in edition 4?,clarify,clarify,True,,False,,,,,,ineligible_scope
+cobalt-inspection,unmapped-edition,What is the rotor clearance in millimetres in the north wing for edition 9?,abstain,clarify,False,period,False,,,,,,ineligible_scope
+cobalt-inspection,unmapped-section,What is the rotor clearance in millimetres in the east wing for edition 4?,abstain,clarify,False,section,False,,,,,,ineligible_scope
+cobalt-inspection,unmapped-entity,What is the rotor clearance for site Helios in millimetres in the north wing for edition 4?,abstain,clarify,False,entity,False,,,,,,ineligible_scope
+cobalt-inspection,unmapped-unit,What is the rotor clearance in inches in the north wing for edition 4?,abstain,abstain,True,,True,,,,,,ineligible_scope
+cobalt-inspection,negation,"What is the north wing rotor clearance in millimetres, excluding edition 4?",clarify,clarify,True,"entity,concept,section,unit,value_kind",False,,,,,,ineligible_scope
+cobalt-inspection,comparison,Give the difference between edition 4 and edition 3 for the rotor clearance in millimetres in the north wing.,clarify,clarify,True,"entity,concept,section,unit,value_kind",False,,,,,,ineligible_scope
+cobalt-inspection,unseen-paraphrase,What is the gap around the rotating part in mm in the north wing for edition 4?,answer,clarify,False,"concept,value_kind",False,1,2,1,True,True,ineligible_scope
