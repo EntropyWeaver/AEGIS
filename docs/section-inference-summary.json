@@ -1,0 +1,49 @@
+{
+  "acceptance": true,
+  "baseline_files_sha256": {
+    "audit": "84bdda1964195468f88dde1a067e355cfdf71e0521d29706c0b869abf79b1df1",
+    "d2": "77f521e820ce448b739fafae3076ca6611ce7c69e45ed0911f75728373faedd5",
+    "gold": "bbe104843f3d055d5bb72d190fb266d0eb395ea9ec6759b5ec73bbea01f7d4f5"
+  },
+  "cases": 107,
+  "eligible": 9,
+  "eligible_answerable": 4,
+  "eligible_controls": 5,
+  "correct_proposals": 4,
+  "reference_in_trial_packet": 4,
+  "verified_rescues": [
+    "cpython-http/not-found",
+    "cpython-http/accepted",
+    "cpython-http/early-hints",
+    "cpython-http/rate-limit"
+  ],
+  "correct_decisions": {
+    "d2": 41,
+    "trial": 45
+  },
+  "correct_answers": {
+    "d2": 19,
+    "trial": 23
+  },
+  "new_incorrect_answers": [],
+  "lost_correct_decisions": [],
+  "control_answers": [],
+  "decisions": {
+    "d2": {
+      "answer": 19,
+      "clarify": 86,
+      "abstain": 2
+    },
+    "trial": {
+      "answer": 23,
+      "clarify": 82,
+      "abstain": 2
+    }
+  },
+  "eligible_stops": {
+    "multiple_sections": 3,
+    "verified": 4,
+    "section_resolver_veto": 2
+  },
+  "api_calls": 0
+}
