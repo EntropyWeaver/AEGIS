@@ -40,3 +40,38 @@ class ScopeHierarchyTests(unittest.TestCase):
         groups = _compatible(DocumentSnapshot("handbook", cells))
         self.assertEqual(groups[self.scope], {original})
         self.assertEqual(groups[replace(self.scope, unit="weeks")], {other})
+
+    def test_dense_ranks_the_same_pairs_without_lexical_overlap(self):
+        class Encoder:
+            max_tokens = 100
+
+            def count_tokens(self, text):
+                return len(text.split())
+
+            def encode_passages(self, texts):
+                self.passages = texts
+                return [(1.0, 0.0) if "orbital period" in text else (0.0, 1.0) for text in texts]
+
+            def encode_query(self, text):
+                self.query = text
+                return (1.0, 0.0)
+
+        scopes = {replace(self.scope, section="planet", concept=label)
+                  for label in ("orbital period", "length of day")}
+        index = SectionIndex(scopes)
+        encoder = Encoder()
+        dense = index.build_dense(encoder)
+        question = "How long for one trip around the Sun?"
+        flat = index.rank({"trip", "sun"}, hierarchical=False)
+        ranked = index.rank_dense(question, {"trip", "sun"}, dense)
+        self.assertEqual(flat["ranking"], [])
+        self.assertEqual(ranked["eligible_pairs"], flat["eligible_pairs"])
+        self.assertEqual([hit["concept"] for hit in ranked["ranking"]], ["orbital period", "length of day"])
+        self.assertEqual(encoder.passages, ["Section: planet. Concept: length of day.",
+                                            "Section: planet. Concept: orbital period."])
+        self.assertEqual(encoder.query, question)
+        self.assertEqual(ranked["top2_gap"], 1)
+
+        encoder.max_tokens = 1
+        with self.assertRaisesRegex(ValueError, "excluded pairs"):
+            index.build_dense(encoder)

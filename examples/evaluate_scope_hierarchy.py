@@ -15,15 +15,16 @@ from examples.run_scope_hierarchy import EXPERIMENT, SECTION_CUT
 ARMS = ("flat", "hierarchical")
 
 
-def _hits(rows: list[dict], field: str, cut: int) -> dict:
+def _hits(rows: list[dict], field: str, cut: int, *, arms: tuple[str, str] = ARMS) -> dict:
     ids = {
         arm: {row["evaluation"]["id"] for row in rows
               if (rank := row["evaluation"]["ranks"][arm][field]) is not None and rank <= cut}
-        for arm in ARMS
+        for arm in arms
     }
+    before, after = arms
     return {
-        "n": len(rows), "flat": len(ids["flat"]), "hierarchical": len(ids["hierarchical"]),
-        "gained": sorted(ids["hierarchical"] - ids["flat"]), "lost": sorted(ids["flat"] - ids["hierarchical"]),
+        "n": len(rows), before: len(ids[before]), after: len(ids[after]),
+        "gained": sorted(ids[after] - ids[before]), "lost": sorted(ids[before] - ids[after]),
     }
 
 

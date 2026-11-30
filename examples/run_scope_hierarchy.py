@@ -9,8 +9,9 @@ from math import isclose
 from pathlib import Path
 from time import perf_counter_ns
 
+from aegis.bge import BGEEncoder
 from aegis.evidence import CellAddress, DocumentSnapshot, LookupScope
-from aegis.retrieval import BM25Index, Fragment
+from aegis.retrieval import BM25Index, DenseIndex, Encoder, Fragment
 from examples.evaluate_scope553d1 import _decode
 from examples.run_concept_hypothesis_a import LEAD_RATIO, MIN_LEAD_TERMS, _matches
 from examples.run_lookup import load_snapshot, parse_scope
@@ -20,6 +21,7 @@ from examples.run_scope553d2 import EXPERIMENT as D2_SCHEMA
 
 
 EXPERIMENT = "aegis-section-concept-ranking-v1"
+DENSE_EXPERIMENT = "aegis-section-concept-bge-v1"
 SECTION_CUT = 3
 
 
@@ -51,6 +53,29 @@ class SectionIndex:
             Fragment(address, None, " ".join(sorted(by_section[section])))
             for address, section in self.sections.items()
         ])
+
+    def build_dense(self, encoder: Encoder) -> DenseIndex:
+        fragments = [Fragment(address, None, f"Section: {section}. Concept: {concept}.")
+                     for address, (section, concept) in self.pairs.items()]
+        index = DenseIndex(fragments, encoder)
+        if index.exclusions:
+            raise ValueError("BGE excluded pairs from the fixed comparison")
+        return index
+
+    def rank_dense(self, query: str, terms: set[str], index: DenseIndex) -> dict:
+        hits = index.search(query, set(self.pairs), len(self.pairs))
+        if len(hits) != len(self.pairs):
+            raise ValueError("BGE did not rank the complete compatible set")
+        sections = {}
+        ranking = []
+        for hit in hits:
+            section, concept = self.pairs[hit.address]
+            sections.setdefault(section, hit.score)
+            ranking.append(PairHit(section, concept, hit.score, tuple(sorted(terms & self.words[hit.address]))))
+        return {
+            "sections": sections, "eligible_pairs": len(self.pairs), "ranking": [asdict(hit) for hit in ranking],
+            "top2_gap": ranking[0].score - ranking[1].score if len(ranking) >= 2 else None,
+        }
 
     def rank(self, terms: set[str], *, hierarchical: bool) -> dict:
         query = " ".join(sorted(terms))
@@ -89,17 +114,22 @@ def _compatible(snapshot: DocumentSnapshot) -> dict[LookupScope, set[LookupScope
     return groups
 
 
-def replay(raw_d2: bytes, corpus_path: Path):
+def replay(raw_d2: bytes, corpus_path: Path, *, encoder: Encoder | None = None):
     frozen = _decode(raw_d2)
     corpus, digest = load_corpus(corpus_path)
     if not frozen or not _matches(frozen[0], {"schema": D2_SCHEMA, "corpus_sha256": digest}):
         raise ValueError("Expected the frozen D.2 inputs")
-    yield {
+    header = {
         "type": "collection", "schema": EXPERIMENT, "corpus_sha256": digest,
         "d2_sha256": hashlib.sha256(raw_d2).hexdigest(), "section_cut": SECTION_CUT,
         "min_lead_terms": MIN_LEAD_TERMS, "lead_ratio": LEAD_RATIO,
         "api_calls": 0, "known_usd_micros": 0,
     }
+    if encoder is not None:
+        if encoder.tokenizer_id != frozen[0]["encoder"]:
+            raise ValueError("BGE must match the encoder revision recorded in D.2")
+        header |= {"schema": DENSE_EXPERIMENT, "encoder": encoder.tokenizer_id}
+    yield header
     rows = iter(frozen[1:])
     for doc in corpus["documents"]:
         snapshot = load_snapshot(corpus_path.parent / doc["document"])
@@ -112,6 +142,7 @@ def replay(raw_d2: bytes, corpus_path: Path):
             raise ValueError(f"Unexpected manifest for {doc['id']}")
         groups = _compatible(snapshot)
         indexes: dict[LookupScope, SectionIndex] = {}
+        dense_indexes: dict[LookupScope, DenseIndex] = {}
         yield manifest
         for question in questions:
             prior = next(rows, {})
@@ -126,12 +157,22 @@ def replay(raw_d2: bytes, corpus_path: Path):
                     start = perf_counter_ns()
                     indexes[scope] = SectionIndex(groups.get(scope, set()))
                     record["index_ms"] = (perf_counter_ns() - start) / 1_000_000
+                if encoder is not None and scope not in dense_indexes:
+                    start = perf_counter_ns()
+                    dense_indexes[scope] = indexes[scope].build_dense(encoder)
+                    record["bge_index_ms"] = (perf_counter_ns() - start) / 1_000_000
                 known = set().union(*(_terms(value) for value in prior["scope"].values() if value is not None))
                 terms = _terms(question["text"]) - known
-                for arm in ("flat", "hierarchical"):
-                    start = perf_counter_ns()
-                    result = indexes[scope].rank(terms, hierarchical=arm == "hierarchical")
-                    record["arms"][arm] = result | {"ranking_ms": (perf_counter_ns() - start) / 1_000_000}
+                index = indexes[scope]
+                start = perf_counter_ns()
+                flat = index.rank(terms, hierarchical=False)
+                record["arms"]["flat"] = flat | {"ranking_ms": (perf_counter_ns() - start) / 1_000_000}
+                start = perf_counter_ns()
+                if encoder is None:
+                    arm, ranked = "hierarchical", index.rank(terms, hierarchical=True)
+                else:
+                    arm, ranked = "bge", index.rank_dense(question["text"], terms, dense_indexes[scope])
+                record["arms"][arm] = ranked | {"ranking_ms": (perf_counter_ns() - start) / 1_000_000}
             yield record
     if next(rows, None) is not None:
         raise ValueError("Unexpected trailing rows in D.2")
@@ -141,8 +182,15 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("d2", type=Path)
     parser.add_argument("--corpus", type=Path, default=SCOPE54 / "manifest.json")
+    parser.add_argument("--bge", action="store_true", help="Compare local BGE with the flat arm")
+    parser.add_argument("--offline-encoder", action="store_true", help="Use only cached BGE model files")
     args = parser.parse_args()
-    for row in replay(args.d2.read_bytes(), args.corpus):
+    start = perf_counter_ns()
+    encoder = BGEEncoder(local_files_only=args.offline_encoder) if args.bge else None
+    model_load_ms = (perf_counter_ns() - start) / 1_000_000
+    for row in replay(args.d2.read_bytes(), args.corpus, encoder=encoder):
+        if row["type"] == "collection" and encoder is not None:
+            row["model_load_ms"] = model_load_ms
         print(json.dumps(row))
 
 
