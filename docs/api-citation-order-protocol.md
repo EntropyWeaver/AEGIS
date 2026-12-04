@@ -1,0 +1,11 @@
+# Prueba en vivo del orden de citas observadas
+
+Se repite el piloto `b1176166d48fceda018f2c1da340e58f984e394b` sobre las 16 preguntas naturales de Iris y Wine y sus ocho controles enriquecidos, con la misma instantánea, alcance, regla de escalado, planificador API, verificador, presupuesto y límite de paquete. La única intervención ordena todas las citas observadas por compatibilidad con el alcance y después por coordenadas antes de intercalarlas con las semillas híbridas. Se registra el orden y se comprueba igualdad de conjuntos, por lo que todas las citas observadas siguen participando en los vetos. Se mantienen los cambios del piloto anterior sobre grep, ventana y finish.
+
+La política llama a API en las consultas elegibles y ejecuta API forzado en los controles restantes para verificar conflictos y estructuras parciales. Se comparan por pregunta la ruta híbrida, la navegación local y la política en vivo. La corrida anterior se usa como referencia histórica, con solicitudes nuevas e independientes al proveedor; cambios de resultado pueden incluir variación del modelo o del servicio. No se asigna esa diferencia únicamente al orden. Se informan por separado el coste de la política seleccionada y el gasto completo, incluyendo controles forzados. La latencia escalada incluye las dos búsquedas híbridas del arnés y llega hasta verificación. No incluye generación final.
+
+El mismo ledger conserva el tope de 5 USD autorizado, de los que ya se han registrado 0,086131 USD. Se detiene la ejecución ante una reserva de importe desconocido. El criterio dirigido es conservar los dos rescates anteriores, ganar las dos referencias cruzadas restantes y conservar los cuatro vetos sin nuevas cifras indebidas. La muestra y las ocho mutaciones son conocidas y comparten generador; el ensayo comprueba la ejecución en vivo, no la transferencia a nuevos documentos o frecuencia de tráfico. Se registran tokens y latencia p50/p95 y se publica la trazabilidad sin revelar la clave.
+
+```bash
+OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1 LANGSMITH_TRACING=false python -m examples.run_api_citation_order --model-path /ruta/bge-base-en-v15 --ledger /ruta/ledger.sqlite --out runs/api-citation-order
+```
