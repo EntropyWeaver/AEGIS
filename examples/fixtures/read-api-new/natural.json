@@ -1,0 +1,608 @@
+{
+  "schema": "aegis-read-bank-v1",
+  "split": "natural",
+  "documents": [
+    {
+      "family": "iris-statistics",
+      "document_id": "iris-statistics",
+      "source": {
+        "path": "iris-source.rst",
+        "sha256": "185d553bed0de95eba9e20797b3179f3fee1722495e0f02980bce6e1900e9b62",
+        "provenance": "published summary table"
+      },
+      "cells": [
+        {
+          "address": [
+            1,
+            1,
+            1
+          ],
+          "text": "4.3",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "sepal length",
+            "period": "dataset summary",
+            "section": "minimum",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            1,
+            2
+          ],
+          "text": "7.9",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "sepal length",
+            "period": "dataset summary",
+            "section": "maximum",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            1,
+            3
+          ],
+          "text": "5.84",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "sepal length",
+            "period": "dataset summary",
+            "section": "mean",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            1,
+            4
+          ],
+          "text": "0.83",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "sepal length",
+            "period": "dataset summary",
+            "section": "standard deviation",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            2,
+            1
+          ],
+          "text": "2.0",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "sepal width",
+            "period": "dataset summary",
+            "section": "minimum",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            2,
+            2
+          ],
+          "text": "4.4",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "sepal width",
+            "period": "dataset summary",
+            "section": "maximum",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            2,
+            3
+          ],
+          "text": "3.05",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "sepal width",
+            "period": "dataset summary",
+            "section": "mean",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            2,
+            4
+          ],
+          "text": "0.43",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "sepal width",
+            "period": "dataset summary",
+            "section": "standard deviation",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            3,
+            1
+          ],
+          "text": "1.0",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "petal length",
+            "period": "dataset summary",
+            "section": "minimum",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            3,
+            2
+          ],
+          "text": "6.9",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "petal length",
+            "period": "dataset summary",
+            "section": "maximum",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            3,
+            3
+          ],
+          "text": "3.76",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "petal length",
+            "period": "dataset summary",
+            "section": "mean",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            3,
+            4
+          ],
+          "text": "1.76",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "petal length",
+            "period": "dataset summary",
+            "section": "standard deviation",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            4,
+            1
+          ],
+          "text": "0.1",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "petal width",
+            "period": "dataset summary",
+            "section": "minimum",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            4,
+            2
+          ],
+          "text": "2.5",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "petal width",
+            "period": "dataset summary",
+            "section": "maximum",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            4,
+            3
+          ],
+          "text": "1.20",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "petal width",
+            "period": "dataset summary",
+            "section": "mean",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            4,
+            4
+          ],
+          "text": "0.76",
+          "scope": {
+            "entity": "iris plants",
+            "concept": "petal width",
+            "period": "dataset summary",
+            "section": "standard deviation",
+            "unit": "cm",
+            "value_kind": "value"
+          }
+        }
+      ],
+      "cases": [
+        {
+          "id": "sepal-length-minimum",
+          "text": "What is the minimum sepal length in cm?"
+        },
+        {
+          "id": "sepal-length-mean",
+          "text": "What is the mean sepal length in cm?"
+        },
+        {
+          "id": "sepal-width-minimum",
+          "text": "What is the minimum sepal width in cm?"
+        },
+        {
+          "id": "sepal-width-mean",
+          "text": "What is the mean sepal width in cm?"
+        },
+        {
+          "id": "petal-length-minimum",
+          "text": "What is the minimum petal length in cm?"
+        },
+        {
+          "id": "petal-length-mean",
+          "text": "What is the mean petal length in cm?"
+        },
+        {
+          "id": "petal-width-minimum",
+          "text": "What is the minimum petal width in cm?"
+        },
+        {
+          "id": "petal-width-mean",
+          "text": "What is the mean petal width in cm?"
+        }
+      ]
+    },
+    {
+      "family": "wine-statistics",
+      "document_id": "wine-statistics",
+      "source": {
+        "path": "wine-source.rst",
+        "sha256": "b9606cce4911c9466668439f1c19d8346943a9f9c156c8f1c8713a989196dee3",
+        "provenance": "published summary table"
+      },
+      "cells": [
+        {
+          "address": [
+            1,
+            1,
+            1
+          ],
+          "text": "11.0",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "alcohol",
+            "period": "dataset summary",
+            "section": "minimum",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            1,
+            2
+          ],
+          "text": "14.8",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "alcohol",
+            "period": "dataset summary",
+            "section": "maximum",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            1,
+            3
+          ],
+          "text": "13.0",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "alcohol",
+            "period": "dataset summary",
+            "section": "mean",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            1,
+            4
+          ],
+          "text": "0.8",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "alcohol",
+            "period": "dataset summary",
+            "section": "standard deviation",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            2,
+            1
+          ],
+          "text": "0.74",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "malic acid",
+            "period": "dataset summary",
+            "section": "minimum",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            2,
+            2
+          ],
+          "text": "5.80",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "malic acid",
+            "period": "dataset summary",
+            "section": "maximum",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            2,
+            3
+          ],
+          "text": "2.34",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "malic acid",
+            "period": "dataset summary",
+            "section": "mean",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            2,
+            4
+          ],
+          "text": "1.12",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "malic acid",
+            "period": "dataset summary",
+            "section": "standard deviation",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            3,
+            1
+          ],
+          "text": "70.0",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "magnesium",
+            "period": "dataset summary",
+            "section": "minimum",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            3,
+            2
+          ],
+          "text": "162.0",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "magnesium",
+            "period": "dataset summary",
+            "section": "maximum",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            3,
+            3
+          ],
+          "text": "99.7",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "magnesium",
+            "period": "dataset summary",
+            "section": "mean",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            3,
+            4
+          ],
+          "text": "14.3",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "magnesium",
+            "period": "dataset summary",
+            "section": "standard deviation",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            4,
+            1
+          ],
+          "text": "278",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "proline",
+            "period": "dataset summary",
+            "section": "minimum",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            4,
+            2
+          ],
+          "text": "1680",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "proline",
+            "period": "dataset summary",
+            "section": "maximum",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            4,
+            3
+          ],
+          "text": "746",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "proline",
+            "period": "dataset summary",
+            "section": "mean",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            1,
+            4,
+            4
+          ],
+          "text": "315",
+          "scope": {
+            "entity": "wine analysis",
+            "concept": "proline",
+            "period": "dataset summary",
+            "section": "standard deviation",
+            "unit": "reported units",
+            "value_kind": "value"
+          }
+        }
+      ],
+      "cases": [
+        {
+          "id": "alcohol-minimum",
+          "text": "What is the minimum alcohol in reported units?"
+        },
+        {
+          "id": "alcohol-mean",
+          "text": "What is the mean alcohol in reported units?"
+        },
+        {
+          "id": "malic-acid-minimum",
+          "text": "What is the minimum malic acid in reported units?"
+        },
+        {
+          "id": "malic-acid-mean",
+          "text": "What is the mean malic acid in reported units?"
+        },
+        {
+          "id": "magnesium-minimum",
+          "text": "What is the minimum magnesium in reported units?"
+        },
+        {
+          "id": "magnesium-mean",
+          "text": "What is the mean magnesium in reported units?"
+        },
+        {
+          "id": "proline-minimum",
+          "text": "What is the minimum proline in reported units?"
+        },
+        {
+          "id": "proline-mean",
+          "text": "What is the mean proline in reported units?"
+        }
+      ]
+    }
+  ]
+}

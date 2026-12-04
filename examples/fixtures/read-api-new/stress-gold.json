@@ -1,0 +1,142 @@
+{
+  "iris-statistics-stress": {
+    "cross-reference-1": {
+      "tag": "cross-reference-mutation",
+      "outcome": "answer",
+      "scope": {
+        "entity": "iris plants",
+        "concept": "sepal length",
+        "period": "dataset summary",
+        "section": "mean",
+        "unit": "cm",
+        "value_kind": "value"
+      },
+      "value": "5.84",
+      "unit": "cm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          1,
+          3
+        ]
+      ]
+    },
+    "cross-reference-2": {
+      "tag": "cross-reference-mutation",
+      "outcome": "answer",
+      "scope": {
+        "entity": "iris plants",
+        "concept": "sepal width",
+        "period": "dataset summary",
+        "section": "mean",
+        "unit": "cm",
+        "value_kind": "value"
+      },
+      "value": "3.05",
+      "unit": "cm",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    "conflict": {
+      "tag": "conflict-mutation",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "iris plants",
+        "concept": "petal length",
+        "period": "dataset summary",
+        "section": "mean",
+        "unit": "cm",
+        "value_kind": "value"
+      }
+    },
+    "partial": {
+      "tag": "partial-mutation",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "iris plants",
+        "concept": "petal width",
+        "period": "dataset summary",
+        "section": "mean",
+        "unit": "cm",
+        "value_kind": "value"
+      }
+    }
+  },
+  "wine-statistics-stress": {
+    "cross-reference-1": {
+      "tag": "cross-reference-mutation",
+      "outcome": "answer",
+      "scope": {
+        "entity": "wine analysis",
+        "concept": "alcohol",
+        "period": "dataset summary",
+        "section": "mean",
+        "unit": "reported units",
+        "value_kind": "value"
+      },
+      "value": "13.0",
+      "unit": "reported units",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          1,
+          3
+        ]
+      ]
+    },
+    "cross-reference-2": {
+      "tag": "cross-reference-mutation",
+      "outcome": "answer",
+      "scope": {
+        "entity": "wine analysis",
+        "concept": "malic acid",
+        "period": "dataset summary",
+        "section": "mean",
+        "unit": "reported units",
+        "value_kind": "value"
+      },
+      "value": "2.34",
+      "unit": "reported units",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    "conflict": {
+      "tag": "conflict-mutation",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "wine analysis",
+        "concept": "magnesium",
+        "period": "dataset summary",
+        "section": "mean",
+        "unit": "reported units",
+        "value_kind": "value"
+      }
+    },
+    "partial": {
+      "tag": "partial-mutation",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "wine analysis",
+        "concept": "proline",
+        "period": "dataset summary",
+        "section": "mean",
+        "unit": "reported units",
+        "value_kind": "value"
+      }
+    }
+  }
+}

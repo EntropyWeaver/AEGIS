@@ -1,0 +1,26 @@
+{
+  "schema": "aegis-read-bank-freeze-v1",
+  "families": {
+    "natural": [
+      "iris-statistics",
+      "wine-statistics"
+    ],
+    "stress": [
+      "iris-statistics-stress",
+      "wine-statistics-stress"
+    ]
+  },
+  "counts": {
+    "natural": 16,
+    "stress": 8
+  },
+  "sampling": "all four chosen metrics with minimum and mean; 8 authored questions per document",
+  "sha256": {
+    "natural.json": "3c21fc57c962672a74d297c03285b1725fb3efb4c1af61585043e4c4d4de683c",
+    "natural-gold.json": "c0caea6407cb2f536fba86b306d0814f5a029debc8ff8488651bb0934b5828b4",
+    "stress.json": "3d7f157a7ba524fa5f13bb07723ec3f84971c84678cd75f7ab563979cfa997ac",
+    "stress-gold.json": "750730eac3ead197a7270ae0f36d17461cb81ccae501b251e9d74df0fd3986b2",
+    "iris-source.rst": "185d553bed0de95eba9e20797b3179f3fee1722495e0f02980bce6e1900e9b62",
+    "wine-source.rst": "b9606cce4911c9466668439f1c19d8346943a9f9c156c8f1c8713a989196dee3"
+  }
+}
