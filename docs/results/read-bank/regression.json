@@ -1,0 +1,189 @@
+{
+  "reference_commit": "1b85bf2b0fc362409a31da85259707b942eed2a1",
+  "identical_evaluated_rows_excluding_timing": 107,
+  "reference_evaluation_sha256": "96cf191b60a511f148db4b04a4013c388d102c647a4abb57f80fe4aa62d624bb",
+  "replay_evaluation_sha256": "1286fb6948d070b5a693443ecf48994599fb65532625e12a5c9c11d664758ecb",
+  "replay_sha256": "92fcf8d4763de90fb2b8e284fbbbcbc7f4b29cd51a73cb09f2f67ded73d5c5bb",
+  "arms": {
+    "hybrid": {
+      "correct": 39,
+      "gold_cite_observed": 56,
+      "gold_cite_packed": 56,
+      "all_gold_cites_packed": 56,
+      "reference_support_in_packet": 56,
+      "packet_tokens": 32614,
+      "planner_calls": 0,
+      "tool_calls": 0,
+      "model_tokens": 0,
+      "known_usd_micros": 0,
+      "dense_rounds": 0,
+      "first_dense_cite": 0,
+      "later_only_dense_cite": 0,
+      "later_only_dense_cite_packed": 0,
+      "n": 107,
+      "latency_ms": {
+        "n": 107,
+        "p50": 68.76,
+        "p95": 149.053
+      },
+      "packet_token_distribution": {
+        "n": 107,
+        "p50": 290,
+        "p95": 398
+      },
+      "outcomes": {
+        "answer": 18,
+        "clarify": 88,
+        "abstain": 1
+      },
+      "verified_answers": 18,
+      "abstention_reasons": {
+        "recoverable_evidence_gap": 1
+      },
+      "abstention_gate_reasons": {
+        "wrong_scope": 1,
+        "wrong_unit": 1
+      },
+      "operational_stops": {},
+      "unknown_usage": 0,
+      "model_tokens_per_attempt": 0.0,
+      "known_usd_micros_per_attempt": 0.0,
+      "wrong_answers": []
+    },
+    "read": {
+      "correct": 39,
+      "gold_cite_observed": 38,
+      "gold_cite_packed": 37,
+      "all_gold_cites_packed": 37,
+      "reference_support_in_packet": 37,
+      "packet_tokens": 10911,
+      "planner_calls": 399,
+      "tool_calls": 292,
+      "model_tokens": 0,
+      "known_usd_micros": 0,
+      "dense_rounds": 0,
+      "first_dense_cite": 0,
+      "later_only_dense_cite": 0,
+      "later_only_dense_cite_packed": 0,
+      "n": 107,
+      "latency_ms": {
+        "n": 107,
+        "p50": 1.553,
+        "p95": 4.877
+      },
+      "packet_token_distribution": {
+        "n": 107,
+        "p50": 95,
+        "p95": 285
+      },
+      "outcomes": {
+        "answer": 18,
+        "clarify": 88,
+        "abstain": 1
+      },
+      "verified_answers": 18,
+      "abstention_reasons": {
+        "read_exhausted": 1
+      },
+      "abstention_gate_reasons": {
+        "wrong_scope": 1,
+        "wrong_unit": 1
+      },
+      "operational_stops": {},
+      "unknown_usage": 0,
+      "model_tokens_per_attempt": 0.0,
+      "known_usd_micros_per_attempt": 0.0,
+      "wrong_answers": []
+    },
+    "agentic_rag": {
+      "correct": 39,
+      "gold_cite_observed": 59,
+      "gold_cite_packed": 58,
+      "all_gold_cites_packed": 58,
+      "reference_support_in_packet": 58,
+      "packet_tokens": 33019,
+      "planner_calls": 313,
+      "tool_calls": 206,
+      "model_tokens": 0,
+      "known_usd_micros": 0,
+      "dense_rounds": 206,
+      "first_dense_cite": 58,
+      "later_only_dense_cite": 1,
+      "later_only_dense_cite_packed": 0,
+      "n": 107,
+      "latency_ms": {
+        "n": 107,
+        "p50": 129.688,
+        "p95": 229.359
+      },
+      "packet_token_distribution": {
+        "n": 107,
+        "p50": 294,
+        "p95": 411
+      },
+      "outcomes": {
+        "answer": 18,
+        "clarify": 88,
+        "abstain": 1
+      },
+      "verified_answers": 18,
+      "abstention_reasons": {
+        "read_exhausted": 1
+      },
+      "abstention_gate_reasons": {
+        "wrong_scope": 1,
+        "wrong_unit": 1
+      },
+      "operational_stops": {},
+      "unknown_usage": 0,
+      "model_tokens_per_attempt": 0.0,
+      "known_usd_micros_per_attempt": 0.0,
+      "wrong_answers": []
+    },
+    "hybrid_read": {
+      "correct": 39,
+      "gold_cite_observed": 57,
+      "gold_cite_packed": 56,
+      "all_gold_cites_packed": 56,
+      "reference_support_in_packet": 56,
+      "packet_tokens": 32533,
+      "planner_calls": 399,
+      "tool_calls": 292,
+      "model_tokens": 0,
+      "known_usd_micros": 0,
+      "dense_rounds": 0,
+      "first_dense_cite": 0,
+      "later_only_dense_cite": 0,
+      "later_only_dense_cite_packed": 0,
+      "n": 107,
+      "latency_ms": {
+        "n": 107,
+        "p50": 70.758,
+        "p95": 130.769
+      },
+      "packet_token_distribution": {
+        "n": 107,
+        "p50": 289,
+        "p95": 398
+      },
+      "outcomes": {
+        "answer": 18,
+        "clarify": 88,
+        "abstain": 1
+      },
+      "verified_answers": 18,
+      "abstention_reasons": {
+        "read_exhausted": 1
+      },
+      "abstention_gate_reasons": {
+        "wrong_scope": 1,
+        "wrong_unit": 1
+      },
+      "operational_stops": {},
+      "unknown_usage": 0,
+      "model_tokens_per_attempt": 0.0,
+      "known_usd_micros_per_attempt": 0.0,
+      "wrong_answers": []
+    }
+  }
+}

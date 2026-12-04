@@ -1,0 +1,22 @@
+{
+  "schema": "aegis-read-bank-freeze-v1",
+  "baseline_commit": "1b85bf2b0fc362409a31da85259707b942eed2a1",
+  "sha256": {
+    "development-gold.json": "ade836799a7cfe7001b7e0c1c184691fd0f5688e406963f2d046c08de933af73",
+    "development.json": "3a5cf483eaed5c5a81eae068e4d4750b7c55f9bc3ce6e4187b03b763fae9f910",
+    "sealed-gold.json": "35e1784eb031e8d18f6a8878b6e359b9f0b69919ce76ea42470db741aa30027c",
+    "sealed.json": "78def660d2bcb2e531db5483af9df04bdc0e5e198d35793d8f3cff85dcca07ae"
+  },
+  "families": {
+    "development": [
+      "terrace-irrigation",
+      "kiln-commissioning"
+    ],
+    "sealed": [
+      "archive-conditioning",
+      "ferry-turnaround"
+    ]
+  },
+  "analysis": "Matched hybrid and hybrid_read arms from point 5. Synthetic enriched families; the sealed split stays unexecuted during development.",
+  "phase1_gate": "At least one failed correct-complete scope answer target for the cheap arm per family in two distinct development families"
+}

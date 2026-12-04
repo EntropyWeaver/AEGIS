@@ -1,0 +1,366 @@
+{
+  "archive-conditioning": {
+    "cross-reference-1": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "archive records",
+        "concept": "drying interval",
+        "period": "edition 5",
+        "section": "vault marigold",
+        "unit": "hours",
+        "value_kind": "value"
+      },
+      "value": "18",
+      "unit": "hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          8,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-2": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "archive records",
+        "concept": "circulation hold",
+        "period": "edition 5",
+        "section": "vault marigold",
+        "unit": "hours",
+        "value_kind": "value"
+      },
+      "value": "23",
+      "unit": "hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          11,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-3": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "archive records",
+        "concept": "settling delay",
+        "period": "edition 5",
+        "section": "vault marigold",
+        "unit": "hours",
+        "value_kind": "value"
+      },
+      "value": "28",
+      "unit": "hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          14,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-4": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "archive records",
+        "concept": "humidification pulse",
+        "period": "edition 5",
+        "section": "vault marigold",
+        "unit": "hours",
+        "value_kind": "value"
+      },
+      "value": "33",
+      "unit": "hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          17,
+          22,
+          1
+        ]
+      ]
+    },
+    "direct": {
+      "tag": "cheap-positive",
+      "outcome": "answer",
+      "scope": {
+        "entity": "archive records",
+        "concept": "inspection allowance",
+        "period": "edition 5",
+        "section": "vault marigold",
+        "unit": "hours",
+        "value_kind": "value"
+      },
+      "value": "12",
+      "unit": "hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          2,
+          5,
+          1
+        ]
+      ]
+    },
+    "alternate": {
+      "tag": "cheap-positive",
+      "outcome": "answer",
+      "scope": {
+        "entity": "archive records",
+        "concept": "rest interval",
+        "period": "edition 5",
+        "section": "vault juniper",
+        "unit": "hours",
+        "value_kind": "value"
+      },
+      "value": "7",
+      "unit": "hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          3,
+          8,
+          1
+        ]
+      ]
+    },
+    "missing": {
+      "tag": "negative-absent",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "archive records",
+        "concept": "rest interval",
+        "period": "edition 5",
+        "section": "vault marigold",
+        "unit": "hours",
+        "value_kind": "value"
+      }
+    },
+    "ambiguous": {
+      "tag": "negative-ambiguous",
+      "outcome": "clarify",
+      "scope": {
+        "entity": "archive records",
+        "concept": "drying interval",
+        "period": "edition 5",
+        "section": null,
+        "unit": "hours",
+        "value_kind": "value"
+      }
+    },
+    "conflict": {
+      "tag": "negative-conflict",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "archive records",
+        "concept": "verification delay",
+        "period": "edition 5",
+        "section": "vault marigold",
+        "unit": "hours",
+        "value_kind": "value"
+      }
+    },
+    "partial": {
+      "tag": "negative-partial",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "archive records",
+        "concept": "settling allowance",
+        "period": "edition 5",
+        "section": "vault marigold",
+        "unit": "hours",
+        "value_kind": "value"
+      }
+    }
+  },
+  "ferry-turnaround": {
+    "cross-reference-1": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "ferry records",
+        "concept": "boarding interval",
+        "period": "edition 6",
+        "section": "berth tern",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "18",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          8,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-2": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "ferry records",
+        "concept": "ramp dwell",
+        "period": "edition 6",
+        "section": "berth tern",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "23",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          11,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-3": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "ferry records",
+        "concept": "departure hold",
+        "period": "edition 6",
+        "section": "berth tern",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "28",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          14,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-4": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "ferry records",
+        "concept": "unloading interval",
+        "period": "edition 6",
+        "section": "berth tern",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "33",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          17,
+          22,
+          1
+        ]
+      ]
+    },
+    "direct": {
+      "tag": "cheap-positive",
+      "outcome": "answer",
+      "scope": {
+        "entity": "ferry records",
+        "concept": "inspection allowance",
+        "period": "edition 6",
+        "section": "berth tern",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "12",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          2,
+          5,
+          1
+        ]
+      ]
+    },
+    "alternate": {
+      "tag": "cheap-positive",
+      "outcome": "answer",
+      "scope": {
+        "entity": "ferry records",
+        "concept": "rest interval",
+        "period": "edition 6",
+        "section": "berth petrel",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "7",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          3,
+          8,
+          1
+        ]
+      ]
+    },
+    "missing": {
+      "tag": "negative-absent",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "ferry records",
+        "concept": "rest interval",
+        "period": "edition 6",
+        "section": "berth tern",
+        "unit": "minutes",
+        "value_kind": "value"
+      }
+    },
+    "ambiguous": {
+      "tag": "negative-ambiguous",
+      "outcome": "clarify",
+      "scope": {
+        "entity": "ferry records",
+        "concept": "boarding interval",
+        "period": "edition 6",
+        "section": null,
+        "unit": "minutes",
+        "value_kind": "value"
+      }
+    },
+    "conflict": {
+      "tag": "negative-conflict",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "ferry records",
+        "concept": "verification delay",
+        "period": "edition 6",
+        "section": "berth tern",
+        "unit": "minutes",
+        "value_kind": "value"
+      }
+    },
+    "partial": {
+      "tag": "negative-partial",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "ferry records",
+        "concept": "settling allowance",
+        "period": "edition 6",
+        "section": "berth tern",
+        "unit": "minutes",
+        "value_kind": "value"
+      }
+    }
+  }
+}

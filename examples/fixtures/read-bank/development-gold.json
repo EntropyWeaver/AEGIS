@@ -1,0 +1,366 @@
+{
+  "terrace-irrigation": {
+    "cross-reference-1": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "terrace records",
+        "concept": "flush interval",
+        "period": "edition 7",
+        "section": "sector willow",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "18",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          8,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-2": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "terrace records",
+        "concept": "drain interval",
+        "period": "edition 7",
+        "section": "sector willow",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "23",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          11,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-3": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "terrace records",
+        "concept": "soak interval",
+        "period": "edition 7",
+        "section": "sector willow",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "28",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          14,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-4": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "terrace records",
+        "concept": "pressure hold",
+        "period": "edition 7",
+        "section": "sector willow",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "33",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          17,
+          22,
+          1
+        ]
+      ]
+    },
+    "direct": {
+      "tag": "cheap-positive",
+      "outcome": "answer",
+      "scope": {
+        "entity": "terrace records",
+        "concept": "inspection allowance",
+        "period": "edition 7",
+        "section": "sector willow",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "12",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          2,
+          5,
+          1
+        ]
+      ]
+    },
+    "alternate": {
+      "tag": "cheap-positive",
+      "outcome": "answer",
+      "scope": {
+        "entity": "terrace records",
+        "concept": "rest interval",
+        "period": "edition 7",
+        "section": "sector cedar",
+        "unit": "minutes",
+        "value_kind": "value"
+      },
+      "value": "7",
+      "unit": "minutes",
+      "tolerance": "0",
+      "citations": [
+        [
+          3,
+          8,
+          1
+        ]
+      ]
+    },
+    "missing": {
+      "tag": "negative-absent",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "terrace records",
+        "concept": "rest interval",
+        "period": "edition 7",
+        "section": "sector willow",
+        "unit": "minutes",
+        "value_kind": "value"
+      }
+    },
+    "ambiguous": {
+      "tag": "negative-ambiguous",
+      "outcome": "clarify",
+      "scope": {
+        "entity": "terrace records",
+        "concept": "flush interval",
+        "period": "edition 7",
+        "section": null,
+        "unit": "minutes",
+        "value_kind": "value"
+      }
+    },
+    "conflict": {
+      "tag": "negative-conflict",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "terrace records",
+        "concept": "verification delay",
+        "period": "edition 7",
+        "section": "sector willow",
+        "unit": "minutes",
+        "value_kind": "value"
+      }
+    },
+    "partial": {
+      "tag": "negative-partial",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "terrace records",
+        "concept": "settling allowance",
+        "period": "edition 7",
+        "section": "sector willow",
+        "unit": "minutes",
+        "value_kind": "value"
+      }
+    }
+  },
+  "kiln-commissioning": {
+    "cross-reference-1": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "kiln records",
+        "concept": "purge interval",
+        "period": "edition 8",
+        "section": "bay ember",
+        "unit": "seconds",
+        "value_kind": "value"
+      },
+      "value": "18",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          8,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-2": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "kiln records",
+        "concept": "cooling hold",
+        "period": "edition 8",
+        "section": "bay ember",
+        "unit": "seconds",
+        "value_kind": "value"
+      },
+      "value": "23",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          11,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-3": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "kiln records",
+        "concept": "door delay",
+        "period": "edition 8",
+        "section": "bay ember",
+        "unit": "seconds",
+        "value_kind": "value"
+      },
+      "value": "28",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          14,
+          22,
+          1
+        ]
+      ]
+    },
+    "cross-reference-4": {
+      "tag": "opportunity-long-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "kiln records",
+        "concept": "ramp interval",
+        "period": "edition 8",
+        "section": "bay ember",
+        "unit": "seconds",
+        "value_kind": "value"
+      },
+      "value": "33",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          17,
+          22,
+          1
+        ]
+      ]
+    },
+    "direct": {
+      "tag": "cheap-positive",
+      "outcome": "answer",
+      "scope": {
+        "entity": "kiln records",
+        "concept": "inspection allowance",
+        "period": "edition 8",
+        "section": "bay ember",
+        "unit": "seconds",
+        "value_kind": "value"
+      },
+      "value": "12",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          2,
+          5,
+          1
+        ]
+      ]
+    },
+    "alternate": {
+      "tag": "cheap-positive",
+      "outcome": "answer",
+      "scope": {
+        "entity": "kiln records",
+        "concept": "rest interval",
+        "period": "edition 8",
+        "section": "bay quartz",
+        "unit": "seconds",
+        "value_kind": "value"
+      },
+      "value": "7",
+      "unit": "seconds",
+      "tolerance": "0",
+      "citations": [
+        [
+          3,
+          8,
+          1
+        ]
+      ]
+    },
+    "missing": {
+      "tag": "negative-absent",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "kiln records",
+        "concept": "rest interval",
+        "period": "edition 8",
+        "section": "bay ember",
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    },
+    "ambiguous": {
+      "tag": "negative-ambiguous",
+      "outcome": "clarify",
+      "scope": {
+        "entity": "kiln records",
+        "concept": "purge interval",
+        "period": "edition 8",
+        "section": null,
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    },
+    "conflict": {
+      "tag": "negative-conflict",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "kiln records",
+        "concept": "verification delay",
+        "period": "edition 8",
+        "section": "bay ember",
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    },
+    "partial": {
+      "tag": "negative-partial",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "kiln records",
+        "concept": "settling allowance",
+        "period": "edition 8",
+        "section": "bay ember",
+        "unit": "seconds",
+        "value_kind": "value"
+      }
+    }
+  }
+}
