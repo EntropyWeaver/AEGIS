@@ -1,0 +1,90 @@
+{
+  "literal_sections_blocked_by_qualifier": [
+    {
+      "id": "census-area/sample-06",
+      "scope_field": "section",
+      "basis": "unrecognized",
+      "qualifier": "table how"
+    },
+    {
+      "id": "census-area/sample-09",
+      "scope_field": "section",
+      "basis": "unrecognized",
+      "qualifier": "table how"
+    },
+    {
+      "id": "census-area/sample-15",
+      "scope_field": "section",
+      "basis": "unrecognized",
+      "qualifier": "table how"
+    },
+    {
+      "id": "census-area/sample-18",
+      "scope_field": "section",
+      "basis": "unrecognized",
+      "qualifier": "table how"
+    },
+    {
+      "id": "fhwa-road-length/sample-03",
+      "scope_field": "section",
+      "basis": "unrecognized",
+      "qualifier": "table how"
+    },
+    {
+      "id": "fhwa-road-length/sample-16",
+      "scope_field": "section",
+      "basis": "unrecognized",
+      "qualifier": "table how"
+    }
+  ],
+  "navigation_windows_over_limit": [
+    {
+      "id": "fhwa-road-length/sample-01",
+      "window_center": 13,
+      "planned_cells": 65,
+      "cell_limit": 64,
+      "cheap_correct": true,
+      "gold_cite_final": true
+    },
+    {
+      "id": "fhwa-road-length/sample-05",
+      "window_center": 4,
+      "planned_cells": 65,
+      "cell_limit": 64,
+      "cheap_correct": true,
+      "gold_cite_final": true
+    },
+    {
+      "id": "fhwa-road-length/sample-07",
+      "window_center": 14,
+      "planned_cells": 82,
+      "cell_limit": 64,
+      "cheap_correct": true,
+      "gold_cite_final": true
+    },
+    {
+      "id": "fhwa-road-length/sample-08",
+      "window_center": 24,
+      "planned_cells": 84,
+      "cell_limit": 64,
+      "cheap_correct": false,
+      "gold_cite_final": true
+    },
+    {
+      "id": "fhwa-road-length/sample-11",
+      "window_center": 10,
+      "planned_cells": 67,
+      "cell_limit": 64,
+      "cheap_correct": false,
+      "gold_cite_final": true
+    },
+    {
+      "id": "fhwa-road-length/sample-14",
+      "window_center": 15,
+      "planned_cells": 82,
+      "cell_limit": 64,
+      "cheap_correct": false,
+      "gold_cite_final": true
+    }
+  ]
+}

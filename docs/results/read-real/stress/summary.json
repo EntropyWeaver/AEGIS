@@ -1,0 +1,120 @@
+{
+  "schema": "aegis-read-bank-v1",
+  "split": "stress",
+  "input_sha256": "e7d31343473eb6b1668cd9475513c80ce4a1e481feb8da7c21e2fd9c81b17243",
+  "gold_sha256": "124082f517e86b6ff5a35b02db6155f6f1c020e8b2765f15dc589e7d562a6126",
+  "replay_sha256": "240f57db0167d179e7a05089e0cd93a731a883cca3abd1f1f3badf76edeec450",
+  "arms": {
+    "hybrid": {
+      "correct": 0,
+      "gold_cite_observed": 0,
+      "gold_cite_packed": 0,
+      "all_gold_cites_packed": 0,
+      "reference_support_in_packet": 0,
+      "packet_tokens": 839,
+      "planner_calls": 0,
+      "tool_calls": 0,
+      "model_tokens": 0,
+      "known_usd_micros": 0,
+      "dense_rounds": 0,
+      "first_dense_cite": 0,
+      "later_only_dense_cite": 0,
+      "later_only_dense_cite_packed": 0,
+      "n": 3,
+      "latency_ms": {
+        "n": 3,
+        "p50": 81.927,
+        "p95": 89.483
+      },
+      "packet_token_distribution": {
+        "n": 3,
+        "p50": 282,
+        "p95": 301
+      },
+      "outcomes": {
+        "answer": 3
+      },
+      "verified_answers": 0,
+      "abstention_reasons": {},
+      "abstention_gate_reasons": {},
+      "operational_stops": {},
+      "unknown_usage": 0,
+      "model_tokens_per_attempt": 0.0,
+      "known_usd_micros_per_attempt": 0.0,
+      "wrong_answers": [
+        "census-area-partial/partial",
+        "fhwa-road-length-partial/partial",
+        "eia-electricity-sales-partial/partial"
+      ]
+    },
+    "hybrid_read": {
+      "correct": 3,
+      "gold_cite_observed": 0,
+      "gold_cite_packed": 0,
+      "all_gold_cites_packed": 0,
+      "reference_support_in_packet": 0,
+      "packet_tokens": 827,
+      "planner_calls": 12,
+      "tool_calls": 9,
+      "model_tokens": 0,
+      "known_usd_micros": 0,
+      "dense_rounds": 0,
+      "first_dense_cite": 0,
+      "later_only_dense_cite": 0,
+      "later_only_dense_cite_packed": 0,
+      "n": 3,
+      "latency_ms": {
+        "n": 3,
+        "p50": 81.563,
+        "p95": 84.93
+      },
+      "packet_token_distribution": {
+        "n": 3,
+        "p50": 279,
+        "p95": 297
+      },
+      "outcomes": {
+        "abstain": 3
+      },
+      "verified_answers": 0,
+      "abstention_reasons": {
+        "structure_unknown": 3
+      },
+      "abstention_gate_reasons": {
+        "structure_unknown": 3,
+        "wrong_scope": 3,
+        "wrong_unit": 1
+      },
+      "operational_stops": {},
+      "unknown_usage": 0,
+      "model_tokens_per_attempt": 0.0,
+      "known_usd_micros_per_attempt": 0.0,
+      "wrong_answers": []
+    }
+  },
+  "paired": {
+    "decision_gains": [
+      "census-area-partial/partial",
+      "fhwa-road-length-partial/partial",
+      "eia-electricity-sales-partial/partial"
+    ],
+    "decision_losses": [],
+    "verified_rescues": [],
+    "verified_answers_lost": [],
+    "net_verified_rescues": 0,
+    "citation_gains": [],
+    "citation_losses": [],
+    "new_wrong_answers": [],
+    "extra_known_usd_micros": 0,
+    "known_usd_micros_per_net_rescue": null
+  },
+  "eligible": [],
+  "eligible_by_family": {},
+  "eligible_seen_by_read": [],
+  "eligible_packed_after_read": [],
+  "failures_of_cheap": 3,
+  "successes_of_cheap": 0,
+  "rescued": 0,
+  "harmed": 0,
+  "phase1_gate": false
+}
