@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "unique-ident",
+      "text": "What port is assigned to ident in the IANA service registry?"
+    },
+    {
+      "id": "unique-imap",
+      "text": "For the imap registry entry, what port number is recorded?"
+    },
+    {
+      "id": "unique-imaps",
+      "text": "What port does this IANA snapshot list for the imaps service?"
+    },
+    {
+      "id": "dual-auth",
+      "text": "What port is assigned to auth in the IANA service registry?"
+    },
+    {
+      "id": "dual-domain",
+      "text": "What port is recorded for the domain registry entry?"
+    },
+    {
+      "id": "dual-echo",
+      "text": "What port number is listed for the echo service?"
+    },
+    {
+      "id": "dual-https",
+      "text": "For the https registry entry, what port number is recorded?"
+    },
+    {
+      "id": "explicit-ident-tcp",
+      "text": "What TCP port is assigned to ident in the IANA service registry?"
+    },
+    {
+      "id": "explicit-imaps-tcp",
+      "text": "What TCP port does this IANA snapshot list for the imaps service?"
+    },
+    {
+      "id": "explicit-auth-udp",
+      "text": "What UDP port is assigned to auth in the IANA service registry?"
+    },
+    {
+      "id": "absent-imap-udp",
+      "text": "What UDP port is assigned to the imap service in this snapshot?"
+    },
+    {
+      "id": "absent-ident-dccp",
+      "text": "What DCCP port does this IANA snapshot give for the ident service?"
+    }
+  ]
+}

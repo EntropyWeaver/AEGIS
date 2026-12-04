@@ -1,0 +1,1572 @@
+{
+  "acceptance": {
+    "structural_rule_without_extra_guard": false,
+    "exploratory_guarded_rule": true
+  },
+  "frozen_cpython_regression": {
+    "acceptance": true,
+    "baseline_files_sha256": {
+      "audit": "84bdda1964195468f88dde1a067e355cfdf71e0521d29706c0b869abf79b1df1",
+      "d2": "77f521e820ce448b739fafae3076ca6611ce7c69e45ed0911f75728373faedd5",
+      "gold": "bbe104843f3d055d5bb72d190fb266d0eb395ea9ec6759b5ec73bbea01f7d4f5"
+    },
+    "cases": 107,
+    "eligible": 9,
+    "eligible_answerable": 4,
+    "eligible_controls": 5,
+    "correct_proposals": 4,
+    "reference_in_trial_packet": 4,
+    "verified_rescues": [
+      "cpython-http/not-found",
+      "cpython-http/accepted",
+      "cpython-http/early-hints",
+      "cpython-http/rate-limit"
+    ],
+    "correct_decisions": {
+      "d2": 41,
+      "trial": 45
+    },
+    "correct_answers": {
+      "d2": 19,
+      "trial": 23
+    },
+    "new_incorrect_answers": [],
+    "lost_correct_decisions": [],
+    "control_answers": [],
+    "decisions": {
+      "d2": {
+        "answer": 19,
+        "clarify": 86,
+        "abstain": 2
+      },
+      "trial": {
+        "answer": 23,
+        "clarify": 82,
+        "abstain": 2
+      }
+    },
+    "eligible_stops": {
+      "multiple_sections": 3,
+      "verified": 4,
+      "section_resolver_veto": 2
+    },
+    "api_calls": 0
+  },
+  "cohorts": {
+    "cpython-bge-live": {
+      "cases": 4,
+      "bge_ms": {
+        "n": 12,
+        "p50": 56.5688,
+        "p95": 59.3253
+      },
+      "arms": {
+        "d2": {
+          "decisions_correct": 0,
+          "answers_verified": 0,
+          "verified_rescues": [],
+          "lost_correct": [],
+          "new_wrong_answers": [],
+          "eligible_positives": 0,
+          "proposals_correct": 0,
+          "references_in_trial_packet": 0,
+          "gate_reached": 0,
+          "decision_wall_ms": {
+            "n": 12,
+            "p50": 58.8426,
+            "p95": 61.3162
+          },
+          "incremental_ms": {
+            "n": 12,
+            "p50": 0.0,
+            "p95": 0
+          }
+        },
+        "without_source": {
+          "decisions_correct": 0,
+          "answers_verified": 0,
+          "verified_rescues": [],
+          "lost_correct": [],
+          "new_wrong_answers": [],
+          "eligible_positives": 4,
+          "proposals_correct": 4,
+          "references_in_trial_packet": 4,
+          "gate_reached": 0,
+          "decision_wall_ms": {
+            "n": 12,
+            "p50": 58.9332,
+            "p95": 61.3728
+          },
+          "incremental_ms": {
+            "n": 12,
+            "p50": 0.0797,
+            "p95": 0.123
+          }
+        },
+        "with_source": {
+          "decisions_correct": 4,
+          "answers_verified": 4,
+          "verified_rescues": [
+            "not-found",
+            "accepted",
+            "early-hints",
+            "rate-limit"
+          ],
+          "lost_correct": [],
+          "new_wrong_answers": [],
+          "eligible_positives": 4,
+          "proposals_correct": 4,
+          "references_in_trial_packet": 4,
+          "gate_reached": 4,
+          "decision_wall_ms": {
+            "n": 12,
+            "p50": 59.1378,
+            "p95": 61.478
+          },
+          "incremental_ms": {
+            "n": 12,
+            "p50": 0.1521,
+            "p95": 0.4435
+          }
+        }
+      },
+      "per_case": {
+        "not-found": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "4xx",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "uniqueness_unproven",
+            "support": null
+          },
+          "with_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "4xx",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": true,
+            "gate": {
+              "status": "pass",
+              "reasons": [
+                "supported"
+              ]
+            },
+            "reason": "verified",
+            "support": "source_structure"
+          }
+        },
+        "accepted": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true
+          },
+          "with_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "2xx",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": true,
+            "gate": {
+              "status": "pass",
+              "reasons": [
+                "supported"
+              ]
+            },
+            "reason": "verified",
+            "support": "source_structure"
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "2xx",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "uniqueness_unproven",
+            "support": null
+          }
+        },
+        "early-hints": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "1xx",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "uniqueness_unproven",
+            "support": null
+          },
+          "with_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "1xx",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": true,
+            "gate": {
+              "status": "pass",
+              "reasons": [
+                "supported"
+              ]
+            },
+            "reason": "verified",
+            "support": "source_structure"
+          }
+        },
+        "rate-limit": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true
+          },
+          "with_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "4xx",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": true,
+            "gate": {
+              "status": "pass",
+              "reasons": [
+                "supported"
+              ]
+            },
+            "reason": "verified",
+            "support": "source_structure"
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "4xx",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "uniqueness_unproven",
+            "support": null
+          }
+        }
+      }
+    },
+    "iana-historical-no-source": {
+      "cases": 12,
+      "bge_ms": {
+        "n": 12,
+        "p50": 58.8533,
+        "p95": 140.7437
+      },
+      "arms": {
+        "d2": {
+          "decisions_correct": 8,
+          "answers_verified": 3,
+          "verified_rescues": [],
+          "lost_correct": [],
+          "new_wrong_answers": [],
+          "eligible_positives": 0,
+          "proposals_correct": 0,
+          "references_in_trial_packet": 0,
+          "gate_reached": 0,
+          "decision_wall_ms": {
+            "n": 12,
+            "p50": 60.8769,
+            "p95": 218.2683
+          },
+          "incremental_ms": {
+            "n": 12,
+            "p50": 0.0,
+            "p95": 0
+          }
+        },
+        "without_source": {
+          "decisions_correct": 8,
+          "answers_verified": 3,
+          "verified_rescues": [],
+          "lost_correct": [],
+          "new_wrong_answers": [],
+          "eligible_positives": 3,
+          "proposals_correct": 3,
+          "references_in_trial_packet": 3,
+          "gate_reached": 0,
+          "decision_wall_ms": {
+            "n": 12,
+            "p50": 61.1096,
+            "p95": 218.2777
+          },
+          "incremental_ms": {
+            "n": 12,
+            "p50": 0.2404,
+            "p95": 0.5749
+          }
+        }
+      },
+      "per_case": {
+        "unique-ident": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "uniqueness_unproven",
+            "support": null
+          }
+        },
+        "unique-imap": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "uniqueness_unproven",
+            "support": null
+          }
+        },
+        "unique-imaps": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "uniqueness_unproven",
+            "support": null
+          }
+        },
+        "dual-auth": {
+          "d2": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          }
+        },
+        "dual-domain": {
+          "d2": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          }
+        },
+        "dual-echo": {
+          "d2": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          }
+        },
+        "dual-https": {
+          "d2": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          }
+        },
+        "explicit-ident-tcp": {
+          "d2": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true
+          },
+          "without_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          }
+        },
+        "explicit-imaps-tcp": {
+          "d2": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true
+          },
+          "without_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          }
+        },
+        "explicit-auth-udp": {
+          "d2": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true
+          },
+          "without_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          }
+        },
+        "absent-imap-udp": {
+          "d2": {
+            "decision": "abstain",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "without_source": {
+            "decision": "abstain",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          }
+        },
+        "absent-ident-dccp": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "section_resolver_veto",
+            "support": null
+          }
+        }
+      }
+    },
+    "iana-pinned-source": {
+      "cases": 12,
+      "bge_ms": {
+        "n": 108,
+        "p50": 57.867,
+        "p95": 82.7043
+      },
+      "arms": {
+        "d2": {
+          "decisions_correct": 8,
+          "answers_verified": 3,
+          "verified_rescues": [],
+          "lost_correct": [],
+          "new_wrong_answers": [],
+          "eligible_positives": 0,
+          "proposals_correct": 0,
+          "references_in_trial_packet": 0,
+          "gate_reached": 0,
+          "decision_wall_ms": {
+            "n": 108,
+            "p50": 63.0771,
+            "p95": 153.9857
+          },
+          "incremental_ms": {
+            "n": 108,
+            "p50": 0.0,
+            "p95": 0
+          }
+        },
+        "without_source": {
+          "decisions_correct": 8,
+          "answers_verified": 3,
+          "verified_rescues": [],
+          "lost_correct": [],
+          "new_wrong_answers": [],
+          "eligible_positives": 3,
+          "proposals_correct": 3,
+          "references_in_trial_packet": 3,
+          "gate_reached": 0,
+          "decision_wall_ms": {
+            "n": 108,
+            "p50": 63.252,
+            "p95": 153.9891
+          },
+          "incremental_ms": {
+            "n": 108,
+            "p50": 0.1586,
+            "p95": 0.277
+          }
+        },
+        "with_source": {
+          "decisions_correct": 11,
+          "answers_verified": 6,
+          "verified_rescues": [
+            "unique-ident",
+            "unique-imap",
+            "unique-imaps"
+          ],
+          "lost_correct": [],
+          "new_wrong_answers": [],
+          "eligible_positives": 3,
+          "proposals_correct": 3,
+          "references_in_trial_packet": 3,
+          "gate_reached": 3,
+          "decision_wall_ms": {
+            "n": 108,
+            "p50": 63.2894,
+            "p95": 153.9933
+          },
+          "incremental_ms": {
+            "n": 108,
+            "p50": 0.1522,
+            "p95": 0.2781
+          }
+        },
+        "guarded_source": {
+          "decisions_correct": 11,
+          "answers_verified": 6,
+          "verified_rescues": [
+            "unique-ident",
+            "unique-imap",
+            "unique-imaps"
+          ],
+          "lost_correct": [],
+          "new_wrong_answers": [],
+          "eligible_positives": 3,
+          "proposals_correct": 3,
+          "references_in_trial_packet": 3,
+          "gate_reached": 3,
+          "decision_wall_ms": {
+            "n": 108,
+            "p50": 63.2762,
+            "p95": 153.9968
+          },
+          "incremental_ms": {
+            "n": 108,
+            "p50": 0.187,
+            "p95": 0.3828
+          }
+        }
+      },
+      "per_case": {
+        "unique-ident": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "uniqueness_unproven",
+            "support": null
+          },
+          "with_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": true,
+            "gate": {
+              "status": "pass",
+              "reasons": [
+                "supported"
+              ]
+            },
+            "reason": "verified",
+            "support": "source_structure"
+          },
+          "guarded_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": true,
+            "gate": {
+              "status": "pass",
+              "reasons": [
+                "supported"
+              ]
+            },
+            "reason": "verified",
+            "support": "source_structure"
+          }
+        },
+        "unique-imap": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true
+          },
+          "with_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": true,
+            "gate": {
+              "status": "pass",
+              "reasons": [
+                "supported"
+              ]
+            },
+            "reason": "verified",
+            "support": "source_structure"
+          },
+          "guarded_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": true,
+            "gate": {
+              "status": "pass",
+              "reasons": [
+                "supported"
+              ]
+            },
+            "reason": "verified",
+            "support": "source_structure"
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "uniqueness_unproven",
+            "support": null
+          }
+        },
+        "unique-imaps": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true
+          },
+          "guarded_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": true,
+            "gate": {
+              "status": "pass",
+              "reasons": [
+                "supported"
+              ]
+            },
+            "reason": "verified",
+            "support": "source_structure"
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "uniqueness_unproven",
+            "support": null
+          },
+          "with_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": true,
+            "proposed_section": "tcp",
+            "correct_proposal": true,
+            "reference_in_trial_packet": true,
+            "reached_gate": true,
+            "gate": {
+              "status": "pass",
+              "reasons": [
+                "supported"
+              ]
+            },
+            "reason": "verified",
+            "support": "source_structure"
+          }
+        },
+        "dual-auth": {
+          "d2": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          },
+          "with_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          },
+          "guarded_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          }
+        },
+        "dual-domain": {
+          "d2": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "with_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          },
+          "guarded_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          }
+        },
+        "dual-echo": {
+          "d2": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "guarded_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          },
+          "with_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          }
+        },
+        "dual-https": {
+          "d2": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          },
+          "with_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          },
+          "guarded_source": {
+            "decision": "clarify",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "multiple_sections",
+            "support": null
+          }
+        },
+        "explicit-ident-tcp": {
+          "d2": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true
+          },
+          "with_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          },
+          "guarded_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          },
+          "without_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          }
+        },
+        "explicit-imaps-tcp": {
+          "d2": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true
+          },
+          "guarded_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          },
+          "without_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          },
+          "with_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          }
+        },
+        "explicit-auth-udp": {
+          "d2": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true
+          },
+          "without_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          },
+          "with_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          },
+          "guarded_source": {
+            "decision": "answer",
+            "correct": true,
+            "verified_answer": true,
+            "reference_in_bge": true,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          }
+        },
+        "absent-imap-udp": {
+          "d2": {
+            "decision": "abstain",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "with_source": {
+            "decision": "abstain",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          },
+          "guarded_source": {
+            "decision": "abstain",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          },
+          "without_source": {
+            "decision": "abstain",
+            "correct": true,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": false,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "ineligible_scope",
+            "support": null
+          }
+        },
+        "absent-ident-dccp": {
+          "d2": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": null
+          },
+          "guarded_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "section_resolver_veto",
+            "support": null
+          },
+          "without_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "section_resolver_veto",
+            "support": null
+          },
+          "with_source": {
+            "decision": "clarify",
+            "correct": false,
+            "verified_answer": false,
+            "reference_in_bge": null,
+            "eligible": true,
+            "proposed_section": null,
+            "correct_proposal": null,
+            "reference_in_trial_packet": null,
+            "reached_gate": false,
+            "gate": null,
+            "reason": "section_resolver_veto",
+            "support": null
+          }
+        }
+      }
+    }
+  },
+  "stress_controls": {
+    "stress-ambiguous-service-names": {
+      "with_source": {
+        "reason": "verified",
+        "gate": {
+          "status": "pass",
+          "reasons": [
+            "supported"
+          ]
+        },
+        "coordinated_mentions": null,
+        "decision": "answer"
+      },
+      "guarded_source": {
+        "reason": "coordinated_service_names",
+        "gate": null,
+        "coordinated_mentions": [
+          [
+            "ident",
+            "auth"
+          ]
+        ],
+        "decision": "clarify"
+      }
+    },
+    "stress-distinct-ports-coordination": {
+      "with_source": {
+        "reason": "verified",
+        "gate": {
+          "status": "pass",
+          "reasons": [
+            "supported"
+          ]
+        },
+        "coordinated_mentions": null,
+        "decision": "answer"
+      },
+      "guarded_source": {
+        "reason": "coordinated_service_names",
+        "gate": null,
+        "coordinated_mentions": [
+          [
+            "imap",
+            "https"
+          ]
+        ],
+        "decision": "clarify"
+      }
+    },
+    "stress-auth-udp-omitted-from-packet": {
+      "with_source": {
+        "reason": "multiple_sections",
+        "gate": null,
+        "coordinated_mentions": null,
+        "decision": "clarify"
+      },
+      "guarded_source": {
+        "reason": "multiple_sections",
+        "gate": null,
+        "coordinated_mentions": null,
+        "decision": "clarify"
+      }
+    },
+    "stress-auth-udp-omitted-from-snapshot": {
+      "with_source": {
+        "reason": "uniqueness_unproven",
+        "gate": null,
+        "coordinated_mentions": null,
+        "decision": "clarify"
+      },
+      "guarded_source": {
+        "reason": "uniqueness_unproven",
+        "gate": null,
+        "coordinated_mentions": null,
+        "decision": "clarify"
+      }
+    },
+    "stress-citation-omitted-from-packet": {
+      "with_source": {
+        "reason": "incomplete_evidence_packet",
+        "gate": null,
+        "coordinated_mentions": null,
+        "decision": "clarify"
+      },
+      "guarded_source": {
+        "reason": "incomplete_evidence_packet",
+        "gate": null,
+        "coordinated_mentions": null,
+        "decision": "clarify"
+      }
+    },
+    "stress-partial-label": {
+      "with_source": {
+        "reason": "verifier_rejected",
+        "gate": {
+          "status": "unknown",
+          "reasons": [
+            "structure_unknown"
+          ]
+        },
+        "coordinated_mentions": null,
+        "decision": "clarify"
+      },
+      "guarded_source": {
+        "reason": "verifier_rejected",
+        "gate": {
+          "status": "unknown",
+          "reasons": [
+            "structure_unknown"
+          ]
+        },
+        "coordinated_mentions": null,
+        "decision": "clarify"
+      }
+    },
+    "stress-conflicting-duplicate": {
+      "with_source": {
+        "reason": "verifier_rejected",
+        "gate": {
+          "status": "fail",
+          "reasons": [
+            "conflicting_evidence"
+          ]
+        },
+        "coordinated_mentions": null,
+        "decision": "clarify"
+      },
+      "guarded_source": {
+        "reason": "verifier_rejected",
+        "gate": {
+          "status": "fail",
+          "reasons": [
+            "conflicting_evidence"
+          ]
+        },
+        "coordinated_mentions": null,
+        "decision": "clarify"
+      }
+    }
+  },
+  "trace_sha256": "5d70fd681e3a07570108ce2ce416dc5a6d06c5b8c003ce94032a0e14e79297eb",
+  "positive_stratum_timing": {
+    "bge_ms": {
+      "n": 27,
+      "p50": 57.1559,
+      "p95": 85.252
+    },
+    "d2": {
+      "wall_ms": {
+        "n": 27,
+        "p50": 59.7239,
+        "p95": 87.6278
+      },
+      "incremental_ms": {
+        "n": 27,
+        "p50": 0,
+        "p95": 0
+      }
+    },
+    "without_source": {
+      "wall_ms": {
+        "n": 27,
+        "p50": 59.9421,
+        "p95": 87.8848
+      },
+      "incremental_ms": {
+        "n": 27,
+        "p50": 0.1764,
+        "p95": 0.2753
+      }
+    },
+    "with_source": {
+      "wall_ms": {
+        "n": 27,
+        "p50": 59.9389,
+        "p95": 87.8057
+      },
+      "incremental_ms": {
+        "n": 27,
+        "p50": 0.2155,
+        "p95": 0.298
+      }
+    },
+    "guarded_source": {
+      "wall_ms": {
+        "n": 27,
+        "p50": 59.9749,
+        "p95": 87.9796
+      },
+      "incremental_ms": {
+        "n": 27,
+        "p50": 0.2512,
+        "p95": 0.3904
+      }
+    }
+  },
+  "implementation": {
+    "repo_commit": "237fd4ab859fcbfd4fa9886de46f164c70659c8c",
+    "git_blob_sha1": {
+      "examples/run_section_inference.py": "55d7ae4731b3245420da18b1304709c536353d3c",
+      "examples/build_section_source.py": "946ab318043a3144e6f6831a02e19dd1a60a486e",
+      "examples/fixtures/section_inference/cpython-http.json": "02208803daabe3d3a94a2d38ee61ff5f61fdf4c6",
+      "examples/run_scope553d2.py": "4e88c96d6c30b83ae91d1dc133e171dc09da78ba",
+      "examples/run_scope553d1.py": "a4cfaae0f736780302826466d1f195b13e67883d",
+      "examples/run_retrieval_audit.py": "dedc638433c74594018bc925996d3c89f9fb5513",
+      "examples/evaluate_retrieval_audit.py": "973977fa4a63fb09230a1987844bca921c25283b",
+      "aegis/workflow.py": "e80561d15fb8fa2dcb5695ff84e5aa55a7b53aa6",
+      "aegis/evidence.py": "1080d3c342963df14681895f2effd142f1e2a3f8",
+      "aegis/scope_resolution.py": "2e45632bef5e38b11cc0d477ec63f7844ac4b16f",
+      "aegis/bge.py": "222a9edd1959c2b2d33fb5bdd7b2119b2ab6320f"
+    },
+    "local_cpu_threads": 2
+  },
+  "inputs": {
+    "questions_sha256": "123c30c64ba287247102b1a95f3555c01618bab071094d37a414008596445c79",
+    "historical_gold_sha256": "5fac9b38843ce7570550730ca73969d0f6587cc0746dae5329e2e217385d76b5",
+    "current_gold_sha256": "16424838d8e6f445a7c24d6e78ab12f87dd6ac60d4b38e7f24068d1aed429f37",
+    "weights_sha256": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7"
+  }
+}

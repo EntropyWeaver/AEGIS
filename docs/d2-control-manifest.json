@@ -1,0 +1,332 @@
+{
+  "schema": "aegis-control-d2-v1",
+  "split": "development",
+  "repo_commit": "237fd4ab859fcbfd4fa9886de46f164c70659c8c",
+  "historical_base_commit": "687eba30cd5ca5ded7a5870002775ca503439f4a",
+  "verified_git_blob_sha1": {
+    "examples/run_retrieval_audit.py": "dedc638433c74594018bc925996d3c89f9fb5513",
+    "examples/evaluate_retrieval_audit.py": "973977fa4a63fb09230a1987844bca921c25283b",
+    "examples/run_scope553d1.py": "a4cfaae0f736780302826466d1f195b13e67883d",
+    "examples/run_scope553d2.py": "4e88c96d6c30b83ae91d1dc133e171dc09da78ba",
+    "examples/evaluate_scope553a.py": "831680d5e51f04bce22160b332bd40d330a53e5e",
+    "examples/evaluate_routing_pairs.py": "772e8d01d0b362c6ab853cdf0ad16b0946208cb9",
+    "examples/evaluate_scope54.py": "cfb4f1be91d57cded81f9dc31fe8d714701008ee",
+    "examples/run_scope54.py": "dc77bc6e5f8bd051064fd233cb3827d03e01cc2f",
+    "examples/run_workflow.py": "3366ff9f0f30b3e6bd93b11f6846235a6bfb13e0",
+    "examples/run_lookup.py": "0ca837bcaae68cf3d68503ba36bd3ff18b3a71cf",
+    "examples/run_concept_hypothesis_a.py": "3e4554a50aebd5c6b11743c860035ca77ac88fcd",
+    "aegis/workflow.py": "e80561d15fb8fa2dcb5695ff84e5aa55a7b53aa6",
+    "aegis/retrieval.py": "0754b4c177aa4ddd7171cfe176a93a378a0064c8",
+    "aegis/bge.py": "222a9edd1959c2b2d33fb5bdd7b2119b2ab6320f",
+    "aegis/evidence.py": "1080d3c342963df14681895f2effd142f1e2a3f8",
+    "aegis/routing.py": "8bc3084efa40047523fcf0e1be35742c32a762fd",
+    "aegis/scope_resolution.py": "2e45632bef5e38b11cc0d477ec63f7844ac4b16f",
+    "aegis/navigation.py": "c98f94fc4dd229db3bfff7b3fc19ff9ed16b8112",
+    "aegis/lookup.py": "2e7733559f6fee98818c529b25dca4120c014e67",
+    "examples/fixtures/scope54/gold.json": "3ba1c5af2b708f584540fb677bb2cfefbb17f903",
+    "examples/fixtures/scope54/manifest.json": "a6d02d6da4b397c6aa5e26a12ea9c8963cc060b0",
+    "examples/fixtures/scope553a-cohorts.json": "94550dba55c56758fdecc020688bdf5541636728"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "langgraph": "1.2.0",
+    "torch": "2.7.1+cpu",
+    "encoder": "BAAI/bge-base-en-v1.5@a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "sentence_transformers": "5.1.2",
+    "transformers": "4.57.1",
+    "OMP_NUM_THREADS": 2,
+    "MKL_NUM_THREADS": 2,
+    "api_calls": 0
+  },
+  "weights_sha256": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+  "corpus_sha256": "0fa45e66e7691528fbaf2492189e6c319fa07a5111b6ff21f13274491eae0783",
+  "gold_sha256": "bbe104843f3d055d5bb72d190fb266d0eb395ea9ec6759b5ec73bbea01f7d4f5",
+  "cohort_spec_sha256": "7a98d02aae728905a06da8843c29bb702685e3dd1189232a57ab56f70ea14a72",
+  "historical_node_audit_sha256": "84bdda1964195468f88dde1a067e355cfdf71e0521d29706c0b869abf79b1df1",
+  "config": {
+    "candidate_k": 40,
+    "seed_k": 8,
+    "rrf_k": 60,
+    "packet_tokens": 768
+  },
+  "budget": {
+    "milliseconds": 8000,
+    "tokens": 3000,
+    "usd_micros": 3000
+  },
+  "policy": {
+    "read_and_reverify": {
+      "milliseconds": 5000,
+      "tokens": 2000,
+      "usd_micros": 2000
+    },
+    "generate_and_validate": {
+      "milliseconds": 2000,
+      "tokens": 1000,
+      "usd_micros": 1000
+    },
+    "version": "lookup-v1"
+  },
+  "resolver": "literal-scope-v2",
+  "planner": "fixture-v1",
+  "min_shared_terms": 2,
+  "documents": [
+    {
+      "document_id": "nasa-metric",
+      "snapshot_sha256": "3a606aa4ae476b3d10df323c661667c07c49fc9cfe21f229c0e96614c4f130f9",
+      "questions_sha256": "c8f6e17997d21bb21bf4e7f707eeef84fb7bf4dc2231b69dd0caf0dfa2a62fb5",
+      "scope_complete": false,
+      "case_ids": [
+        "mass-mars",
+        "diameter-venus",
+        "density-saturn",
+        "escape-neptune",
+        "mars-spin",
+        "venus-day",
+        "uranus-nearest",
+        "pluto-year",
+        "reflectivity",
+        "magnetic-field",
+        "which-body",
+        "day-type"
+      ],
+      "snapshot_source_sha256": "fc5f7f7b09b1d0f242e30aa8a3484f45cd1a7e50c97f67d1adcbf33f9b8b8fb9"
+    },
+    {
+      "document_id": "nist-codata",
+      "snapshot_sha256": "1c1c77f329e3c96e35eb35cfa7afe2ce6f06b6ec5356d9a7d3fbacfb54e96b57",
+      "questions_sha256": "8515adf8b3da3be23439046e472e52fb501303c53ebc02be348d2e6b5a0ab5c5",
+      "scope_complete": false,
+      "case_ids": [
+        "electron-mass",
+        "proton-mass",
+        "neutron-mass",
+        "planck-constant",
+        "boltzmann",
+        "alpha-radius",
+        "fine-structure",
+        "avogadro",
+        "proton-lifetime",
+        "dark-matter",
+        "particle-unspecified",
+        "which-unit"
+      ],
+      "snapshot_source_sha256": "1e5c35de378ba626d175a43922781cdea9361ad96f5ff420b4a6b9e5d6c80eb7"
+    },
+    {
+      "document_id": "cpython-http",
+      "snapshot_sha256": "66e24b75d842314d146e344fdef174761ece4cab15de60b9196682bc7cd6149c",
+      "questions_sha256": "5a85f1e27925018764fc3f8292b46060662804d4eb7d89c1e927708af5afff2e",
+      "scope_complete": false,
+      "case_ids": [
+        "not-found",
+        "accepted",
+        "early-hints",
+        "temp-redirect",
+        "no-content",
+        "rate-limit",
+        "gateway-timeout",
+        "precondition",
+        "undefined-cache-status",
+        "undefined-handshake",
+        "not-available",
+        "redirect"
+      ],
+      "snapshot_source_sha256": "9ef1c3fa1cd1ddebfb4c4ab1664eeaaf11bf88f19b4a30ad9bc2d5f992f5e6bc"
+    },
+    {
+      "document_id": "sqlite-limits",
+      "snapshot_sha256": "0361ab7878683f15a4978f9ef52b0d13915463dd94eb5f0379c3734469bb5b9e",
+      "questions_sha256": "628c771df25c8fac6be74848ee61b425d017ae10892cc1156f82895bd994ec2f",
+      "scope_complete": false,
+      "case_ids": [
+        "length",
+        "columns",
+        "page-default",
+        "arg-count",
+        "attach-count",
+        "parameter-index",
+        "wildcard-limit",
+        "trigger-nesting",
+        "connections",
+        "literal-json-nesting",
+        "page-vague",
+        "depth-vague"
+      ],
+      "snapshot_source_sha256": "8fe48db753e6eb65bab1f4c38ae9041dbdf6b61f1e687bf973d5263f819173be"
+    },
+    {
+      "document_id": "iana-ports",
+      "snapshot_sha256": "e73b3bab33efd869bf20fcbe2b26969d6fa82174617ddf2888b7135445e7f9ed",
+      "questions_sha256": "0433895036bfa116213a845ad44f0e9c35a836d4432e6935b27f2a9fed24c931",
+      "scope_complete": false,
+      "case_ids": [
+        "ssh",
+        "nntp",
+        "imap",
+        "dns",
+        "time",
+        "mail-tls",
+        "smtp-submit",
+        "dhcp-v6-client",
+        "unknown-service",
+        "bad-proto",
+        "which-transport",
+        "which-role"
+      ],
+      "snapshot_source_sha256": "3afc147d5db74dc008901b27b90cadd544c20d4017a35733444e8d0e6615b441"
+    },
+    {
+      "document_id": "far-prompt-payment",
+      "snapshot_sha256": "6782f8244b160a63ef219d3adbc4f4e580e326b720f73a9788089e627b2305d3",
+      "questions_sha256": "0571f72b0f764dec16e6c96058e642528caeaaa45de0b1277746407059e9344c",
+      "scope_complete": false,
+      "case_ids": [
+        "invoice-due",
+        "fish-due",
+        "fast-payment",
+        "bad-fish",
+        "dairy-return",
+        "deemed-accepted",
+        "additional-threshold",
+        "postmark",
+        "fixed-interest",
+        "financing-days",
+        "no-trigger",
+        "no-product"
+      ],
+      "snapshot_source_sha256": "a83cfd875f76f7ba9d4e91174a2e47e3e7322c8ddde51e3f70068b0a60423a75"
+    },
+    {
+      "document_id": "aster-observatory",
+      "snapshot_sha256": "bb85bcc11319718502e280b9452d77bfe1bca2b3dd6a1894c904a0e377593601",
+      "questions_sha256": "c7f48a2c39880c58635aea7c1d2502401eec027f69f528c18c821b6dfc0f1bef",
+      "scope_complete": true,
+      "case_ids": [
+        "paraphrase",
+        "wrong-dome",
+        "conflicting-export",
+        "equivalent-values",
+        "unlabelled-unit",
+        "missing-metric",
+        "missing-period"
+      ],
+      "snapshot_source_sha256": "476c1195148a6a7c9b477bf4072094378be4f98abffe5c9ea0a745b5a3712611"
+    },
+    {
+      "document_id": "juniper-maintenance",
+      "snapshot_sha256": "4c71ac6d0efe32e899e6488a52e080a94c9df70da436fef64ef3cf504c6349e3",
+      "questions_sha256": "18f6d9dcba50c33c3298c30c21a11cdfe501a5c04a2ab851137a32cc58e6b2b7",
+      "scope_complete": false,
+      "case_ids": [
+        "unverified-absence",
+        "partial-label",
+        "known-revision",
+        "known-location",
+        "ambiguous-location"
+      ],
+      "snapshot_source_sha256": "80e72d13f96e44ec2ab67dccb0f7bfd30fb9e0a64eb85207fce186474bf165a8"
+    },
+    {
+      "document_id": "meridian-agreements",
+      "snapshot_sha256": "1e8008cce4be3538ae7208a282c2df3d571e1aa5e98bc43820a398a8550e617f",
+      "questions_sha256": "5b5982f4cd77290f5193580e1e6d971e78acca381941c2b8805400f738f32b3d",
+      "scope_complete": true,
+      "case_ids": [
+        "priority-tier",
+        "current-edition",
+        "different-unit",
+        "unsupported-value-text",
+        "different-kind"
+      ],
+      "snapshot_source_sha256": "d6f8003127d947b8aac21fb27a6e8ea3139367a51a6c1d2e3b05df15fbd55fd0"
+    },
+    {
+      "document_id": "cobalt-inspection",
+      "snapshot_sha256": "b42567ab0ea132137e0dc983ecb6b3f6681649462d5985b41e7eddb8272339cc",
+      "questions_sha256": "bf070355c85519582675e27238cbdfc44b09f18e5caa45f51ff6d6be5654f947",
+      "scope_complete": true,
+      "case_ids": [
+        "north-v4",
+        "north-v3",
+        "south-v4",
+        "north-v4-cm",
+        "different-same-unit",
+        "total",
+        "subtotal",
+        "missing-kind",
+        "missing-edition",
+        "missing-section",
+        "missing-unit",
+        "unmapped-edition",
+        "unmapped-section",
+        "unmapped-entity",
+        "unmapped-unit",
+        "negation",
+        "comparison",
+        "unseen-paraphrase"
+      ],
+      "snapshot_source_sha256": "bd5348356c6a1a452a8c2b0c9a58f4077178567d0d04edca9cd66e9aae3305de"
+    }
+  ],
+  "results": {
+    "total": 107,
+    "d2_correct": 41,
+    "d2_correct_by_outcome": {
+      "answer": 19,
+      "clarify": 20,
+      "abstain": 2
+    },
+    "d2_incorrect_answers": 0,
+    "cohorts": {
+      "respondibles_63": {
+        "n": 63,
+        "cita_en_paquete": {
+          "bm25": 52,
+          "bge": 58,
+          "hybrid": 56
+        }
+      },
+      "perdidas_historicas_45": {
+        "n": 45,
+        "cita_en_paquete": {
+          "bm25": 34,
+          "bge": 40,
+          "hybrid": 38
+        }
+      },
+      "perdidas_d2_44": {
+        "n": 44,
+        "cita_en_paquete": {
+          "bm25": 33,
+          "bge": 39,
+          "hybrid": 37
+        }
+      }
+    },
+    "removed_from_historical_losses_by_d2": [
+      "far-prompt-payment/invoice-due"
+    ],
+    "parity_decisions_and_repairs": 107,
+    "parity_ordered_packets": 321,
+    "d2_raw_parity_excluding_elapsed_ms": 107
+  },
+  "semantic_outputs_sha256": "5022bfa65c79fee6064a876b21de1a21cf254fa7f2f8ee691cba9e7fc47dfa4e",
+  "inference": {
+    "gold_files_present": false,
+    "reference_annotations_added_in": "examples.evaluate_retrieval_audit",
+    "probes_and_inflections_excluded_from_all_denominators": 22
+  },
+  "archived_files_sha256": {
+    "referencia/AEGIS-5.5.1-auditoria.jsonl": "c72dde760c96d16c3b426068fd546ed37fb1e1caa76721f041d08da0ca09888c",
+    "referencia/AEGIS-5.5.3-A-recuperacion-local.jsonl": "c763a25cfcffb99d9caf89fea196a79ebef8c2d8317d4cb74b35117b9a96f62a",
+    "referencia/AEGIS-5.5.3-D2-auditoria.jsonl": "77f521e820ce448b739fafae3076ca6611ce7c69e45ed0911f75728373faedd5",
+    "referencia/AEGIS-5.5.3-D2-intencion.jsonl": "125f51256b93a5bd22056a2b7f26dae49f6fa2c19559f4301edead49bcce60c7",
+    "replay/recuperacion-y-decisiones-sin-referencias.jsonl": "d07f5f6073bcd4fea6d9ebfcebb23eb381b362a8fde470054fe2bd9758273de2",
+    "replay/recuperacion-y-decisiones-evaluadas.jsonl": "02106fdcf140c95ce407e699bdeb594318f350870f105709f1577d89001dfe19",
+    "replay/d2-intencion-sin-referencias.jsonl": "9e0dea70d25ea3209b74e5bbf966fcbe4c0a314532abed532f4fadc48118bc6b",
+    "replay/metricas-evaluador-historico.json": "2ee98d607b114cec6898e03b92ed56877372c687e0d6224f10acb3dd32048363",
+    "tablas/control-107.csv": "0f8e9f7a599141fc37f48158a10d86278d107c049dba7aa15f5148609b3d3e63",
+    "tablas/perdidas-historicas-45.csv": "135f08b8be3ee33bb489c19b49e69bf17d42e59398320f224b65a48951b77916"
+  }
+}

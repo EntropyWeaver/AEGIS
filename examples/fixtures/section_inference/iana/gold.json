@@ -1,0 +1,208 @@
+{
+  "iana-ports": {
+    "unique-ident": {
+      "outcome": "answer",
+      "scope": {
+        "concept": "ident",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      },
+      "value": "113",
+      "citations": [
+        [
+          1,
+          243,
+          1
+        ]
+      ],
+      "tag": "positive",
+      "unit": "port",
+      "tolerance": "0"
+    },
+    "unique-imap": {
+      "outcome": "answer",
+      "scope": {
+        "concept": "imap",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      },
+      "value": "143",
+      "citations": [
+        [
+          1,
+          303,
+          1
+        ]
+      ],
+      "tag": "positive",
+      "unit": "port",
+      "tolerance": "0"
+    },
+    "unique-imaps": {
+      "outcome": "answer",
+      "scope": {
+        "concept": "imaps",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      },
+      "value": "993",
+      "citations": [
+        [
+          1,
+          1511,
+          1
+        ]
+      ],
+      "tag": "positive",
+      "unit": "port",
+      "tolerance": "0"
+    },
+    "dual-auth": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "unit": "port",
+        "value_kind": "value",
+        "concept": "auth",
+        "section": null
+      }
+    },
+    "dual-domain": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "unit": "port",
+        "value_kind": "value",
+        "concept": "domain",
+        "section": null
+      }
+    },
+    "dual-echo": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "unit": "port",
+        "value_kind": "value",
+        "concept": "echo",
+        "section": null
+      }
+    },
+    "dual-https": {
+      "outcome": "clarify",
+      "tag": "ambiguous",
+      "scope": {
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "unit": "port",
+        "value_kind": "value",
+        "concept": "https",
+        "section": null
+      }
+    },
+    "explicit-ident-tcp": {
+      "outcome": "answer",
+      "scope": {
+        "concept": "ident",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      },
+      "value": "113",
+      "citations": [
+        [
+          1,
+          243,
+          1
+        ]
+      ],
+      "tag": "explicit",
+      "unit": "port",
+      "tolerance": "0"
+    },
+    "explicit-imaps-tcp": {
+      "outcome": "answer",
+      "scope": {
+        "concept": "imaps",
+        "section": "tcp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      },
+      "value": "993",
+      "citations": [
+        [
+          1,
+          1511,
+          1
+        ]
+      ],
+      "tag": "explicit",
+      "unit": "port",
+      "tolerance": "0"
+    },
+    "explicit-auth-udp": {
+      "outcome": "answer",
+      "scope": {
+        "concept": "auth",
+        "section": "udp",
+        "unit": "port",
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "value_kind": "value"
+      },
+      "value": "113",
+      "citations": [
+        [
+          1,
+          245,
+          1
+        ]
+      ],
+      "tag": "explicit",
+      "unit": "port",
+      "tolerance": "0"
+    },
+    "absent-imap-udp": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "unit": "port",
+        "value_kind": "value",
+        "concept": "imap",
+        "section": "udp"
+      }
+    },
+    "absent-ident-dccp": {
+      "outcome": "abstain",
+      "tag": "absent",
+      "scope": {
+        "entity": "iana service registry",
+        "period": "snapshot",
+        "unit": "port",
+        "value_kind": "value",
+        "concept": "ident",
+        "section": "dccp"
+      }
+    }
+  }
+}

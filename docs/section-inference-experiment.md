@@ -58,3 +58,5 @@ python -m unittest discover -s tests -v
 ```
 
 Para reproducir la asociación estructural, ejecutar `python -m examples.build_section_source <archivo-original-http.py>` y comparar la salida con el [JSON congelado](../examples/fixtures/section_inference/cpython-http.json).
+
+El [ensayo de transferencia a IANA](section-transfer.md) reproduce esta regresión con el control D.2 y evalúa por separado la inferencia de apartado y el veto de nombres coordinados.
