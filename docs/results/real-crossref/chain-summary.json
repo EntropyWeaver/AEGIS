@@ -1,0 +1,111 @@
+{
+  "natural": {
+    "n": 4,
+    "eligible": 0,
+    "arms": {
+      "hybrid": {
+        "n": 4,
+        "answer": 4,
+        "decision_correct": 4,
+        "link_observed": 4,
+        "target_observed": 4,
+        "link_packed": 4,
+        "target_packed": 4,
+        "full_chain_packed": 4,
+        "full_chain_cited": 0,
+        "strict_verified": 0
+      },
+      "local": {
+        "n": 4,
+        "answer": 4,
+        "decision_correct": 4,
+        "link_observed": 4,
+        "target_observed": 4,
+        "link_packed": 4,
+        "target_packed": 4,
+        "full_chain_packed": 4,
+        "full_chain_cited": 0,
+        "strict_verified": 0
+      },
+      "policy": {
+        "n": 4,
+        "answer": 4,
+        "decision_correct": 4,
+        "link_observed": 4,
+        "target_observed": 4,
+        "link_packed": 4,
+        "target_packed": 4,
+        "full_chain_packed": 4,
+        "full_chain_cited": 0,
+        "strict_verified": 0
+      },
+      "forced_api": {
+        "n": 4,
+        "answer": 4,
+        "decision_correct": 4,
+        "link_observed": 4,
+        "target_observed": 4,
+        "link_packed": 4,
+        "target_packed": 4,
+        "full_chain_packed": 4,
+        "full_chain_cited": 0,
+        "strict_verified": 0
+      }
+    }
+  },
+  "stress": {
+    "n": 4,
+    "eligible": 0,
+    "arms": {
+      "hybrid": {
+        "n": 4,
+        "answer": 4,
+        "decision_correct": 0,
+        "link_observed": 0,
+        "target_observed": 4,
+        "link_packed": 0,
+        "target_packed": 4,
+        "full_chain_packed": 0,
+        "full_chain_cited": 0,
+        "strict_verified": 0
+      },
+      "local": {
+        "n": 4,
+        "answer": 4,
+        "decision_correct": 0,
+        "link_observed": 0,
+        "target_observed": 4,
+        "link_packed": 0,
+        "target_packed": 4,
+        "full_chain_packed": 0,
+        "full_chain_cited": 0,
+        "strict_verified": 0
+      },
+      "policy": {
+        "n": 4,
+        "answer": 4,
+        "decision_correct": 0,
+        "link_observed": 0,
+        "target_observed": 4,
+        "link_packed": 0,
+        "target_packed": 4,
+        "full_chain_packed": 0,
+        "full_chain_cited": 0,
+        "strict_verified": 0
+      },
+      "forced_api": {
+        "n": 4,
+        "answer": 4,
+        "decision_correct": 0,
+        "link_observed": 0,
+        "target_observed": 4,
+        "link_packed": 0,
+        "target_packed": 4,
+        "full_chain_packed": 0,
+        "full_chain_cited": 0,
+        "strict_verified": 0
+      }
+    }
+  },
+  "cases_sha256": "8e6273d2df61716d19cf36b3c4adceb33ccc6f9d069a924188105e57571c6c45"
+}
