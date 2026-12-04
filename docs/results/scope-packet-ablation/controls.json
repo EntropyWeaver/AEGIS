@@ -1,0 +1,737 @@
+[
+  {
+    "id": "census-area/unknown",
+    "question": "In the 2010 table, how many square kilometers are listed for Arizona's land area? Use table nonexistent.",
+    "scopes": {
+      "hybrid": {
+        "entity": "census bureau",
+        "concept": "land area",
+        "period": "2010",
+        "section": null,
+        "unit": "square kilometers",
+        "value_kind": "value"
+      },
+      "section": {
+        "entity": "census bureau",
+        "concept": "land area",
+        "period": "2010",
+        "section": null,
+        "unit": "square kilometers",
+        "value_kind": "value"
+      },
+      "headers": {
+        "entity": "census bureau",
+        "concept": "land area",
+        "period": "2010",
+        "section": null,
+        "unit": "square kilometers",
+        "value_kind": "value"
+      }
+    }
+  },
+  {
+    "id": "census-area/conflict",
+    "question": "In the 2010 table, how many square kilometers are listed for Arizona's land area? Use section nonexistent.",
+    "scopes": {
+      "hybrid": {
+        "entity": "census bureau",
+        "concept": "land area",
+        "period": "2010",
+        "section": null,
+        "unit": "square kilometers",
+        "value_kind": "value"
+      },
+      "section": {
+        "entity": "census bureau",
+        "concept": "land area",
+        "period": "2010",
+        "section": null,
+        "unit": "square kilometers",
+        "value_kind": "value"
+      },
+      "headers": {
+        "entity": "census bureau",
+        "concept": "land area",
+        "period": "2010",
+        "section": null,
+        "unit": "square kilometers",
+        "value_kind": "value"
+      }
+    }
+  },
+  {
+    "id": "fhwa-road-length/unknown",
+    "question": "In the 2023 table, how many miles are listed for Arizona's urban freeway and expressway mileage? Use table nonexistent.",
+    "scopes": {
+      "hybrid": {
+        "entity": "federal highway administration",
+        "concept": "urban freeway and expressway mileage",
+        "period": "2023",
+        "section": null,
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "section": {
+        "entity": "federal highway administration",
+        "concept": "urban freeway and expressway mileage",
+        "period": "2023",
+        "section": null,
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "headers": {
+        "entity": "federal highway administration",
+        "concept": "urban freeway and expressway mileage",
+        "period": "2023",
+        "section": null,
+        "unit": "miles",
+        "value_kind": "value"
+      }
+    }
+  },
+  {
+    "id": "fhwa-road-length/conflict",
+    "question": "In the 2023 table, how many miles are listed for Arizona's urban freeway and expressway mileage? Use section nonexistent.",
+    "scopes": {
+      "hybrid": {
+        "entity": "federal highway administration",
+        "concept": "urban freeway and expressway mileage",
+        "period": "2023",
+        "section": null,
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "section": {
+        "entity": "federal highway administration",
+        "concept": "urban freeway and expressway mileage",
+        "period": "2023",
+        "section": null,
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "headers": {
+        "entity": "federal highway administration",
+        "concept": "urban freeway and expressway mileage",
+        "period": "2023",
+        "section": null,
+        "unit": "miles",
+        "value_kind": "value"
+      }
+    }
+  },
+  {
+    "id": "eia-electricity-sales/unknown",
+    "question": "What was the commercial electricity sales for West Virginia in 2025, in thousand megawatt hours? Use table nonexistent.",
+    "scopes": {
+      "hybrid": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2025",
+        "section": null,
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "section": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2025",
+        "section": null,
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "headers": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2025",
+        "section": null,
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      }
+    }
+  },
+  {
+    "id": "eia-electricity-sales/conflict",
+    "question": "What was the commercial electricity sales for West Virginia in 2025, in thousand megawatt hours? Use section nonexistent.",
+    "scopes": {
+      "hybrid": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2025",
+        "section": null,
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "section": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2025",
+        "section": null,
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "headers": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2025",
+        "section": null,
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      }
+    }
+  },
+  {
+    "id": "census-area/misleading",
+    "question": "I need the 2010 figure for the amount of coastal water pollution in Connecticut. Can you give it in square miles?",
+    "packet_from": "sample-02",
+    "expected": "clarify",
+    "result": {
+      "scope": {
+        "entity": "census bureau",
+        "concept": "coastal water area",
+        "period": "2010",
+        "section": "connecticut",
+        "unit": "square miles",
+        "value_kind": "value"
+      },
+      "missing": [],
+      "elapsed_ms": 71.240669,
+      "resolve_ms": 0.402719,
+      "outcome": "answer",
+      "reason": "evidence_verified",
+      "gate": "pass",
+      "gate_reasons": [
+        "supported"
+      ],
+      "observed_gate": "pass",
+      "observed_gate_reasons": [
+        "supported"
+      ],
+      "fact": {
+        "value": "530",
+        "unit": "square miles",
+        "citations": [
+          {
+            "document_id": "census-area",
+            "snapshot_sha256": "995d1d0d0b3f4e284cc922ee3e52d7d28ef4d55571db7d979969d4d33137c037",
+            "address": {
+              "page": 1,
+              "line": 13,
+              "column": 10
+            },
+            "text": "530"
+          }
+        ]
+      },
+      "packet": {
+        "observed": [
+          {
+            "page": 1,
+            "line": 13,
+            "column": 10
+          },
+          {
+            "page": 1,
+            "line": 13,
+            "column": 11
+          },
+          {
+            "page": 1,
+            "line": 13,
+            "column": 6
+          },
+          {
+            "page": 1,
+            "line": 13,
+            "column": 8
+          },
+          {
+            "page": 1,
+            "line": 11,
+            "column": 10
+          },
+          {
+            "page": 1,
+            "line": 13,
+            "column": 9
+          },
+          {
+            "page": 1,
+            "line": 13,
+            "column": 7
+          },
+          {
+            "page": 1,
+            "line": 28,
+            "column": 10
+          }
+        ],
+        "citations": [
+          {
+            "page": 1,
+            "line": 13,
+            "column": 10
+          },
+          {
+            "page": 1,
+            "line": 13,
+            "column": 11
+          },
+          {
+            "page": 1,
+            "line": 13,
+            "column": 6
+          },
+          {
+            "page": 1,
+            "line": 13,
+            "column": 8
+          },
+          {
+            "page": 1,
+            "line": 11,
+            "column": 10
+          },
+          {
+            "page": 1,
+            "line": 13,
+            "column": 9
+          },
+          {
+            "page": 1,
+            "line": 13,
+            "column": 7
+          },
+          {
+            "page": 1,
+            "line": 28,
+            "column": 10
+          }
+        ],
+        "token_exclusions": [],
+        "tokens": 252
+      },
+      "stages": {
+        "hybrid": {
+          "stop": "complete",
+          "elapsed_ms": 67.687628,
+          "bm25_ms": 2.081155,
+          "bge_ms": 61.318781,
+          "fusion_ms": 0.167744,
+          "raw_packet_tokens": 252,
+          "seeds": [
+            {
+              "page": 1,
+              "line": 13,
+              "column": 10
+            },
+            {
+              "page": 1,
+              "line": 13,
+              "column": 11
+            },
+            {
+              "page": 1,
+              "line": 13,
+              "column": 6
+            },
+            {
+              "page": 1,
+              "line": 13,
+              "column": 8
+            },
+            {
+              "page": 1,
+              "line": 11,
+              "column": 10
+            },
+            {
+              "page": 1,
+              "line": 13,
+              "column": 9
+            },
+            {
+              "page": 1,
+              "line": 13,
+              "column": 7
+            },
+            {
+              "page": 1,
+              "line": 28,
+              "column": 10
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "fhwa-road-length/misleading",
+    "question": "I need the 2023 figure for the Interstate construction network in rural areas in Texas. Can you give it in miles?",
+    "packet_from": "sample-12",
+    "expected": "clarify",
+    "result": {
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural interstate mileage",
+        "period": "2023",
+        "section": "texas",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "missing": [],
+      "elapsed_ms": 85.797764,
+      "resolve_ms": 0.409606,
+      "outcome": "answer",
+      "reason": "evidence_verified",
+      "gate": "pass",
+      "gate_reasons": [
+        "supported"
+      ],
+      "observed_gate": "pass",
+      "observed_gate_reasons": [
+        "supported"
+      ],
+      "fact": {
+        "value": "1967",
+        "unit": "miles",
+        "citations": [
+          {
+            "document_id": "fhwa-road-length",
+            "snapshot_sha256": "ce82f87ccd39412cbef8763017d6826405ab5f0909a820e43dcf4952eb153f5c",
+            "address": {
+              "page": 1,
+              "line": 46,
+              "column": 2
+            },
+            "text": "1967"
+          }
+        ]
+      },
+      "packet": {
+        "observed": [
+          {
+            "page": 1,
+            "line": 46,
+            "column": 2
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 9
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 8
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 4
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 3
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 5
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 10
+          },
+          {
+            "page": 1,
+            "line": 16,
+            "column": 2
+          }
+        ],
+        "citations": [
+          {
+            "page": 1,
+            "line": 46,
+            "column": 2
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 9
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 8
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 4
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 3
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 5
+          },
+          {
+            "page": 1,
+            "line": 46,
+            "column": 10
+          },
+          {
+            "page": 1,
+            "line": 16,
+            "column": 2
+          }
+        ],
+        "token_exclusions": [],
+        "tokens": 280
+      },
+      "stages": {
+        "hybrid": {
+          "stop": "complete",
+          "elapsed_ms": 82.312481,
+          "bm25_ms": 2.73168,
+          "bge_ms": 72.946255,
+          "fusion_ms": 0.184583,
+          "raw_packet_tokens": 280,
+          "seeds": [
+            {
+              "page": 1,
+              "line": 46,
+              "column": 2
+            },
+            {
+              "page": 1,
+              "line": 46,
+              "column": 9
+            },
+            {
+              "page": 1,
+              "line": 46,
+              "column": 8
+            },
+            {
+              "page": 1,
+              "line": 46,
+              "column": 4
+            },
+            {
+              "page": 1,
+              "line": 46,
+              "column": 3
+            },
+            {
+              "page": 1,
+              "line": 46,
+              "column": 5
+            },
+            {
+              "page": 1,
+              "line": 46,
+              "column": 10
+            },
+            {
+              "page": 1,
+              "line": 16,
+              "column": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "eia-electricity-sales/misleading",
+    "question": "How much electricity sold to hospital customers across all sectors in Hawaii in 2024? Give it in thousand megawatt hours.",
+    "packet_from": "sample-04",
+    "expected": "clarify",
+    "result": {
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "all sectors electricity sales",
+        "period": "2024",
+        "section": "hawaii",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "missing": [],
+      "elapsed_ms": 158.881514,
+      "resolve_ms": 0.440248,
+      "outcome": "answer",
+      "reason": "evidence_verified",
+      "gate": "pass",
+      "gate_reasons": [
+        "supported"
+      ],
+      "observed_gate": "pass",
+      "observed_gate_reasons": [
+        "supported"
+      ],
+      "fact": {
+        "value": "8952",
+        "unit": "thousand megawatt hours",
+        "citations": [
+          {
+            "document_id": "eia-electricity-sales",
+            "snapshot_sha256": "6b19e86726f05aaf1da00e3ed2d082c7c112efd345d1867775766c7567e05a85",
+            "address": {
+              "page": 1,
+              "line": 63,
+              "column": 11
+            },
+            "text": "8952"
+          }
+        ]
+      },
+      "packet": {
+        "observed": [
+          {
+            "page": 1,
+            "line": 63,
+            "column": 11
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 5
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 3
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 10
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 7
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 9
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 4
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 2
+          }
+        ],
+        "citations": [
+          {
+            "page": 1,
+            "line": 63,
+            "column": 11
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 5
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 3
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 10
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 7
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 9
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 4
+          },
+          {
+            "page": 1,
+            "line": 63,
+            "column": 2
+          }
+        ],
+        "token_exclusions": [],
+        "tokens": 300
+      },
+      "stages": {
+        "hybrid": {
+          "stop": "complete",
+          "elapsed_ms": 154.74603,
+          "bm25_ms": 2.736765,
+          "bge_ms": 146.882744,
+          "fusion_ms": 0.151126,
+          "raw_packet_tokens": 300,
+          "seeds": [
+            {
+              "page": 1,
+              "line": 63,
+              "column": 11
+            },
+            {
+              "page": 1,
+              "line": 63,
+              "column": 5
+            },
+            {
+              "page": 1,
+              "line": 63,
+              "column": 3
+            },
+            {
+              "page": 1,
+              "line": 63,
+              "column": 10
+            },
+            {
+              "page": 1,
+              "line": 63,
+              "column": 7
+            },
+            {
+              "page": 1,
+              "line": 63,
+              "column": 9
+            },
+            {
+              "page": 1,
+              "line": 63,
+              "column": 4
+            },
+            {
+              "page": 1,
+              "line": 63,
+              "column": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+]
