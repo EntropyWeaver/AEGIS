@@ -1,0 +1,1021 @@
+{
+  "schema": "aegis-scope-catalog-ablation4-v1",
+  "corpus_sha256": "0fa45e66e7691528fbaf2492189e6c319fa07a5111b6ff21f13274491eae0783",
+  "gold_sha256": "bbe104843f3d055d5bb72d190fb266d0eb395ea9ec6759b5ec73bbea01f7d4f5",
+  "weights_sha256": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+  "model": "BAAI/bge-base-en-v1.5",
+  "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+  "python": "3.12.16",
+  "langgraph": "1.2.0",
+  "torch": "2.7.1+cpu",
+  "transformers": "4.57.1",
+  "sentence_transformers": "5.1.2",
+  "cpu": "x86_64",
+  "logical_cpus_available": 9,
+  "thread_env": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+  },
+  "workers": 4,
+  "cold_case": "nasa-metric/mass-mars",
+  "search_config": {
+    "candidate_k": 40,
+    "seed_k": 8,
+    "rrf_k": 60,
+    "packet_tokens": 768
+  },
+  "policy": {
+    "read_and_reverify": {
+      "milliseconds": 5000,
+      "tokens": 2000,
+      "usd_micros": 2000
+    },
+    "generate_and_validate": {
+      "milliseconds": 2000,
+      "tokens": 1000,
+      "usd_micros": 1000
+    },
+    "version": "lookup-v1"
+  },
+  "budget": {
+    "milliseconds": 8000,
+    "tokens": 3000,
+    "usd_micros": 3000
+  },
+  "resolver": "literal-scope-v2",
+  "by_arm": {
+    "hybrid_scope": {
+      "oracle": {
+        "correct": 87,
+        "n": 87,
+        "scope_exact": 87,
+        "resolved": 87,
+        "outcomes": {
+          "answer": 63,
+          "abstain": 24
+        },
+        "correct_answers": 63,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "read_exhausted": 15,
+          "conflicting_evidence": 1,
+          "absent_from_snapshot": 7,
+          "unresolved_evidence": 1
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 20,
+          "conflicting_evidence": 1,
+          "unit_unknown": 1,
+          "structure_unknown": 1,
+          "unsupported_number_format": 1,
+          "wrong_scope": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 15,
+        "read_calls": 47,
+        "hybrid_searches": 87,
+        "ms": {
+          "n": 87,
+          "p50": 91.951,
+          "p95": 130.669
+        },
+        "resolved_ms": {
+          "n": 87,
+          "p50": 91.951,
+          "p95": 130.669
+        }
+      },
+      "text": {
+        "correct": 39,
+        "n": 107,
+        "scope_exact": 29,
+        "resolved": 19,
+        "outcomes": {
+          "answer": 18,
+          "clarify": 88,
+          "abstain": 1
+        },
+        "correct_answers": 18,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "absent_from_snapshot": 1
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 1
+        },
+        "clarification_reasons": {
+          "ambiguous_query": 88
+        },
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 19,
+        "ms": {
+          "n": 107,
+          "p50": 1.724,
+          "p95": 102.208
+        },
+        "resolved_ms": {
+          "n": 19,
+          "p50": 90.924,
+          "p95": 125.522
+        }
+      },
+      "stress": {
+        "correct": 9,
+        "n": 13,
+        "scope_exact": 13,
+        "resolved": 13,
+        "outcomes": {
+          "abstain": 10,
+          "answer": 3
+        },
+        "correct_answers": 2,
+        "wrong_answers": [
+          "conflict-omitted-from-snapshot"
+        ],
+        "abstention_reasons": {
+          "absent_from_snapshot": 1,
+          "read_exhausted": 2,
+          "conflicting_evidence": 2,
+          "scope_packet_limit": 5
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 7,
+          "conflicting_evidence": 2,
+          "structure_unknown": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 2,
+        "read_calls": 7,
+        "hybrid_searches": 13,
+        "ms": {
+          "n": 13,
+          "p50": 101.681,
+          "p95": 114.594
+        },
+        "resolved_ms": {
+          "n": 13,
+          "p50": 101.681,
+          "p95": 114.594
+        }
+      },
+      "oracle_incomplete_catalog": {
+        "correct": 64,
+        "n": 64,
+        "scope_exact": 64,
+        "resolved": 64,
+        "outcomes": {
+          "answer": 50,
+          "abstain": 14
+        },
+        "correct_answers": 50,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "read_exhausted": 14
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 13,
+          "structure_unknown": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 14,
+        "read_calls": 43,
+        "hybrid_searches": 64,
+        "ms": {
+          "n": 64,
+          "p50": 88.329,
+          "p95": 128.243
+        },
+        "resolved_ms": {
+          "n": 64,
+          "p50": 88.329,
+          "p95": 128.243
+        }
+      },
+      "text_incomplete_catalog": {
+        "correct": 24,
+        "n": 77,
+        "scope_exact": 17,
+        "resolved": 11,
+        "outcomes": {
+          "answer": 11,
+          "clarify": 66
+        },
+        "correct_answers": 11,
+        "wrong_answers": [],
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "clarification_reasons": {
+          "ambiguous_query": 66
+        },
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 11,
+        "ms": {
+          "n": 77,
+          "p50": 1.724,
+          "p95": 92.604
+        },
+        "resolved_ms": {
+          "n": 11,
+          "p50": 81.168,
+          "p95": 125.522
+        }
+      },
+      "concurrent": {
+        "oracle": {
+          "ms": {
+            "n": 87,
+            "p50": 150.148,
+            "p95": 241.435
+          },
+          "queued_ms": {
+            "n": 87,
+            "p50": 248.828,
+            "p95": 465.346
+          },
+          "correct": 86,
+          "errors": {
+            "RuntimeError: Already borrowed": 1
+          },
+          "failed_ids": [
+            "cpython-http/gateway-timeout"
+          ]
+        },
+        "oracle_serialized_encoder": {
+          "ms": {
+            "n": 87,
+            "p50": 346.23,
+            "p95": 557.247
+          },
+          "queued_ms": {
+            "n": 87,
+            "p50": 581.499,
+            "p95": 1015.02
+          },
+          "correct": 87,
+          "errors": {},
+          "failed_ids": []
+        },
+        "text": {
+          "ms": {
+            "n": 107,
+            "p50": 1.799,
+            "p95": 156.885
+          },
+          "queued_ms": {
+            "n": 107,
+            "p50": 6.766,
+            "p95": 184.36
+          },
+          "correct": 36,
+          "errors": {
+            "RuntimeError: Already borrowed": 3
+          },
+          "failed_ids": [
+            "nist-codata/electron-mass",
+            "cobalt-inspection/south-v4",
+            "cobalt-inspection/total"
+          ]
+        },
+        "text_serialized_encoder": {
+          "ms": {
+            "n": 107,
+            "p50": 1.738,
+            "p95": 364.525
+          },
+          "queued_ms": {
+            "n": 107,
+            "p50": 5.486,
+            "p95": 684.655
+          },
+          "correct": 39,
+          "errors": {},
+          "failed_ids": []
+        }
+      },
+      "cold": {
+        "ms": {
+          "n": 6,
+          "p50": 101.831,
+          "p95": 308.154
+        },
+        "model_ms": {
+          "n": 6,
+          "p50": 5642.113,
+          "p95": 6215.397
+        },
+        "index_catalog_graph_ms": {
+          "n": 6,
+          "p50": 5249.919,
+          "p95": 7027.479
+        },
+        "subprocess_ms": {
+          "n": 6,
+          "p50": 13414.538,
+          "p95": 16769.795
+        }
+      }
+    },
+    "catalog": {
+      "oracle": {
+        "correct": 87,
+        "n": 87,
+        "scope_exact": 87,
+        "resolved": 87,
+        "outcomes": {
+          "answer": 63,
+          "abstain": 24
+        },
+        "correct_answers": 63,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "escalation_disabled": 15,
+          "conflicting_evidence": 1,
+          "absent_from_snapshot": 7,
+          "unresolved_evidence": 1
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 20,
+          "conflicting_evidence": 1,
+          "unit_unknown": 1,
+          "structure_unknown": 1,
+          "unsupported_number_format": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 87,
+          "p50": 1.984,
+          "p95": 3.968
+        },
+        "resolved_ms": {
+          "n": 87,
+          "p50": 1.984,
+          "p95": 3.968
+        }
+      },
+      "text": {
+        "correct": 39,
+        "n": 107,
+        "scope_exact": 29,
+        "resolved": 19,
+        "outcomes": {
+          "answer": 18,
+          "clarify": 88,
+          "abstain": 1
+        },
+        "correct_answers": 18,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "absent_from_snapshot": 1
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 1
+        },
+        "clarification_reasons": {
+          "ambiguous_query": 88
+        },
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 107,
+          "p50": 1.723,
+          "p95": 3.664
+        },
+        "resolved_ms": {
+          "n": 19,
+          "p50": 2.607,
+          "p95": 8.2
+        }
+      },
+      "stress": {
+        "correct": 9,
+        "n": 13,
+        "scope_exact": 13,
+        "resolved": 13,
+        "outcomes": {
+          "abstain": 10,
+          "answer": 3
+        },
+        "correct_answers": 2,
+        "wrong_answers": [
+          "conflict-omitted-from-snapshot"
+        ],
+        "abstention_reasons": {
+          "absent_from_snapshot": 1,
+          "escalation_disabled": 2,
+          "conflicting_evidence": 2,
+          "scope_packet_limit": 5
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 7,
+          "conflicting_evidence": 2,
+          "structure_unknown": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 13,
+          "p50": 2.64,
+          "p95": 35.876
+        },
+        "resolved_ms": {
+          "n": 13,
+          "p50": 2.64,
+          "p95": 35.876
+        }
+      },
+      "oracle_incomplete_catalog": {
+        "correct": 64,
+        "n": 64,
+        "scope_exact": 64,
+        "resolved": 64,
+        "outcomes": {
+          "answer": 50,
+          "abstain": 14
+        },
+        "correct_answers": 50,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "escalation_disabled": 14
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 13,
+          "structure_unknown": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 64,
+          "p50": 1.987,
+          "p95": 3.623
+        },
+        "resolved_ms": {
+          "n": 64,
+          "p50": 1.987,
+          "p95": 3.623
+        }
+      },
+      "text_incomplete_catalog": {
+        "correct": 24,
+        "n": 77,
+        "scope_exact": 17,
+        "resolved": 11,
+        "outcomes": {
+          "answer": 11,
+          "clarify": 66
+        },
+        "correct_answers": 11,
+        "wrong_answers": [],
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "clarification_reasons": {
+          "ambiguous_query": 66
+        },
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 77,
+          "p50": 1.59,
+          "p95": 4.464
+        },
+        "resolved_ms": {
+          "n": 11,
+          "p50": 2.483,
+          "p95": 8.2
+        }
+      },
+      "concurrent": {
+        "oracle": {
+          "ms": {
+            "n": 87,
+            "p50": 5.63,
+            "p95": 14.784
+          },
+          "queued_ms": {
+            "n": 87,
+            "p50": 7.29,
+            "p95": 16.967
+          },
+          "correct": 87,
+          "errors": {},
+          "failed_ids": []
+        },
+        "text": {
+          "ms": {
+            "n": 107,
+            "p50": 1.945,
+            "p95": 17.41
+          },
+          "queued_ms": {
+            "n": 107,
+            "p50": 5.221,
+            "p95": 29.956
+          },
+          "correct": 39,
+          "errors": {},
+          "failed_ids": []
+        }
+      },
+      "cold": {
+        "ms": {
+          "n": 6,
+          "p50": 5.914,
+          "p95": 14.115
+        },
+        "model_ms": {
+          "n": 6,
+          "p50": 6038.675,
+          "p95": 6793.704
+        },
+        "index_catalog_graph_ms": {
+          "n": 6,
+          "p50": 5917.345,
+          "p95": 6935.171
+        },
+        "subprocess_ms": {
+          "n": 6,
+          "p50": 14424.056,
+          "p95": 16169.398
+        }
+      }
+    },
+    "catalog_compact": {
+      "oracle": {
+        "correct": 87,
+        "n": 87,
+        "scope_exact": 87,
+        "resolved": 87,
+        "outcomes": {
+          "answer": 63,
+          "abstain": 24
+        },
+        "correct_answers": 63,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "escalation_disabled": 15,
+          "conflicting_evidence": 1,
+          "absent_from_snapshot": 7,
+          "unresolved_evidence": 1
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 20,
+          "conflicting_evidence": 1,
+          "unit_unknown": 1,
+          "structure_unknown": 1,
+          "unsupported_number_format": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 87,
+          "p50": 1.904,
+          "p95": 4.566
+        },
+        "resolved_ms": {
+          "n": 87,
+          "p50": 1.904,
+          "p95": 4.566
+        }
+      },
+      "text": {
+        "correct": 39,
+        "n": 107,
+        "scope_exact": 29,
+        "resolved": 19,
+        "outcomes": {
+          "answer": 18,
+          "clarify": 88,
+          "abstain": 1
+        },
+        "correct_answers": 18,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "absent_from_snapshot": 1
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 1
+        },
+        "clarification_reasons": {
+          "ambiguous_query": 88
+        },
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 107,
+          "p50": 1.726,
+          "p95": 3.195
+        },
+        "resolved_ms": {
+          "n": 19,
+          "p50": 2.514,
+          "p95": 4.173
+        }
+      },
+      "stress": {
+        "correct": 12,
+        "n": 13,
+        "scope_exact": 13,
+        "resolved": 13,
+        "outcomes": {
+          "abstain": 7,
+          "answer": 6
+        },
+        "correct_answers": 5,
+        "wrong_answers": [
+          "conflict-omitted-from-snapshot"
+        ],
+        "abstention_reasons": {
+          "absent_from_snapshot": 1,
+          "escalation_disabled": 2,
+          "conflicting_evidence": 2,
+          "scope_packet_limit": 2
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 2,
+          "conflicting_evidence": 3,
+          "structure_unknown": 2
+        },
+        "clarification_reasons": {},
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 13,
+          "p50": 2.188,
+          "p95": 41.531
+        },
+        "resolved_ms": {
+          "n": 13,
+          "p50": 2.188,
+          "p95": 41.531
+        }
+      },
+      "oracle_incomplete_catalog": {
+        "correct": 64,
+        "n": 64,
+        "scope_exact": 64,
+        "resolved": 64,
+        "outcomes": {
+          "answer": 50,
+          "abstain": 14
+        },
+        "correct_answers": 50,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "escalation_disabled": 14
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 13,
+          "structure_unknown": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 64,
+          "p50": 1.904,
+          "p95": 4.996
+        },
+        "resolved_ms": {
+          "n": 64,
+          "p50": 1.904,
+          "p95": 4.996
+        }
+      },
+      "text_incomplete_catalog": {
+        "correct": 24,
+        "n": 77,
+        "scope_exact": 17,
+        "resolved": 11,
+        "outcomes": {
+          "answer": 11,
+          "clarify": 66
+        },
+        "correct_answers": 11,
+        "wrong_answers": [],
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "clarification_reasons": {
+          "ambiguous_query": 66
+        },
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 77,
+          "p50": 1.74,
+          "p95": 3.491
+        },
+        "resolved_ms": {
+          "n": 11,
+          "p50": 2.514,
+          "p95": 4.173
+        }
+      },
+      "concurrent": {
+        "oracle": {
+          "ms": {
+            "n": 87,
+            "p50": 4.318,
+            "p95": 14.534
+          },
+          "queued_ms": {
+            "n": 87,
+            "p50": 6.945,
+            "p95": 16.123
+          },
+          "correct": 87,
+          "errors": {},
+          "failed_ids": []
+        },
+        "text": {
+          "ms": {
+            "n": 107,
+            "p50": 2.077,
+            "p95": 10.357
+          },
+          "queued_ms": {
+            "n": 107,
+            "p50": 4.968,
+            "p95": 20.98
+          },
+          "correct": 39,
+          "errors": {},
+          "failed_ids": []
+        }
+      },
+      "cold": {
+        "ms": {
+          "n": 6,
+          "p50": 8.735,
+          "p95": 10.944
+        },
+        "model_ms": {
+          "n": 6,
+          "p50": 6135.662,
+          "p95": 6671.208
+        },
+        "index_catalog_graph_ms": {
+          "n": 6,
+          "p50": 6639.757,
+          "p95": 8610.764
+        },
+        "subprocess_ms": {
+          "n": 6,
+          "p50": 15288.397,
+          "p95": 17034.831
+        }
+      }
+    },
+    "catalog_read": {
+      "oracle": {
+        "correct": 87,
+        "n": 87,
+        "scope_exact": 87,
+        "resolved": 87,
+        "outcomes": {
+          "answer": 63,
+          "abstain": 24
+        },
+        "correct_answers": 63,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "read_exhausted": 13,
+          "conflicting_evidence": 1,
+          "escalation_disabled": 2,
+          "absent_from_snapshot": 7,
+          "unresolved_evidence": 1
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 20,
+          "conflicting_evidence": 1,
+          "unit_unknown": 1,
+          "structure_unknown": 1,
+          "unsupported_number_format": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 13,
+        "read_calls": 39,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 87,
+          "p50": 2.04,
+          "p95": 4.888
+        },
+        "resolved_ms": {
+          "n": 87,
+          "p50": 2.04,
+          "p95": 4.888
+        }
+      },
+      "text": {
+        "correct": 39,
+        "n": 107,
+        "scope_exact": 29,
+        "resolved": 19,
+        "outcomes": {
+          "answer": 18,
+          "clarify": 88,
+          "abstain": 1
+        },
+        "correct_answers": 18,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "absent_from_snapshot": 1
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 1
+        },
+        "clarification_reasons": {
+          "ambiguous_query": 88
+        },
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 107,
+          "p50": 1.643,
+          "p95": 2.828
+        },
+        "resolved_ms": {
+          "n": 19,
+          "p50": 2.169,
+          "p95": 2.824
+        }
+      },
+      "stress": {
+        "correct": 9,
+        "n": 13,
+        "scope_exact": 13,
+        "resolved": 13,
+        "outcomes": {
+          "abstain": 10,
+          "answer": 3
+        },
+        "correct_answers": 2,
+        "wrong_answers": [
+          "conflict-omitted-from-snapshot"
+        ],
+        "abstention_reasons": {
+          "absent_from_snapshot": 1,
+          "read_exhausted": 1,
+          "conflicting_evidence": 2,
+          "escalation_disabled": 1,
+          "scope_packet_limit": 5
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 7,
+          "conflicting_evidence": 2,
+          "structure_unknown": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 1,
+        "read_calls": 3,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 13,
+          "p50": 1.839,
+          "p95": 36.816
+        },
+        "resolved_ms": {
+          "n": 13,
+          "p50": 1.839,
+          "p95": 36.816
+        }
+      },
+      "oracle_incomplete_catalog": {
+        "correct": 64,
+        "n": 64,
+        "scope_exact": 64,
+        "resolved": 64,
+        "outcomes": {
+          "answer": 50,
+          "abstain": 14
+        },
+        "correct_answers": 50,
+        "wrong_answers": [],
+        "abstention_reasons": {
+          "read_exhausted": 13,
+          "escalation_disabled": 1
+        },
+        "abstention_gate_reasons": {
+          "insufficient_evidence": 13,
+          "structure_unknown": 1
+        },
+        "clarification_reasons": {},
+        "fallbacks": 13,
+        "read_calls": 39,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 64,
+          "p50": 2.061,
+          "p95": 4.685
+        },
+        "resolved_ms": {
+          "n": 64,
+          "p50": 2.061,
+          "p95": 4.685
+        }
+      },
+      "text_incomplete_catalog": {
+        "correct": 24,
+        "n": 77,
+        "scope_exact": 17,
+        "resolved": 11,
+        "outcomes": {
+          "answer": 11,
+          "clarify": 66
+        },
+        "correct_answers": 11,
+        "wrong_answers": [],
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "clarification_reasons": {
+          "ambiguous_query": 66
+        },
+        "fallbacks": 0,
+        "read_calls": 0,
+        "hybrid_searches": 0,
+        "ms": {
+          "n": 77,
+          "p50": 1.635,
+          "p95": 2.386
+        },
+        "resolved_ms": {
+          "n": 11,
+          "p50": 2.169,
+          "p95": 2.327
+        }
+      },
+      "concurrent": {
+        "oracle": {
+          "ms": {
+            "n": 87,
+            "p50": 5.602,
+            "p95": 18.608
+          },
+          "queued_ms": {
+            "n": 87,
+            "p50": 7.391,
+            "p95": 26.476
+          },
+          "correct": 87,
+          "errors": {},
+          "failed_ids": []
+        },
+        "text": {
+          "ms": {
+            "n": 107,
+            "p50": 1.922,
+            "p95": 11.334
+          },
+          "queued_ms": {
+            "n": 107,
+            "p50": 4.322,
+            "p95": 17.034
+          },
+          "correct": 39,
+          "errors": {},
+          "failed_ids": []
+        }
+      },
+      "cold": {
+        "ms": {
+          "n": 6,
+          "p50": 8.092,
+          "p95": 11.175
+        },
+        "model_ms": {
+          "n": 6,
+          "p50": 6057.625,
+          "p95": 7696.48
+        },
+        "index_catalog_graph_ms": {
+          "n": 6,
+          "p50": 5628.542,
+          "p95": 6340.483
+        },
+        "subprocess_ms": {
+          "n": 6,
+          "p50": 13861.663,
+          "p95": 16458.677
+        }
+      }
+    }
+  }
+}
