@@ -1,0 +1,286 @@
+{
+  "cases": [
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "diameter",
+      "question": "What is the diameter of Venus in km?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "diameters",
+      "question": "What is the diameters of Venus in km?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "noons",
+      "question": "How long, in hours, between successive local noons on Venus?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "noon",
+      "question": "How long, in hours, between successive local noon on Venus?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "paraphrase-words",
+      "question": "In million km, what is the closest approach of Uranus to the Sun?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "paraphrase-caret",
+      "question": "In 10^6 km, what is the closest approach of Uranus to the Sun?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "paraphrase-superscript",
+      "question": "In 10⁶ km, what is the closest approach of Uranus to the Sun?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "paraphrase-unscaled",
+      "question": "In km, what is the closest approach of Uranus to the Sun?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "literal-words",
+      "question": "In million km, what is the perihelion of Uranus to the Sun?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "literal-caret",
+      "question": "In 10^6 km, what is the perihelion of Uranus to the Sun?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "literal-superscript",
+      "question": "In 10⁶ km, what is the perihelion of Uranus to the Sun?"
+    },
+    {
+      "group": "directed",
+      "document": "nasa-metric",
+      "id": "literal-unscaled",
+      "question": "In km, what is the perihelion of Uranus to the Sun?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "nasa-metric",
+      "id": "mars-diameters",
+      "question": "In the diameters row, which value in km belongs to Mars?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "nasa-metric",
+      "id": "mercury-densities",
+      "question": "The table has a densities row. What does it give for Mercury in kg/m^3?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "nasa-metric",
+      "id": "saturn-periods",
+      "question": "From the orbital periods in the fact sheet, how many days are listed for Saturn?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "nasa-metric",
+      "id": "single-diameter-uranus",
+      "question": "What diameter in kilometers does the fact sheet give for Uranus?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "juniper-maintenance",
+      "id": "gantry-eyes-plural",
+      "question": "For the gantry in rev c, what figure in mm is recorded under lifting eye diameters?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "juniper-maintenance",
+      "id": "crane-pins-plural",
+      "question": "What value in millimeters appears in the boom pin diameters entry for the crane in rev c?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "juniper-maintenance",
+      "id": "simple-pin",
+      "question": "What is the crane boom pin diameter in mm for rev c?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "meridian-agreements",
+      "id": "contract-notices",
+      "question": "On the standard tier in edition 4, how many hours are given under cancellation notices?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "meridian-agreements",
+      "id": "contract-appeal-subtotal",
+      "question": "What subtotal in days appears under appeal windows for the standard tier in edition 4?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "nasa-metric",
+      "id": "diameters-two-planets",
+      "question": "What are the diameters of Venus and Mars in km?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "juniper-maintenance",
+      "id": "diameters-two-places",
+      "question": "For rev c, what are the lifting eye diameters in mm for the crane and gantry?"
+    },
+    {
+      "group": "natural_flex",
+      "document": "meridian-agreements",
+      "id": "missing-contract-kind",
+      "question": "For the standard tier in edition 4, what is the total in days for the appeal windows?"
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "scaled-venus-words",
+      "question": "What does the fact sheet give for the perihelion of Venus, in millions of kilometers?"
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "scaled-saturn-sup",
+      "question": "At aphelion, what figure does the sheet list for Saturn in 10⁶ km?"
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "scaled-mercury-times",
+      "question": "Give Mercury’s perihelion in units of ×10⁶ km."
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "scaled-venus-caret",
+      "question": "What value in 10^6 km does the table give for the perihelion of Venus?"
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "scaled-saturn-mass",
+      "question": "In units of 10²⁴ kg, what mass is listed for Saturn?"
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "unscaled-mars-diameter",
+      "question": "What is the diameter of Mars measured in km?"
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "unscaled-venus-peri",
+      "question": "What is the perihelion of Venus in kilometers?"
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "unscaled-uranus-aphe",
+      "question": "I need the aphelion of Uranus in km."
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "plain-digits-no-exponent",
+      "question": "What is the perihelion of Mars in units of 106 km?"
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "unsupported-exponent",
+      "question": "In 10⁵ km, what is the perihelion of Mercury?"
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "scaled-not-valid-for-diameter",
+      "question": "Give the diameter of Venus in million km."
+    },
+    {
+      "group": "natural_scale",
+      "document": "nasa-metric",
+      "id": "bare-qualifies-two-units",
+      "question": "What is the perihelion of Uranus in km or millions of km?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "far-prompt-payment",
+      "id": "single-invoice-receipt",
+      "question": "Under (a)(1)(i)(A), how many days are specified after receipt?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "far-prompt-payment",
+      "id": "single-fish-delivery",
+      "question": "How many days does (a)(2)(i)(B) allow after delivery?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "far-prompt-payment",
+      "id": "two-invoice-terms",
+      "question": "Under (a)(1)(i)(A), how many days are allowed after receipt of the invoice?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "far-prompt-payment",
+      "id": "single-postmark-demand",
+      "question": "How many days does (a)(7)(i)(C) specify for the demand?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "nasa-metric",
+      "id": "escape-clue",
+      "question": "How fast, in km/s, does a probe have to go to escape Neptune?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "far-prompt-payment",
+      "id": "shipment-receipt",
+      "question": "Under (a)(1)(i)(A), how many days are specified after receipt of the shipment?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "far-prompt-payment",
+      "id": "appeal-delivery",
+      "question": "How many days does (a)(2)(i)(B) allow after delivery of an appeal?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "far-prompt-payment",
+      "id": "demanding-appeal",
+      "question": "How many days does (a)(7)(i)(C) specify for filing a demand for an appeal?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "far-prompt-payment",
+      "id": "ambiguous-terms",
+      "question": "How many days does (a)(3) allow to return an invoice?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "far-prompt-payment",
+      "id": "after-invoice-payment",
+      "question": "Under (a)(1)(i)(A), how many days are allowed after the invoice was paid?"
+    },
+    {
+      "group": "natural_lex",
+      "document": "nasa-metric",
+      "id": "escape-wrong-kind",
+      "question": "What duration, in hours, does Neptune give for escape from orbit?"
+    }
+  ]
+}

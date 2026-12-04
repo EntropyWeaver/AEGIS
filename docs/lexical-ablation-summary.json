@@ -1,0 +1,1009 @@
+{
+  "acceptance": {
+    "concept_inflection": {
+      "net_verified_rescues_historical_and_natural": 6,
+      "directed_canonical": true,
+      "lost_correct": [],
+      "new_wrong_answers": [],
+      "passes": true
+    },
+    "explicit_scale": {
+      "net_verified_rescues_historical_and_natural": 4,
+      "directed_canonical": true,
+      "lost_correct": [],
+      "new_wrong_answers": [],
+      "passes": true
+    },
+    "one_shared_term": {
+      "net_verified_rescues_historical_and_natural": 3,
+      "directed_canonical": true,
+      "lost_correct": [
+        "nist-codata/dark-matter"
+      ],
+      "new_wrong_answers": [
+        "far-prompt-payment/shipment-receipt",
+        "far-prompt-payment/appeal-delivery",
+        "far-prompt-payment/demanding-appeal",
+        "far-prompt-payment/after-invoice-payment"
+      ],
+      "passes": false
+    }
+  },
+  "cohorts": {
+    "historical": {
+      "d2": {
+        "cases": 107,
+        "correct": 41,
+        "verified_answers": 19,
+        "decisions": {
+          "answer": 19,
+          "clarify": 86,
+          "abstain": 2
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 2,
+        "intent_rejections": 2,
+        "proposals": 3,
+        "correct_proposals": 1,
+        "repair_reasons": {
+          "ineligible_scope": 90,
+          "insufficient_question_support": 8,
+          "scaled_unit_unresolved": 1,
+          "competing_concepts": 2,
+          "intent_rejected": 2,
+          "resolver_veto": 3,
+          "verified": 1
+        }
+      },
+      "concept_inflection": {
+        "cases": 107,
+        "correct": 41,
+        "verified_answers": 19,
+        "decisions": {
+          "answer": 19,
+          "clarify": 86,
+          "abstain": 2
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 2,
+        "intent_rejections": 2,
+        "proposals": 3,
+        "correct_proposals": 1,
+        "repair_reasons": {
+          "ineligible_scope": 90,
+          "insufficient_question_support": 8,
+          "scaled_unit_unresolved": 1,
+          "competing_concepts": 2,
+          "intent_rejected": 2,
+          "resolver_veto": 3,
+          "verified": 1
+        }
+      },
+      "explicit_scale": {
+        "cases": 107,
+        "correct": 41,
+        "verified_answers": 19,
+        "decisions": {
+          "answer": 19,
+          "clarify": 86,
+          "abstain": 2
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {
+          "unit": 1
+        },
+        "fields_damaged": {},
+        "ambiguous_repairs": 2,
+        "intent_rejections": 2,
+        "proposals": 3,
+        "correct_proposals": 1,
+        "repair_reasons": {
+          "ineligible_scope": 90,
+          "insufficient_question_support": 9,
+          "competing_concepts": 2,
+          "intent_rejected": 2,
+          "resolver_veto": 3,
+          "verified": 1
+        }
+      },
+      "one_shared_term": {
+        "cases": 107,
+        "correct": 40,
+        "verified_answers": 19,
+        "decisions": {
+          "answer": 19,
+          "clarify": 87,
+          "abstain": 1
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [
+          "nist-codata/dark-matter"
+        ],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {
+          "concept": 1
+        },
+        "ambiguous_repairs": 5,
+        "intent_rejections": 2,
+        "proposals": 3,
+        "correct_proposals": 3,
+        "repair_reasons": {
+          "ineligible_scope": 90,
+          "intent_rejected": 2,
+          "insufficient_question_support": 5,
+          "scaled_unit_unresolved": 1,
+          "competing_concepts": 5,
+          "resolver_veto": 3,
+          "verified": 1
+        }
+      }
+    },
+    "directed": {
+      "d2": {
+        "cases": 12,
+        "correct": 3,
+        "verified_answers": 2,
+        "decisions": {
+          "answer": 2,
+          "clarify": 7,
+          "abstain": 3
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "ineligible_scope": 5,
+          "insufficient_question_support": 5,
+          "scaled_unit_unresolved": 1,
+          "no_compatible_cell": 1
+        }
+      },
+      "concept_inflection": {
+        "cases": 12,
+        "correct": 4,
+        "verified_answers": 3,
+        "decisions": {
+          "answer": 3,
+          "clarify": 6,
+          "abstain": 3
+        },
+        "newly_correct": [
+          "nasa-metric/diameters"
+        ],
+        "rescued_answers": [
+          "nasa-metric/diameters"
+        ],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {
+          "concept": 1
+        },
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "ineligible_scope": 6,
+          "insufficient_question_support": 4,
+          "scaled_unit_unresolved": 1,
+          "no_compatible_cell": 1
+        }
+      },
+      "explicit_scale": {
+        "cases": 12,
+        "correct": 5,
+        "verified_answers": 4,
+        "decisions": {
+          "answer": 4,
+          "clarify": 7,
+          "abstain": 1
+        },
+        "newly_correct": [
+          "nasa-metric/literal-words",
+          "nasa-metric/literal-superscript"
+        ],
+        "rescued_answers": [
+          "nasa-metric/literal-words",
+          "nasa-metric/literal-superscript"
+        ],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {
+          "unit": 4
+        },
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "ineligible_scope": 5,
+          "insufficient_question_support": 7
+        }
+      },
+      "one_shared_term": {
+        "cases": 12,
+        "correct": 3,
+        "verified_answers": 2,
+        "decisions": {
+          "answer": 2,
+          "clarify": 7,
+          "abstain": 3
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 1,
+        "proposals": 1,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "ineligible_scope": 5,
+          "insufficient_question_support": 4,
+          "scaled_unit_unresolved": 1,
+          "intent_rejected": 1,
+          "no_compatible_cell": 1
+        }
+      }
+    },
+    "natural_flex": {
+      "d2": {
+        "cases": 12,
+        "correct": 4,
+        "verified_answers": 2,
+        "decisions": {
+          "clarify": 10,
+          "answer": 2
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 2,
+        "proposals": 2,
+        "correct_proposals": 2,
+        "repair_reasons": {
+          "insufficient_question_support": 3,
+          "ineligible_scope": 6,
+          "intent_rejected": 2,
+          "no_compatible_cell": 1
+        }
+      },
+      "concept_inflection": {
+        "cases": 12,
+        "correct": 11,
+        "verified_answers": 8,
+        "decisions": {
+          "answer": 8,
+          "clarify": 3,
+          "abstain": 1
+        },
+        "newly_correct": [
+          "nasa-metric/mars-diameters",
+          "nasa-metric/saturn-periods",
+          "juniper-maintenance/gantry-eyes-plural",
+          "juniper-maintenance/crane-pins-plural",
+          "meridian-agreements/contract-notices",
+          "meridian-agreements/contract-appeal-subtotal",
+          "meridian-agreements/missing-contract-kind"
+        ],
+        "rescued_answers": [
+          "nasa-metric/mars-diameters",
+          "nasa-metric/saturn-periods",
+          "juniper-maintenance/gantry-eyes-plural",
+          "juniper-maintenance/crane-pins-plural",
+          "meridian-agreements/contract-notices",
+          "meridian-agreements/contract-appeal-subtotal"
+        ],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {
+          "concept": 8,
+          "value_kind": 1
+        },
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "ineligible_scope": 12
+        }
+      },
+      "explicit_scale": {
+        "cases": 12,
+        "correct": 4,
+        "verified_answers": 2,
+        "decisions": {
+          "clarify": 10,
+          "answer": 2
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 2,
+        "proposals": 2,
+        "correct_proposals": 2,
+        "repair_reasons": {
+          "insufficient_question_support": 3,
+          "ineligible_scope": 6,
+          "intent_rejected": 2,
+          "no_compatible_cell": 1
+        }
+      },
+      "one_shared_term": {
+        "cases": 12,
+        "correct": 4,
+        "verified_answers": 2,
+        "decisions": {
+          "clarify": 10,
+          "answer": 2
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 4,
+        "proposals": 4,
+        "correct_proposals": 4,
+        "repair_reasons": {
+          "insufficient_question_support": 1,
+          "ineligible_scope": 6,
+          "intent_rejected": 4,
+          "no_compatible_cell": 1
+        }
+      }
+    },
+    "natural_scale": {
+      "d2": {
+        "cases": 12,
+        "correct": 5,
+        "verified_answers": 1,
+        "decisions": {
+          "abstain": 5,
+          "clarify": 5,
+          "answer": 2
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "ineligible_scope": 12
+        }
+      },
+      "concept_inflection": {
+        "cases": 12,
+        "correct": 5,
+        "verified_answers": 1,
+        "decisions": {
+          "abstain": 5,
+          "clarify": 5,
+          "answer": 2
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "ineligible_scope": 12
+        }
+      },
+      "explicit_scale": {
+        "cases": 12,
+        "correct": 11,
+        "verified_answers": 5,
+        "decisions": {
+          "answer": 5,
+          "clarify": 4,
+          "abstain": 3
+        },
+        "newly_correct": [
+          "nasa-metric/scaled-venus-words",
+          "nasa-metric/scaled-saturn-sup",
+          "nasa-metric/scaled-mercury-times",
+          "nasa-metric/scaled-saturn-mass",
+          "nasa-metric/unsupported-exponent",
+          "nasa-metric/scaled-not-valid-for-diameter"
+        ],
+        "rescued_answers": [
+          "nasa-metric/scaled-venus-words",
+          "nasa-metric/scaled-saturn-sup",
+          "nasa-metric/scaled-mercury-times",
+          "nasa-metric/scaled-saturn-mass"
+        ],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {
+          "unit": 6
+        },
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "ineligible_scope": 12
+        }
+      },
+      "one_shared_term": {
+        "cases": 12,
+        "correct": 5,
+        "verified_answers": 1,
+        "decisions": {
+          "abstain": 5,
+          "clarify": 5,
+          "answer": 2
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 0,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "ineligible_scope": 12
+        }
+      }
+    },
+    "natural_lex": {
+      "d2": {
+        "cases": 11,
+        "correct": 2,
+        "verified_answers": 1,
+        "decisions": {
+          "clarify": 10,
+          "answer": 1
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 1,
+        "intent_rejections": 0,
+        "proposals": 1,
+        "correct_proposals": 1,
+        "repair_reasons": {
+          "insufficient_question_support": 9,
+          "verified": 1,
+          "competing_concepts": 1
+        }
+      },
+      "concept_inflection": {
+        "cases": 11,
+        "correct": 2,
+        "verified_answers": 1,
+        "decisions": {
+          "clarify": 10,
+          "answer": 1
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 1,
+        "intent_rejections": 0,
+        "proposals": 1,
+        "correct_proposals": 1,
+        "repair_reasons": {
+          "insufficient_question_support": 9,
+          "verified": 1,
+          "competing_concepts": 1
+        }
+      },
+      "explicit_scale": {
+        "cases": 11,
+        "correct": 2,
+        "verified_answers": 1,
+        "decisions": {
+          "clarify": 10,
+          "answer": 1
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 1,
+        "intent_rejections": 0,
+        "proposals": 1,
+        "correct_proposals": 1,
+        "repair_reasons": {
+          "insufficient_question_support": 9,
+          "verified": 1,
+          "competing_concepts": 1
+        }
+      },
+      "one_shared_term": {
+        "cases": 11,
+        "correct": 5,
+        "verified_answers": 4,
+        "decisions": {
+          "clarify": 3,
+          "answer": 8
+        },
+        "newly_correct": [
+          "far-prompt-payment/single-invoice-receipt",
+          "far-prompt-payment/single-fish-delivery",
+          "far-prompt-payment/single-postmark-demand"
+        ],
+        "rescued_answers": [
+          "far-prompt-payment/single-invoice-receipt",
+          "far-prompt-payment/single-fish-delivery",
+          "far-prompt-payment/single-postmark-demand"
+        ],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [
+          "far-prompt-payment/shipment-receipt",
+          "far-prompt-payment/appeal-delivery",
+          "far-prompt-payment/demanding-appeal",
+          "far-prompt-payment/after-invoice-payment"
+        ],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {
+          "concept": 3
+        },
+        "fields_damaged": {},
+        "ambiguous_repairs": 1,
+        "intent_rejections": 1,
+        "proposals": 9,
+        "correct_proposals": 5,
+        "repair_reasons": {
+          "intent_rejected": 1,
+          "insufficient_question_support": 1,
+          "verified": 8,
+          "competing_concepts": 1
+        }
+      }
+    },
+    "natural_all": {
+      "d2": {
+        "cases": 35,
+        "correct": 11,
+        "verified_answers": 4,
+        "decisions": {
+          "clarify": 25,
+          "answer": 5,
+          "abstain": 5
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 1,
+        "intent_rejections": 2,
+        "proposals": 3,
+        "correct_proposals": 3,
+        "repair_reasons": {
+          "insufficient_question_support": 12,
+          "ineligible_scope": 18,
+          "verified": 1,
+          "competing_concepts": 1,
+          "intent_rejected": 2,
+          "no_compatible_cell": 1
+        }
+      },
+      "concept_inflection": {
+        "cases": 35,
+        "correct": 18,
+        "verified_answers": 10,
+        "decisions": {
+          "answer": 11,
+          "clarify": 18,
+          "abstain": 6
+        },
+        "newly_correct": [
+          "nasa-metric/mars-diameters",
+          "nasa-metric/saturn-periods",
+          "juniper-maintenance/gantry-eyes-plural",
+          "juniper-maintenance/crane-pins-plural",
+          "meridian-agreements/contract-notices",
+          "meridian-agreements/contract-appeal-subtotal",
+          "meridian-agreements/missing-contract-kind"
+        ],
+        "rescued_answers": [
+          "nasa-metric/mars-diameters",
+          "nasa-metric/saturn-periods",
+          "juniper-maintenance/gantry-eyes-plural",
+          "juniper-maintenance/crane-pins-plural",
+          "meridian-agreements/contract-notices",
+          "meridian-agreements/contract-appeal-subtotal"
+        ],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {
+          "concept": 8,
+          "value_kind": 1
+        },
+        "fields_damaged": {},
+        "ambiguous_repairs": 1,
+        "intent_rejections": 0,
+        "proposals": 1,
+        "correct_proposals": 1,
+        "repair_reasons": {
+          "ineligible_scope": 24,
+          "insufficient_question_support": 9,
+          "verified": 1,
+          "competing_concepts": 1
+        }
+      },
+      "explicit_scale": {
+        "cases": 35,
+        "correct": 17,
+        "verified_answers": 8,
+        "decisions": {
+          "clarify": 24,
+          "answer": 8,
+          "abstain": 3
+        },
+        "newly_correct": [
+          "nasa-metric/scaled-venus-words",
+          "nasa-metric/scaled-saturn-sup",
+          "nasa-metric/scaled-mercury-times",
+          "nasa-metric/scaled-saturn-mass",
+          "nasa-metric/unsupported-exponent",
+          "nasa-metric/scaled-not-valid-for-diameter"
+        ],
+        "rescued_answers": [
+          "nasa-metric/scaled-venus-words",
+          "nasa-metric/scaled-saturn-sup",
+          "nasa-metric/scaled-mercury-times",
+          "nasa-metric/scaled-saturn-mass"
+        ],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {
+          "unit": 6
+        },
+        "fields_damaged": {},
+        "ambiguous_repairs": 1,
+        "intent_rejections": 2,
+        "proposals": 3,
+        "correct_proposals": 3,
+        "repair_reasons": {
+          "insufficient_question_support": 12,
+          "ineligible_scope": 18,
+          "verified": 1,
+          "competing_concepts": 1,
+          "intent_rejected": 2,
+          "no_compatible_cell": 1
+        }
+      },
+      "one_shared_term": {
+        "cases": 35,
+        "correct": 14,
+        "verified_answers": 7,
+        "decisions": {
+          "clarify": 18,
+          "answer": 12,
+          "abstain": 5
+        },
+        "newly_correct": [
+          "far-prompt-payment/single-invoice-receipt",
+          "far-prompt-payment/single-fish-delivery",
+          "far-prompt-payment/single-postmark-demand"
+        ],
+        "rescued_answers": [
+          "far-prompt-payment/single-invoice-receipt",
+          "far-prompt-payment/single-fish-delivery",
+          "far-prompt-payment/single-postmark-demand"
+        ],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [
+          "far-prompt-payment/shipment-receipt",
+          "far-prompt-payment/appeal-delivery",
+          "far-prompt-payment/demanding-appeal",
+          "far-prompt-payment/after-invoice-payment"
+        ],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {
+          "concept": 3
+        },
+        "fields_damaged": {},
+        "ambiguous_repairs": 1,
+        "intent_rejections": 5,
+        "proposals": 13,
+        "correct_proposals": 9,
+        "repair_reasons": {
+          "insufficient_question_support": 2,
+          "ineligible_scope": 18,
+          "intent_rejected": 5,
+          "verified": 8,
+          "competing_concepts": 1,
+          "no_compatible_cell": 1
+        }
+      }
+    },
+    "historical_answer_losses_44": {
+      "d2": {
+        "cases": 44,
+        "correct": 0,
+        "verified_answers": 0,
+        "decisions": {
+          "clarify": 44
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 2,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "insufficient_question_support": 6,
+          "ineligible_scope": 32,
+          "scaled_unit_unresolved": 1,
+          "competing_concepts": 2,
+          "resolver_veto": 3
+        }
+      },
+      "concept_inflection": {
+        "cases": 44,
+        "correct": 0,
+        "verified_answers": 0,
+        "decisions": {
+          "clarify": 44
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 2,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "insufficient_question_support": 6,
+          "ineligible_scope": 32,
+          "scaled_unit_unresolved": 1,
+          "competing_concepts": 2,
+          "resolver_veto": 3
+        }
+      },
+      "explicit_scale": {
+        "cases": 44,
+        "correct": 0,
+        "verified_answers": 0,
+        "decisions": {
+          "clarify": 44
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {
+          "unit": 1
+        },
+        "fields_damaged": {},
+        "ambiguous_repairs": 2,
+        "intent_rejections": 0,
+        "proposals": 0,
+        "correct_proposals": 0,
+        "repair_reasons": {
+          "insufficient_question_support": 7,
+          "ineligible_scope": 32,
+          "competing_concepts": 2,
+          "resolver_veto": 3
+        }
+      },
+      "one_shared_term": {
+        "cases": 44,
+        "correct": 0,
+        "verified_answers": 0,
+        "decisions": {
+          "clarify": 44
+        },
+        "newly_correct": [],
+        "rescued_answers": [],
+        "lost_correct": [],
+        "lost_verified_answers": [],
+        "new_wrong_answers": [],
+        "new_wrong_units": [],
+        "new_wrong_concepts": [],
+        "fields_corrected": {},
+        "fields_damaged": {},
+        "ambiguous_repairs": 3,
+        "intent_rejections": 2,
+        "proposals": 2,
+        "correct_proposals": 2,
+        "repair_reasons": {
+          "intent_rejected": 2,
+          "ineligible_scope": 32,
+          "insufficient_question_support": 3,
+          "scaled_unit_unresolved": 1,
+          "competing_concepts": 3,
+          "resolver_veto": 3
+        }
+      }
+    }
+  },
+  "morphology_probes": {
+    "d2": {
+      "concept": {
+        "canonical_forms": 7,
+        "forms": 14
+      },
+      "unit": {
+        "canonical_forms": 6,
+        "forms": 6
+      }
+    },
+    "concept_inflection": {
+      "concept": {
+        "canonical_forms": 14,
+        "forms": 14
+      },
+      "unit": {
+        "canonical_forms": 6,
+        "forms": 6
+      }
+    },
+    "explicit_scale": {
+      "concept": {
+        "canonical_forms": 7,
+        "forms": 14
+      },
+      "unit": {
+        "canonical_forms": 6,
+        "forms": 6
+      }
+    },
+    "one_shared_term": {
+      "concept": {
+        "canonical_forms": 7,
+        "forms": 14
+      },
+      "unit": {
+        "canonical_forms": 6,
+        "forms": 6
+      }
+    }
+  },
+  "inference_sha256": "84efdbaf885d062c7346dcaf2db7422d9e413f0c22223caa7d5c611a4d93d162",
+  "control_semantic_sha256": "5022bfa65c79fee6064a876b21de1a21cf254fa7f2f8ee691cba9e7fc47dfa4e",
+  "questions_sha256": "618e6f7ce1c2484fabd1a5256df3bbb3580d09703e8ddaa378f41610f47e37fd",
+  "gold_sha256": "31e8658a202bff742dd2b97f17a8ae1c288f9177bc0dd889a3bea51ccdee4736"
+}
