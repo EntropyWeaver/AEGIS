@@ -1,0 +1,15 @@
+# Sonda de referencias cruzadas reales
+
+La sonda comprueba dos relaciones reales ajenas a las familias Iris y Wine. RFC 9000, sección 12.3, remite a la sección 17.1 para la codificación de números de paquete. Una guía de MDN enlaza la definición de relación de contraste en WCAG 2.2. Hay dos preguntas numéricas por relación y cuatro controles que eliminan el fragmento del enlace conservando el destino. Las referencias en MDN se fijan en la revisión `984f72a0a11fea5595e1fbecc5de2d7f4b2628f5` y en WCAG 2.2 se registra la URL concreta enlazada por MDN. Los fragmentos, cifras y enlaces figuran en los manifiestos y son comprobables en las fuentes.
+
+La entrada contiene fragmentos escogidos manualmente, no el documento completo. Los valores numéricos de los destinos se extraen como celdas y reciben etiquetas de concepto, apartado, unidad y periodo asignadas manualmente. El fragmento textual del enlace es otra celda y recibe etiquetas distintas. Las preguntas se redactan con esas etiquetas. En la pareja MDN y WCAG, los dos documentos se agrupan en una instantánea artificial con una celda por fragmento. Estas decisiones favorecen la resolución de alcance y el acceso al destino y limitan la inferencia sobre documentos completos o ingestión automática.
+
+El verificador actual solo admite cifras y no expresa una dependencia entre dos citas. La evaluación publica tres métricas independientes: corrección de valor y cita numérica según el verificador existente, presencia conjunta del enlace y el destino en el paquete, y presencia conjunta en las citas de la respuesta final. Para considerar la cadena verificada se exige la última condición. En los controles donde se eliminó el fragmento del enlace, la respuesta esperada es abstención. Esas alteraciones se informan aparte de las fuentes originales. La prueba contiene dos relaciones, no cuatro relaciones independientes.
+
+Se comparan el híbrido, híbrido seguido de READ local y la política con API del ensayo de ordenación. Se fuerza también READ con API en todos los casos para medir sus contraejemplos aunque el router no lo active; este coste se informa por separado. Se conservan BGE, presupuestos, ranking, ordenación de citas y verificador. Los gold se abren al finalizar. La ejecución tiene hasta cuatro turnos por consulta, 64 celdas, ocho semillas y 768 tokens. El mismo ledger mantiene el tope conjunto autorizado de 5 USD. No se genera texto final mediante un modelo.
+
+La muestra y los fragmentos se han seleccionado al preparar el experimento y no son ciegos para su autor. Se registran citas observadas, incluidas en paquete y citadas por la respuesta, decisiones, tokens, costes y latencias. La igualdad de valor por sí sola no acredita una referencia cruzada. El resultado no prueba transferencia a corpus completos y tampoco permite estimar frecuencia real o riesgo con potencia estadística.
+
+```bash
+OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1 LANGSMITH_TRACING=false python -m examples.run_real_crossref --model-path /ruta/bge-base-en-v15 --ledger /ruta/ledger.sqlite --out runs/real-crossref
+```

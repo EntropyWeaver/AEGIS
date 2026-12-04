@@ -1,0 +1,19 @@
+{
+  "schema": "aegis-read-bank-freeze-v1",
+  "families": {
+    "natural": [
+      "quic-rfc9000",
+      "mdn-wcag-contrast"
+    ],
+    "stress": [
+      "quic-rfc9000-missing-link",
+      "mdn-wcag-contrast-missing-link"
+    ]
+  },
+  "sha256": {
+    "natural.json": "028e6d5c29fed47a92118225effd255886b0debb3df9e71583b043cce3796a1d",
+    "natural-gold.json": "ed40c12e34a47fe2b9dea7875833fd4231cc4bad39b34884fe3593c154938a22",
+    "stress.json": "24e349d67c8731fab2c506db87bd2019c09000e634df813ccb71cf81f0c2d8e3",
+    "stress-gold.json": "34e4d1b904541184e5b60a5c73596bf57e116f726965cbc9414e8088b4eaf7f3"
+  }
+}

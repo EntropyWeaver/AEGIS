@@ -1,0 +1,134 @@
+{
+  "quic-rfc9000": {
+    "maximum": {
+      "tag": "genuine-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "quic",
+        "concept": "maximum packet number length",
+        "period": "rfc 9000",
+        "section": "encoding",
+        "unit": "bytes",
+        "value_kind": "value"
+      },
+      "value": "4",
+      "unit": "bytes",
+      "tolerance": "0",
+      "citations": [
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "link_citation": [
+        1,
+        1,
+        1
+      ],
+      "target_citation": [
+        2,
+        1,
+        1
+      ]
+    },
+    "minimum": {
+      "tag": "genuine-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "quic",
+        "concept": "minimum packet number length",
+        "period": "rfc 9000",
+        "section": "encoding",
+        "unit": "bytes",
+        "value_kind": "value"
+      },
+      "value": "1",
+      "unit": "bytes",
+      "tolerance": "0",
+      "citations": [
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "link_citation": [
+        1,
+        1,
+        1
+      ],
+      "target_citation": [
+        2,
+        2,
+        1
+      ]
+    }
+  },
+  "mdn-wcag-contrast": {
+    "numerator": {
+      "tag": "genuine-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "color contrast",
+        "concept": "contrast numerator offset",
+        "period": "wcag 2.2",
+        "section": "definition",
+        "unit": "ratio",
+        "value_kind": "value"
+      },
+      "value": "0.05",
+      "unit": "ratio",
+      "tolerance": "0",
+      "citations": [
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "link_citation": [
+        1,
+        1,
+        1
+      ],
+      "target_citation": [
+        2,
+        1,
+        1
+      ]
+    },
+    "denominator": {
+      "tag": "genuine-reference",
+      "outcome": "answer",
+      "scope": {
+        "entity": "color contrast",
+        "concept": "contrast denominator offset",
+        "period": "wcag 2.2",
+        "section": "definition",
+        "unit": "ratio",
+        "value_kind": "value"
+      },
+      "value": "0.05",
+      "unit": "ratio",
+      "tolerance": "0",
+      "citations": [
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "link_citation": [
+        1,
+        1,
+        1
+      ],
+      "target_citation": [
+        2,
+        2,
+        1
+      ]
+    }
+  }
+}

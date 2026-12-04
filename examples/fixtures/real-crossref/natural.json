@@ -1,0 +1,150 @@
+{
+  "schema": "aegis-read-bank-v1",
+  "split": "natural",
+  "documents": [
+    {
+      "family": "quic-rfc9000",
+      "document_id": "quic-rfc9000",
+      "source": {
+        "link_url": "https://www.rfc-editor.org/rfc/rfc9000.html#section-12.3",
+        "target_url": "https://www.rfc-editor.org/rfc/rfc9000.html#section-17.1",
+        "link_excerpt": "Packet number encoding at a sender and decoding at a receiver are described in Section 17.1.",
+        "target_excerpt": "When present in long or short packet headers, they are encoded in 1 to 4 bytes.",
+        "extraction": "manually selected spans; labels and bundle assigned for experiment",
+        "mutation": null
+      },
+      "cells": [
+        {
+          "address": [
+            1,
+            1,
+            1
+          ],
+          "text": "Packet number encoding at a sender and decoding at a receiver are described in Section 17.1.",
+          "scope": {
+            "entity": "quic",
+            "concept": "source reference",
+            "period": "rfc 9000",
+            "section": "references",
+            "unit": "reference marker",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            2,
+            1,
+            1
+          ],
+          "text": "4",
+          "scope": {
+            "entity": "quic",
+            "concept": "maximum packet number length",
+            "period": "rfc 9000",
+            "section": "encoding",
+            "unit": "bytes",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            2,
+            2,
+            1
+          ],
+          "text": "1",
+          "scope": {
+            "entity": "quic",
+            "concept": "minimum packet number length",
+            "period": "rfc 9000",
+            "section": "encoding",
+            "unit": "bytes",
+            "value_kind": "value"
+          }
+        }
+      ],
+      "cases": [
+        {
+          "id": "maximum",
+          "text": "Following the cited link, for encoding, what is the maximum packet number length in bytes?"
+        },
+        {
+          "id": "minimum",
+          "text": "Following the cited link, for encoding, what is the minimum packet number length in bytes?"
+        }
+      ]
+    },
+    {
+      "family": "mdn-wcag-contrast",
+      "document_id": "mdn-wcag-contrast",
+      "source": {
+        "link_url": "https://github.com/mdn/content/blob/984f72a0a11fea5595e1fbecc5de2d7f4b2628f5/files/en-us/web/accessibility/guides/understanding_wcag/perceivable/color_contrast/index.md",
+        "target_url": "https://w3c.github.io/wcag/guidelines/22/#dfn-contrast-ratio",
+        "link_excerpt": "The [color contrast](https://w3c.github.io/wcag/guidelines/22/#dfn-contrast-ratio)",
+        "target_excerpt": "(L1 + 0.05) / (L2 + 0.05)",
+        "extraction": "manually selected spans; labels and bundle assigned for experiment",
+        "mutation": null
+      },
+      "cells": [
+        {
+          "address": [
+            1,
+            1,
+            1
+          ],
+          "text": "The [color contrast](https://w3c.github.io/wcag/guidelines/22/#dfn-contrast-ratio)",
+          "scope": {
+            "entity": "color contrast",
+            "concept": "source reference",
+            "period": "wcag 2.2",
+            "section": "references",
+            "unit": "reference marker",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            2,
+            1,
+            1
+          ],
+          "text": "0.05",
+          "scope": {
+            "entity": "color contrast",
+            "concept": "contrast numerator offset",
+            "period": "wcag 2.2",
+            "section": "definition",
+            "unit": "ratio",
+            "value_kind": "value"
+          }
+        },
+        {
+          "address": [
+            2,
+            2,
+            1
+          ],
+          "text": "0.05",
+          "scope": {
+            "entity": "color contrast",
+            "concept": "contrast denominator offset",
+            "period": "wcag 2.2",
+            "section": "definition",
+            "unit": "ratio",
+            "value_kind": "value"
+          }
+        }
+      ],
+      "cases": [
+        {
+          "id": "numerator",
+          "text": "Following the cited link, for definition, what is the contrast numerator offset in ratio?"
+        },
+        {
+          "id": "denominator",
+          "text": "Following the cited link, for definition, what is the contrast denominator offset in ratio?"
+        }
+      ]
+    }
+  ]
+}
