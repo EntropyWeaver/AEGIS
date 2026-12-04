@@ -1,0 +1,149 @@
+{
+  "n": 26,
+  "ledger": {
+    "cap_micros": 5000000,
+    "confirmed_micros": 64682,
+    "pending_micros": 0,
+    "reserved_calls": 103
+  },
+  "price": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "input_per_million": "0.75",
+    "cached_per_million": "0.075",
+    "output_per_million": "4.50",
+    "checked_on": "2026-12-04"
+  },
+  "arms": {
+    "hybrid": {
+      "correct": 14,
+      "gold_cite_observed": 10,
+      "gold_cite_packed": 10,
+      "all_gold_cites_packed": 10,
+      "reference_support_in_packet": 10,
+      "packet_tokens": 7743,
+      "planner_calls": 0,
+      "tool_calls": 0,
+      "model_tokens": 0,
+      "known_usd_micros": 0,
+      "dense_rounds": 0,
+      "first_dense_cite": 0,
+      "later_only_dense_cite": 0,
+      "later_only_dense_cite_packed": 0,
+      "n": 26,
+      "latency_ms": {
+        "n": 26,
+        "p50": 79.728,
+        "p95": 133.365
+      },
+      "packet_token_distribution": {
+        "n": 26,
+        "p50": 302.5,
+        "p95": 338
+      },
+      "outcomes": {
+        "abstain": 13,
+        "answer": 8,
+        "clarify": 5
+      },
+      "verified_answers": 7,
+      "abstention_reasons": {
+        "recoverable_evidence_gap": 10,
+        "conflicting_evidence": 2,
+        "structure_unknown": 1
+      },
+      "abstention_gate_reasons": {
+        "wrong_scope": 11,
+        "conflicting_evidence": 2,
+        "structure_unknown": 1
+      },
+      "operational_stops": {},
+      "unknown_usage": 0,
+      "model_tokens_per_attempt": 0.0,
+      "known_usd_micros_per_attempt": 0.0,
+      "wrong_answers": [
+        "archive-conditioning/partial"
+      ]
+    },
+    "hybrid_read": {
+      "correct": 13,
+      "gold_cite_observed": 11,
+      "gold_cite_packed": 11,
+      "all_gold_cites_packed": 11,
+      "reference_support_in_packet": 11,
+      "packet_tokens": 7726,
+      "planner_calls": 103,
+      "tool_calls": 78,
+      "model_tokens": 73825,
+      "known_usd_micros": 64682,
+      "dense_rounds": 0,
+      "first_dense_cite": 0,
+      "later_only_dense_cite": 0,
+      "later_only_dense_cite_packed": 0,
+      "n": 26,
+      "latency_ms": {
+        "n": 26,
+        "p50": 5857.696,
+        "p95": 18258.655
+      },
+      "packet_token_distribution": {
+        "n": 26,
+        "p50": 302.5,
+        "p95": 330
+      },
+      "outcomes": {
+        "abstain": 13,
+        "answer": 7,
+        "clarify": 5,
+        "error": 1
+      },
+      "verified_answers": 6,
+      "abstention_reasons": {
+        "read_exhausted": 9,
+        "conflicting_evidence": 2,
+        "structure_unknown": 1,
+        "evidence_limit": 1
+      },
+      "abstention_gate_reasons": {
+        "wrong_scope": 10,
+        "conflicting_evidence": 2,
+        "structure_unknown": 1,
+        "supported": 1
+      },
+      "operational_stops": {
+        "evidence_limit": 1,
+        "unobserved_citation": 1
+      },
+      "unknown_usage": 0,
+      "model_tokens_per_attempt": 2839.4231,
+      "known_usd_micros_per_attempt": 2487.7692,
+      "wrong_answers": [
+        "archive-conditioning/partial"
+      ]
+    }
+  },
+  "paired": {
+    "decision_gains": [
+      "ferry-turnaround/cross-reference-4"
+    ],
+    "decision_losses": [
+      "fhwa-road-length/sample-01",
+      "eia-electricity-sales/sample-02"
+    ],
+    "verified_rescues": [
+      "ferry-turnaround/cross-reference-4"
+    ],
+    "verified_answers_lost": [
+      "fhwa-road-length/sample-01",
+      "eia-electricity-sales/sample-02"
+    ],
+    "net_verified_rescues": -1,
+    "citation_gains": [
+      "ferry-turnaround/cross-reference-4"
+    ],
+    "citation_losses": [],
+    "new_wrong_answers": [],
+    "extra_known_usd_micros": 64682,
+    "known_usd_micros_per_net_rescue": null
+  },
+  "replay_sha256": "5ae733106c4291feccce467e0b42ab7d550fa7f184a9b0d89579ef59c468ca29"
+}

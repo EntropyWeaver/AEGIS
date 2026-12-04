@@ -1,0 +1,31 @@
+{
+  "n": 26,
+  "selected_ids": [
+    "archive-conditioning/cross-reference-1",
+    "archive-conditioning/cross-reference-2",
+    "archive-conditioning/cross-reference-3",
+    "archive-conditioning/cross-reference-4",
+    "archive-conditioning/missing",
+    "ferry-turnaround/cross-reference-1",
+    "ferry-turnaround/cross-reference-2",
+    "ferry-turnaround/cross-reference-3",
+    "ferry-turnaround/cross-reference-4",
+    "ferry-turnaround/missing"
+  ],
+  "correct": 15,
+  "verified_answers": 8,
+  "wrong_answers": [
+    "archive-conditioning/partial"
+  ],
+  "rescues": [
+    "ferry-turnaround/cross-reference-4"
+  ],
+  "losses": [],
+  "cost_micros": 27581,
+  "latency_ms": {
+    "n": 26,
+    "p50": 96.967136,
+    "p95": 8537.630824
+  },
+  "policy_kind": "offline recombination of forced paired runs"
+}
