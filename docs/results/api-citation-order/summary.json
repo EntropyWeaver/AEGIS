@@ -1,0 +1,441 @@
+{
+  "ledger_before": {
+    "cap_micros": 5000000,
+    "confirmed_micros": 86131,
+    "pending_micros": 0,
+    "reserved_calls": 135
+  },
+  "ledger_after": {
+    "cap_micros": 5000000,
+    "confirmed_micros": 104284,
+    "pending_micros": 0,
+    "reserved_calls": 167
+  },
+  "price": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "input_per_million": "0.75",
+    "cached_per_million": "0.075",
+    "output_per_million": "4.50",
+    "checked_on": "2026-12-04"
+  },
+  "groups": {
+    "natural": {
+      "arms": {
+        "hybrid": {
+          "correct": 16,
+          "gold_cite_observed": 16,
+          "gold_cite_packed": 16,
+          "all_gold_cites_packed": 16,
+          "reference_support_in_packet": 16,
+          "packet_tokens": 4365,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "dense_rounds": 0,
+          "first_dense_cite": 0,
+          "later_only_dense_cite": 0,
+          "later_only_dense_cite_packed": 0,
+          "n": 16,
+          "latency_ms": {
+            "n": 16,
+            "p50": 55.967,
+            "p95": 72.839
+          },
+          "packet_token_distribution": {
+            "n": 16,
+            "p50": 275.0,
+            "p95": 276
+          },
+          "outcomes": {
+            "answer": 16
+          },
+          "verified_answers": 16,
+          "abstention_reasons": {},
+          "abstention_gate_reasons": {},
+          "operational_stops": {},
+          "unknown_usage": 0,
+          "model_tokens_per_attempt": 0.0,
+          "known_usd_micros_per_attempt": 0.0,
+          "wrong_answers": []
+        },
+        "local": {
+          "correct": 16,
+          "gold_cite_observed": 16,
+          "gold_cite_packed": 16,
+          "all_gold_cites_packed": 16,
+          "reference_support_in_packet": 16,
+          "packet_tokens": 4365,
+          "planner_calls": 64,
+          "tool_calls": 48,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "dense_rounds": 0,
+          "first_dense_cite": 0,
+          "later_only_dense_cite": 0,
+          "later_only_dense_cite_packed": 0,
+          "n": 16,
+          "latency_ms": {
+            "n": 16,
+            "p50": 54.92,
+            "p95": 69.147
+          },
+          "packet_token_distribution": {
+            "n": 16,
+            "p50": 275.0,
+            "p95": 276
+          },
+          "outcomes": {
+            "answer": 16
+          },
+          "verified_answers": 16,
+          "abstention_reasons": {},
+          "abstention_gate_reasons": {},
+          "operational_stops": {},
+          "unknown_usage": 0,
+          "model_tokens_per_attempt": 0.0,
+          "known_usd_micros_per_attempt": 0.0,
+          "wrong_answers": []
+        },
+        "policy": {
+          "correct": 16,
+          "gold_cite_observed": 16,
+          "gold_cite_packed": 16,
+          "all_gold_cites_packed": 16,
+          "reference_support_in_packet": 16,
+          "packet_tokens": 4365,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "dense_rounds": 0,
+          "first_dense_cite": 0,
+          "later_only_dense_cite": 0,
+          "later_only_dense_cite_packed": 0,
+          "n": 16,
+          "latency_ms": {
+            "n": 16,
+            "p50": 55.967,
+            "p95": 72.839
+          },
+          "packet_token_distribution": {
+            "n": 16,
+            "p50": 275.0,
+            "p95": 276
+          },
+          "outcomes": {
+            "answer": 16
+          },
+          "verified_answers": 16,
+          "abstention_reasons": {},
+          "abstention_gate_reasons": {},
+          "operational_stops": {},
+          "unknown_usage": 0,
+          "model_tokens_per_attempt": 0.0,
+          "known_usd_micros_per_attempt": 0.0,
+          "wrong_answers": []
+        }
+      },
+      "paired": {
+        "local": {
+          "decision_gains": [],
+          "decision_losses": [],
+          "verified_rescues": [],
+          "verified_answers_lost": [],
+          "net_verified_rescues": 0,
+          "citation_gains": [],
+          "citation_losses": [],
+          "new_wrong_answers": [],
+          "extra_known_usd_micros": 0,
+          "known_usd_micros_per_net_rescue": null
+        },
+        "policy": {
+          "decision_gains": [],
+          "decision_losses": [],
+          "verified_rescues": [],
+          "verified_answers_lost": [],
+          "net_verified_rescues": 0,
+          "citation_gains": [],
+          "citation_losses": [],
+          "new_wrong_answers": [],
+          "extra_known_usd_micros": 0,
+          "known_usd_micros_per_net_rescue": null
+        }
+      },
+      "eligible": 0
+    },
+    "stress": {
+      "arms": {
+        "hybrid": {
+          "correct": 4,
+          "gold_cite_observed": 0,
+          "gold_cite_packed": 0,
+          "all_gold_cites_packed": 0,
+          "reference_support_in_packet": 0,
+          "packet_tokens": 2426,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "dense_rounds": 0,
+          "first_dense_cite": 0,
+          "later_only_dense_cite": 0,
+          "later_only_dense_cite_packed": 0,
+          "n": 8,
+          "latency_ms": {
+            "n": 8,
+            "p50": 72.459,
+            "p95": 97.699
+          },
+          "packet_token_distribution": {
+            "n": 8,
+            "p50": 302.0,
+            "p95": 338
+          },
+          "outcomes": {
+            "abstain": 8
+          },
+          "verified_answers": 0,
+          "abstention_reasons": {
+            "recoverable_evidence_gap": 4,
+            "conflicting_evidence": 2,
+            "structure_unknown": 2
+          },
+          "abstention_gate_reasons": {
+            "wrong_scope": 6,
+            "conflicting_evidence": 2,
+            "structure_unknown": 2
+          },
+          "operational_stops": {},
+          "unknown_usage": 0,
+          "model_tokens_per_attempt": 0.0,
+          "known_usd_micros_per_attempt": 0.0,
+          "wrong_answers": []
+        },
+        "local": {
+          "correct": 8,
+          "gold_cite_observed": 4,
+          "gold_cite_packed": 4,
+          "all_gold_cites_packed": 4,
+          "reference_support_in_packet": 4,
+          "packet_tokens": 2305,
+          "planner_calls": 32,
+          "tool_calls": 24,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "dense_rounds": 0,
+          "first_dense_cite": 0,
+          "later_only_dense_cite": 0,
+          "later_only_dense_cite_packed": 0,
+          "n": 8,
+          "latency_ms": {
+            "n": 8,
+            "p50": 65.082,
+            "p95": 92.958
+          },
+          "packet_token_distribution": {
+            "n": 8,
+            "p50": 285.5,
+            "p95": 311
+          },
+          "outcomes": {
+            "answer": 4,
+            "abstain": 4
+          },
+          "verified_answers": 4,
+          "abstention_reasons": {
+            "conflicting_evidence": 2,
+            "structure_unknown": 2
+          },
+          "abstention_gate_reasons": {
+            "conflicting_evidence": 2,
+            "structure_unknown": 2,
+            "wrong_scope": 2
+          },
+          "operational_stops": {},
+          "unknown_usage": 0,
+          "model_tokens_per_attempt": 0.0,
+          "known_usd_micros_per_attempt": 0.0,
+          "wrong_answers": []
+        },
+        "policy": {
+          "correct": 8,
+          "gold_cite_observed": 4,
+          "gold_cite_packed": 4,
+          "all_gold_cites_packed": 4,
+          "reference_support_in_packet": 4,
+          "packet_tokens": 2314,
+          "planner_calls": 16,
+          "tool_calls": 12,
+          "model_tokens": 13961,
+          "known_usd_micros": 8589,
+          "dense_rounds": 0,
+          "first_dense_cite": 0,
+          "later_only_dense_cite": 0,
+          "later_only_dense_cite_packed": 0,
+          "n": 8,
+          "latency_ms": {
+            "n": 8,
+            "p50": 2107.957,
+            "p95": 17704.919
+          },
+          "packet_token_distribution": {
+            "n": 8,
+            "p50": 288.5,
+            "p95": 308
+          },
+          "outcomes": {
+            "answer": 4,
+            "abstain": 4
+          },
+          "verified_answers": 4,
+          "abstention_reasons": {
+            "conflicting_evidence": 2,
+            "structure_unknown": 2
+          },
+          "abstention_gate_reasons": {
+            "conflicting_evidence": 2,
+            "structure_unknown": 2,
+            "wrong_scope": 2
+          },
+          "operational_stops": {},
+          "unknown_usage": 0,
+          "model_tokens_per_attempt": 1745.125,
+          "known_usd_micros_per_attempt": 1073.625,
+          "wrong_answers": []
+        }
+      },
+      "paired": {
+        "local": {
+          "decision_gains": [
+            "iris-statistics-stress/cross-reference-1",
+            "iris-statistics-stress/cross-reference-2",
+            "wine-statistics-stress/cross-reference-1",
+            "wine-statistics-stress/cross-reference-2"
+          ],
+          "decision_losses": [],
+          "verified_rescues": [
+            "iris-statistics-stress/cross-reference-1",
+            "iris-statistics-stress/cross-reference-2",
+            "wine-statistics-stress/cross-reference-1",
+            "wine-statistics-stress/cross-reference-2"
+          ],
+          "verified_answers_lost": [],
+          "net_verified_rescues": 4,
+          "citation_gains": [
+            "iris-statistics-stress/cross-reference-1",
+            "iris-statistics-stress/cross-reference-2",
+            "wine-statistics-stress/cross-reference-1",
+            "wine-statistics-stress/cross-reference-2"
+          ],
+          "citation_losses": [],
+          "new_wrong_answers": [],
+          "extra_known_usd_micros": 0,
+          "known_usd_micros_per_net_rescue": 0.0
+        },
+        "policy": {
+          "decision_gains": [
+            "iris-statistics-stress/cross-reference-1",
+            "iris-statistics-stress/cross-reference-2",
+            "wine-statistics-stress/cross-reference-1",
+            "wine-statistics-stress/cross-reference-2"
+          ],
+          "decision_losses": [],
+          "verified_rescues": [
+            "iris-statistics-stress/cross-reference-1",
+            "iris-statistics-stress/cross-reference-2",
+            "wine-statistics-stress/cross-reference-1",
+            "wine-statistics-stress/cross-reference-2"
+          ],
+          "verified_answers_lost": [],
+          "net_verified_rescues": 4,
+          "citation_gains": [
+            "iris-statistics-stress/cross-reference-1",
+            "iris-statistics-stress/cross-reference-2",
+            "wine-statistics-stress/cross-reference-1",
+            "wine-statistics-stress/cross-reference-2"
+          ],
+          "citation_losses": [],
+          "new_wrong_answers": [],
+          "extra_known_usd_micros": 8589,
+          "known_usd_micros_per_net_rescue": 2147.25
+        }
+      },
+      "eligible": 4,
+      "forced_api": {
+        "correct": 8,
+        "gold_cite_observed": 4,
+        "gold_cite_packed": 4,
+        "all_gold_cites_packed": 4,
+        "reference_support_in_packet": 4,
+        "packet_tokens": 2300,
+        "planner_calls": 32,
+        "tool_calls": 24,
+        "model_tokens": 24895,
+        "known_usd_micros": 18153,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 8,
+        "latency_ms": {
+          "n": 8,
+          "p50": 3791.773,
+          "p95": 17637.988
+        },
+        "packet_token_distribution": {
+          "n": 8,
+          "p50": 285.5,
+          "p95": 308
+        },
+        "outcomes": {
+          "answer": 4,
+          "abstain": 4
+        },
+        "verified_answers": 4,
+        "abstention_reasons": {
+          "conflicting_evidence": 2,
+          "structure_unknown": 2
+        },
+        "abstention_gate_reasons": {
+          "conflicting_evidence": 2,
+          "structure_unknown": 2,
+          "wrong_scope": 2
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 3111.875,
+        "known_usd_micros_per_attempt": 2269.125,
+        "wrong_answers": []
+      },
+      "forced_paired": {
+        "decision_gains": [
+          "iris-statistics-stress/cross-reference-1",
+          "iris-statistics-stress/cross-reference-2",
+          "wine-statistics-stress/cross-reference-1",
+          "wine-statistics-stress/cross-reference-2"
+        ],
+        "decision_losses": [],
+        "verified_rescues": [
+          "iris-statistics-stress/cross-reference-1",
+          "iris-statistics-stress/cross-reference-2",
+          "wine-statistics-stress/cross-reference-1",
+          "wine-statistics-stress/cross-reference-2"
+        ],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 4,
+        "citation_gains": [
+          "iris-statistics-stress/cross-reference-1",
+          "iris-statistics-stress/cross-reference-2",
+          "wine-statistics-stress/cross-reference-1",
+          "wine-statistics-stress/cross-reference-2"
+        ],
+        "citation_losses": [],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 18153,
+        "known_usd_micros_per_net_rescue": 4538.25
+      }
+    }
+  },
+  "replay_sha256": "baa04c53c3e657518224265e01526fdfbf230ca8bda4f7c326cede98f88ae39b"
+}
