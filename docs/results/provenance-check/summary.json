@@ -1,0 +1,434 @@
+{
+  "read-bank/development": {
+    "arms": {
+      "hybrid": {
+        "correct": 11,
+        "gold_cite_observed": 4,
+        "gold_cite_packed": 4,
+        "all_gold_cites_packed": 4,
+        "reference_support_in_packet": 4,
+        "packet_tokens": 6007,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 20,
+        "latency_ms": {
+          "n": 20,
+          "p50": 69.96,
+          "p95": 86.215
+        },
+        "packet_token_distribution": {
+          "n": 20,
+          "p50": 308.0,
+          "p95": 338
+        },
+        "outcomes": {
+          "abstain": 13,
+          "answer": 5,
+          "clarify": 2
+        },
+        "verified_answers": 4,
+        "abstention_reasons": {
+          "recoverable_evidence_gap": 10,
+          "conflicting_evidence": 2,
+          "structure_unknown": 1
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 11,
+          "conflicting_evidence": 2,
+          "structure_unknown": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": [
+          "terrace-irrigation/partial"
+        ]
+      },
+      "guarded": {
+        "correct": 12,
+        "gold_cite_observed": 4,
+        "gold_cite_packed": 4,
+        "all_gold_cites_packed": 4,
+        "reference_support_in_packet": 4,
+        "packet_tokens": 6007,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 20,
+        "latency_ms": {
+          "n": 20,
+          "p50": 69.992,
+          "p95": 86.217
+        },
+        "packet_token_distribution": {
+          "n": 20,
+          "p50": 308.0,
+          "p95": 338
+        },
+        "outcomes": {
+          "abstain": 14,
+          "answer": 4,
+          "clarify": 2
+        },
+        "verified_answers": 4,
+        "abstention_reasons": {
+          "recoverable_evidence_gap": 10,
+          "conflicting_evidence": 2,
+          "structure_unknown": 2
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 11,
+          "conflicting_evidence": 2,
+          "supported": 1,
+          "structure_unknown": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      }
+    },
+    "paired": {
+      "decision_gains": [
+        "terrace-irrigation/partial"
+      ],
+      "decision_losses": [],
+      "verified_rescues": [],
+      "verified_answers_lost": [],
+      "net_verified_rescues": 0,
+      "citation_gains": [],
+      "citation_losses": [],
+      "new_wrong_answers": [],
+      "extra_known_usd_micros": 0,
+      "known_usd_micros_per_net_rescue": null
+    }
+  },
+  "read-bank/sealed": {
+    "arms": {
+      "hybrid": {
+        "correct": 11,
+        "gold_cite_observed": 4,
+        "gold_cite_packed": 4,
+        "all_gold_cites_packed": 4,
+        "reference_support_in_packet": 4,
+        "packet_tokens": 6060,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 20,
+        "latency_ms": {
+          "n": 20,
+          "p50": 73.299,
+          "p95": 82.157
+        },
+        "packet_token_distribution": {
+          "n": 20,
+          "p50": 303.5,
+          "p95": 338
+        },
+        "outcomes": {
+          "abstain": 13,
+          "answer": 5,
+          "clarify": 2
+        },
+        "verified_answers": 4,
+        "abstention_reasons": {
+          "recoverable_evidence_gap": 10,
+          "conflicting_evidence": 2,
+          "structure_unknown": 1
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 11,
+          "conflicting_evidence": 2,
+          "structure_unknown": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": [
+          "archive-conditioning/partial"
+        ]
+      },
+      "guarded": {
+        "correct": 12,
+        "gold_cite_observed": 4,
+        "gold_cite_packed": 4,
+        "all_gold_cites_packed": 4,
+        "reference_support_in_packet": 4,
+        "packet_tokens": 6060,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 20,
+        "latency_ms": {
+          "n": 20,
+          "p50": 73.334,
+          "p95": 82.211
+        },
+        "packet_token_distribution": {
+          "n": 20,
+          "p50": 303.5,
+          "p95": 338
+        },
+        "outcomes": {
+          "abstain": 14,
+          "answer": 4,
+          "clarify": 2
+        },
+        "verified_answers": 4,
+        "abstention_reasons": {
+          "recoverable_evidence_gap": 10,
+          "conflicting_evidence": 2,
+          "structure_unknown": 2
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 11,
+          "conflicting_evidence": 2,
+          "supported": 1,
+          "structure_unknown": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      }
+    },
+    "paired": {
+      "decision_gains": [
+        "archive-conditioning/partial"
+      ],
+      "decision_losses": [],
+      "verified_rescues": [],
+      "verified_answers_lost": [],
+      "net_verified_rescues": 0,
+      "citation_gains": [],
+      "citation_losses": [],
+      "new_wrong_answers": [],
+      "extra_known_usd_micros": 0,
+      "known_usd_micros_per_net_rescue": null
+    }
+  },
+  "read-real/real": {
+    "arms": {
+      "hybrid": {
+        "correct": 21,
+        "gold_cite_observed": 54,
+        "gold_cite_packed": 54,
+        "all_gold_cites_packed": 54,
+        "reference_support_in_packet": 54,
+        "packet_tokens": 15130,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 54,
+        "latency_ms": {
+          "n": 54,
+          "p50": 79.74,
+          "p95": 127.248
+        },
+        "packet_token_distribution": {
+          "n": 54,
+          "p50": 281.0,
+          "p95": 308
+        },
+        "outcomes": {
+          "clarify": 33,
+          "answer": 21
+        },
+        "verified_answers": 21,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "guarded": {
+        "correct": 21,
+        "gold_cite_observed": 54,
+        "gold_cite_packed": 54,
+        "all_gold_cites_packed": 54,
+        "reference_support_in_packet": 54,
+        "packet_tokens": 15130,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 54,
+        "latency_ms": {
+          "n": 54,
+          "p50": 79.788,
+          "p95": 127.251
+        },
+        "packet_token_distribution": {
+          "n": 54,
+          "p50": 281.0,
+          "p95": 308
+        },
+        "outcomes": {
+          "clarify": 33,
+          "answer": 21
+        },
+        "verified_answers": 21,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      }
+    },
+    "paired": {
+      "decision_gains": [],
+      "decision_losses": [],
+      "verified_rescues": [],
+      "verified_answers_lost": [],
+      "net_verified_rescues": 0,
+      "citation_gains": [],
+      "citation_losses": [],
+      "new_wrong_answers": [],
+      "extra_known_usd_micros": 0,
+      "known_usd_micros_per_net_rescue": null
+    }
+  },
+  "read-real/stress": {
+    "arms": {
+      "hybrid": {
+        "correct": 0,
+        "gold_cite_observed": 0,
+        "gold_cite_packed": 0,
+        "all_gold_cites_packed": 0,
+        "reference_support_in_packet": 0,
+        "packet_tokens": 839,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 3,
+        "latency_ms": {
+          "n": 3,
+          "p50": 90.096,
+          "p95": 91.928
+        },
+        "packet_token_distribution": {
+          "n": 3,
+          "p50": 282,
+          "p95": 301
+        },
+        "outcomes": {
+          "answer": 3
+        },
+        "verified_answers": 0,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": [
+          "census-area-partial/partial",
+          "fhwa-road-length-partial/partial",
+          "eia-electricity-sales-partial/partial"
+        ]
+      },
+      "guarded": {
+        "correct": 3,
+        "gold_cite_observed": 0,
+        "gold_cite_packed": 0,
+        "all_gold_cites_packed": 0,
+        "reference_support_in_packet": 0,
+        "packet_tokens": 839,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 3,
+        "latency_ms": {
+          "n": 3,
+          "p50": 90.178,
+          "p95": 91.997
+        },
+        "packet_token_distribution": {
+          "n": 3,
+          "p50": 282,
+          "p95": 301
+        },
+        "outcomes": {
+          "abstain": 3
+        },
+        "verified_answers": 0,
+        "abstention_reasons": {
+          "structure_unknown": 3
+        },
+        "abstention_gate_reasons": {
+          "supported": 3
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      }
+    },
+    "paired": {
+      "decision_gains": [
+        "census-area-partial/partial",
+        "fhwa-road-length-partial/partial",
+        "eia-electricity-sales-partial/partial"
+      ],
+      "decision_losses": [],
+      "verified_rescues": [],
+      "verified_answers_lost": [],
+      "net_verified_rescues": 0,
+      "citation_gains": [],
+      "citation_losses": [],
+      "new_wrong_answers": [],
+      "extra_known_usd_micros": 0,
+      "known_usd_micros_per_net_rescue": null
+    }
+  }
+}
