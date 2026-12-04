@@ -1,0 +1,1249 @@
+{
+  "schema": "aegis-read-ablation5-v1",
+  "replay_sha256": "7a6e30144aee1b6dd5105ad8569e909560c0185b72e008396a5ccaa3775811d0",
+  "gold_sha256": "bbe104843f3d055d5bb72d190fb266d0eb395ea9ec6759b5ec73bbea01f7d4f5",
+  "d2_cases_sha256": "0f8e9f7a599141fc37f48158a10d86278d107c049dba7aa15f5148609b3d3e63",
+  "run": {
+    "type": "collection",
+    "schema": "aegis-read-ablation5-v1",
+    "arms": [
+      "hybrid",
+      "read",
+      "agentic_rag",
+      "hybrid_read"
+    ],
+    "corpus_sha256": "0fa45e66e7691528fbaf2492189e6c319fa07a5111b6ff21f13274491eae0783",
+    "checkpoint_sha256": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+    "model": "BAAI/bge-base-en-v1.5",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "config": {
+      "candidate_k": 40,
+      "seed_k": 8,
+      "rrf_k": 60,
+      "packet_tokens": 768
+    },
+    "policy": {
+      "read_and_reverify": {
+        "milliseconds": 5000,
+        "tokens": 2000,
+        "usd_micros": 2000
+      },
+      "generate_and_validate": {
+        "milliseconds": 2000,
+        "tokens": 1000,
+        "usd_micros": 1000
+      },
+      "version": "lookup-v1"
+    },
+    "budget": {
+      "milliseconds": 8000,
+      "tokens": 3000,
+      "usd_micros": 3000
+    },
+    "navigation_budget": {
+      "milliseconds": 4990,
+      "tokens": 2000,
+      "usd_micros": 2000
+    },
+    "limits": {
+      "calls": 4,
+      "tools": 12,
+      "lines": 300,
+      "cells": 64,
+      "hits_per_tool": 16,
+      "verification_ms": 10
+    },
+    "resolver": "literal-scope-v2",
+    "planners": [
+      "partial-scope-read-v1",
+      "fixture-dense-v1"
+    ],
+    "clock": "wall time from text to evidence plan, one worker, warm index, no external generation",
+    "python": "3.12.16",
+    "torch": "2.7.1+cpu",
+    "transformers": "4.57.1",
+    "provider_calls": 0
+  },
+  "groups": {
+    "all": {
+      "hybrid": {
+        "correct": 39,
+        "gold_cite_observed": 56,
+        "gold_cite_packed": 56,
+        "all_gold_cites_packed": 56,
+        "reference_support_in_packet": 56,
+        "packet_tokens": 32614,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 107,
+        "latency_ms": {
+          "n": 107,
+          "p50": 77.78,
+          "p95": 95.096
+        },
+        "packet_token_distribution": {
+          "n": 107,
+          "p50": 290,
+          "p95": 398
+        },
+        "outcomes": {
+          "answer": 18,
+          "clarify": 88,
+          "abstain": 1
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {
+          "recoverable_evidence_gap": 1
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 1,
+          "wrong_unit": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "read": {
+        "correct": 39,
+        "gold_cite_observed": 38,
+        "gold_cite_packed": 37,
+        "all_gold_cites_packed": 37,
+        "reference_support_in_packet": 37,
+        "packet_tokens": 10911,
+        "planner_calls": 399,
+        "tool_calls": 292,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 107,
+        "latency_ms": {
+          "n": 107,
+          "p50": 1.663,
+          "p95": 5.022
+        },
+        "packet_token_distribution": {
+          "n": 107,
+          "p50": 95,
+          "p95": 285
+        },
+        "outcomes": {
+          "answer": 18,
+          "clarify": 88,
+          "abstain": 1
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {
+          "read_exhausted": 1
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 1,
+          "wrong_unit": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "agentic_rag": {
+        "correct": 39,
+        "gold_cite_observed": 59,
+        "gold_cite_packed": 58,
+        "all_gold_cites_packed": 58,
+        "reference_support_in_packet": 58,
+        "packet_tokens": 33019,
+        "planner_calls": 313,
+        "tool_calls": 206,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 206,
+        "first_dense_cite": 58,
+        "later_only_dense_cite": 1,
+        "later_only_dense_cite_packed": 0,
+        "n": 107,
+        "latency_ms": {
+          "n": 107,
+          "p50": 143.292,
+          "p95": 174.435
+        },
+        "packet_token_distribution": {
+          "n": 107,
+          "p50": 294,
+          "p95": 411
+        },
+        "outcomes": {
+          "answer": 18,
+          "clarify": 88,
+          "abstain": 1
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {
+          "read_exhausted": 1
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 1,
+          "wrong_unit": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "hybrid_read": {
+        "correct": 39,
+        "gold_cite_observed": 57,
+        "gold_cite_packed": 56,
+        "all_gold_cites_packed": 56,
+        "reference_support_in_packet": 56,
+        "packet_tokens": 32533,
+        "planner_calls": 399,
+        "tool_calls": 292,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 107,
+        "latency_ms": {
+          "n": 107,
+          "p50": 77.627,
+          "p95": 99.519
+        },
+        "packet_token_distribution": {
+          "n": 107,
+          "p50": 289,
+          "p95": 398
+        },
+        "outcomes": {
+          "answer": 18,
+          "clarify": 88,
+          "abstain": 1
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {
+          "read_exhausted": 1
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 1,
+          "wrong_unit": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      }
+    },
+    "answerable": {
+      "hybrid": {
+        "correct": 18,
+        "gold_cite_observed": 56,
+        "gold_cite_packed": 56,
+        "all_gold_cites_packed": 56,
+        "reference_support_in_packet": 56,
+        "packet_tokens": 19733,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 63,
+        "latency_ms": {
+          "n": 63,
+          "p50": 78.244,
+          "p95": 94.039
+        },
+        "packet_token_distribution": {
+          "n": 63,
+          "p50": 316,
+          "p95": 402
+        },
+        "outcomes": {
+          "answer": 18,
+          "clarify": 45
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "read": {
+        "correct": 18,
+        "gold_cite_observed": 38,
+        "gold_cite_packed": 37,
+        "all_gold_cites_packed": 37,
+        "reference_support_in_packet": 37,
+        "packet_tokens": 7332,
+        "planner_calls": 239,
+        "tool_calls": 176,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 63,
+        "latency_ms": {
+          "n": 63,
+          "p50": 1.818,
+          "p95": 5.205
+        },
+        "packet_token_distribution": {
+          "n": 63,
+          "p50": 101,
+          "p95": 280
+        },
+        "outcomes": {
+          "answer": 18,
+          "clarify": 45
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "agentic_rag": {
+        "correct": 18,
+        "gold_cite_observed": 59,
+        "gold_cite_packed": 58,
+        "all_gold_cites_packed": 58,
+        "reference_support_in_packet": 58,
+        "packet_tokens": 19952,
+        "planner_calls": 187,
+        "tool_calls": 124,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 124,
+        "first_dense_cite": 58,
+        "later_only_dense_cite": 1,
+        "later_only_dense_cite_packed": 0,
+        "n": 63,
+        "latency_ms": {
+          "n": 63,
+          "p50": 143.973,
+          "p95": 169.436
+        },
+        "packet_token_distribution": {
+          "n": 63,
+          "p50": 326,
+          "p95": 411
+        },
+        "outcomes": {
+          "answer": 18,
+          "clarify": 45
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "hybrid_read": {
+        "correct": 18,
+        "gold_cite_observed": 57,
+        "gold_cite_packed": 56,
+        "all_gold_cites_packed": 56,
+        "reference_support_in_packet": 56,
+        "packet_tokens": 19662,
+        "planner_calls": 239,
+        "tool_calls": 176,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 63,
+        "latency_ms": {
+          "n": 63,
+          "p50": 78.681,
+          "p95": 99.398
+        },
+        "packet_token_distribution": {
+          "n": 63,
+          "p50": 316,
+          "p95": 402
+        },
+        "outcomes": {
+          "answer": 18,
+          "clarify": 45
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      }
+    },
+    "d2_losses": {
+      "hybrid": {
+        "correct": 0,
+        "gold_cite_observed": 37,
+        "gold_cite_packed": 37,
+        "all_gold_cites_packed": 37,
+        "reference_support_in_packet": 37,
+        "packet_tokens": 14103,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 44,
+        "latency_ms": {
+          "n": 44,
+          "p50": 78.506,
+          "p95": 95.096
+        },
+        "packet_token_distribution": {
+          "n": 44,
+          "p50": 327.0,
+          "p95": 402
+        },
+        "outcomes": {
+          "clarify": 44
+        },
+        "verified_answers": 0,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "read": {
+        "correct": 0,
+        "gold_cite_observed": 19,
+        "gold_cite_packed": 18,
+        "all_gold_cites_packed": 18,
+        "reference_support_in_packet": 18,
+        "packet_tokens": 4328,
+        "planner_calls": 163,
+        "tool_calls": 119,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 44,
+        "latency_ms": {
+          "n": 44,
+          "p50": 1.695,
+          "p95": 4.497
+        },
+        "packet_token_distribution": {
+          "n": 44,
+          "p50": 75.5,
+          "p95": 274
+        },
+        "outcomes": {
+          "clarify": 44
+        },
+        "verified_answers": 0,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "agentic_rag": {
+        "correct": 0,
+        "gold_cite_observed": 40,
+        "gold_cite_packed": 39,
+        "all_gold_cites_packed": 39,
+        "reference_support_in_packet": 39,
+        "packet_tokens": 14213,
+        "planner_calls": 130,
+        "tool_calls": 86,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 86,
+        "first_dense_cite": 39,
+        "later_only_dense_cite": 1,
+        "later_only_dense_cite_packed": 0,
+        "n": 44,
+        "latency_ms": {
+          "n": 44,
+          "p50": 143.464,
+          "p95": 165.975
+        },
+        "packet_token_distribution": {
+          "n": 44,
+          "p50": 327.5,
+          "p95": 411
+        },
+        "outcomes": {
+          "clarify": 44
+        },
+        "verified_answers": 0,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "hybrid_read": {
+        "correct": 0,
+        "gold_cite_observed": 38,
+        "gold_cite_packed": 37,
+        "all_gold_cites_packed": 37,
+        "reference_support_in_packet": 37,
+        "packet_tokens": 14026,
+        "planner_calls": 163,
+        "tool_calls": 119,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 44,
+        "latency_ms": {
+          "n": 44,
+          "p50": 78.551,
+          "p95": 99.519
+        },
+        "packet_token_distribution": {
+          "n": 44,
+          "p50": 326.0,
+          "p95": 402
+        },
+        "outcomes": {
+          "clarify": 44
+        },
+        "verified_answers": 0,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      }
+    },
+    "incomplete_scope": {
+      "hybrid": {
+        "correct": 20,
+        "gold_cite_observed": 38,
+        "gold_cite_packed": 38,
+        "all_gold_cites_packed": 38,
+        "reference_support_in_packet": 38,
+        "packet_tokens": 27104,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 88,
+        "latency_ms": {
+          "n": 88,
+          "p50": 77.768,
+          "p95": 96.97
+        },
+        "packet_token_distribution": {
+          "n": 88,
+          "p50": 298.5,
+          "p95": 398
+        },
+        "outcomes": {
+          "clarify": 88
+        },
+        "verified_answers": 0,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "read": {
+        "correct": 20,
+        "gold_cite_observed": 20,
+        "gold_cite_packed": 19,
+        "all_gold_cites_packed": 19,
+        "reference_support_in_packet": 19,
+        "packet_tokens": 7952,
+        "planner_calls": 323,
+        "tool_calls": 235,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 88,
+        "latency_ms": {
+          "n": 88,
+          "p50": 1.605,
+          "p95": 4.497
+        },
+        "packet_token_distribution": {
+          "n": 88,
+          "p50": 84.0,
+          "p95": 280
+        },
+        "outcomes": {
+          "clarify": 88
+        },
+        "verified_answers": 0,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "agentic_rag": {
+        "correct": 20,
+        "gold_cite_observed": 41,
+        "gold_cite_packed": 40,
+        "all_gold_cites_packed": 40,
+        "reference_support_in_packet": 40,
+        "packet_tokens": 27390,
+        "planner_calls": 256,
+        "tool_calls": 168,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 168,
+        "first_dense_cite": 40,
+        "later_only_dense_cite": 1,
+        "later_only_dense_cite_packed": 0,
+        "n": 88,
+        "latency_ms": {
+          "n": 88,
+          "p50": 143.267,
+          "p95": 174.435
+        },
+        "packet_token_distribution": {
+          "n": 88,
+          "p50": 300.0,
+          "p95": 409
+        },
+        "outcomes": {
+          "clarify": 88
+        },
+        "verified_answers": 0,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "hybrid_read": {
+        "correct": 20,
+        "gold_cite_observed": 39,
+        "gold_cite_packed": 38,
+        "all_gold_cites_packed": 38,
+        "reference_support_in_packet": 38,
+        "packet_tokens": 27009,
+        "planner_calls": 323,
+        "tool_calls": 235,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 88,
+        "latency_ms": {
+          "n": 88,
+          "p50": 77.026,
+          "p95": 101.026
+        },
+        "packet_token_distribution": {
+          "n": 88,
+          "p50": 289.5,
+          "p95": 398
+        },
+        "outcomes": {
+          "clarify": 88
+        },
+        "verified_answers": 0,
+        "abstention_reasons": {},
+        "abstention_gate_reasons": {},
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      }
+    },
+    "complete_scope": {
+      "hybrid": {
+        "correct": 19,
+        "gold_cite_observed": 18,
+        "gold_cite_packed": 18,
+        "all_gold_cites_packed": 18,
+        "reference_support_in_packet": 18,
+        "packet_tokens": 5510,
+        "planner_calls": 0,
+        "tool_calls": 0,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 19,
+        "latency_ms": {
+          "n": 19,
+          "p50": 77.85,
+          "p95": 90.255
+        },
+        "packet_token_distribution": {
+          "n": 19,
+          "p50": 266,
+          "p95": 403
+        },
+        "outcomes": {
+          "answer": 18,
+          "abstain": 1
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {
+          "recoverable_evidence_gap": 1
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 1,
+          "wrong_unit": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "read": {
+        "correct": 19,
+        "gold_cite_observed": 18,
+        "gold_cite_packed": 18,
+        "all_gold_cites_packed": 18,
+        "reference_support_in_packet": 18,
+        "packet_tokens": 2959,
+        "planner_calls": 76,
+        "tool_calls": 57,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 19,
+        "latency_ms": {
+          "n": 19,
+          "p50": 2.545,
+          "p95": 5.555
+        },
+        "packet_token_distribution": {
+          "n": 19,
+          "p50": 159,
+          "p95": 291
+        },
+        "outcomes": {
+          "answer": 18,
+          "abstain": 1
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {
+          "read_exhausted": 1
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 1,
+          "wrong_unit": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "agentic_rag": {
+        "correct": 19,
+        "gold_cite_observed": 18,
+        "gold_cite_packed": 18,
+        "all_gold_cites_packed": 18,
+        "reference_support_in_packet": 18,
+        "packet_tokens": 5629,
+        "planner_calls": 57,
+        "tool_calls": 38,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 38,
+        "first_dense_cite": 18,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 19,
+        "latency_ms": {
+          "n": 19,
+          "p50": 146.403,
+          "p95": 198.619
+        },
+        "packet_token_distribution": {
+          "n": 19,
+          "p50": 277,
+          "p95": 443
+        },
+        "outcomes": {
+          "answer": 18,
+          "abstain": 1
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {
+          "read_exhausted": 1
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 1,
+          "wrong_unit": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      },
+      "hybrid_read": {
+        "correct": 19,
+        "gold_cite_observed": 18,
+        "gold_cite_packed": 18,
+        "all_gold_cites_packed": 18,
+        "reference_support_in_packet": 18,
+        "packet_tokens": 5524,
+        "planner_calls": 76,
+        "tool_calls": 57,
+        "model_tokens": 0,
+        "known_usd_micros": 0,
+        "dense_rounds": 0,
+        "first_dense_cite": 0,
+        "later_only_dense_cite": 0,
+        "later_only_dense_cite_packed": 0,
+        "n": 19,
+        "latency_ms": {
+          "n": 19,
+          "p50": 78.602,
+          "p95": 99.398
+        },
+        "packet_token_distribution": {
+          "n": 19,
+          "p50": 272,
+          "p95": 402
+        },
+        "outcomes": {
+          "answer": 18,
+          "abstain": 1
+        },
+        "verified_answers": 18,
+        "abstention_reasons": {
+          "read_exhausted": 1
+        },
+        "abstention_gate_reasons": {
+          "wrong_scope": 1,
+          "wrong_unit": 1
+        },
+        "operational_stops": {},
+        "unknown_usage": 0,
+        "model_tokens_per_attempt": 0.0,
+        "known_usd_micros_per_attempt": 0.0,
+        "wrong_answers": []
+      }
+    }
+  },
+  "paired_vs_hybrid": {
+    "all": {
+      "read": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "cpython-http/precondition"
+        ],
+        "citation_losses": [
+          "nasa-metric/mars-spin",
+          "nasa-metric/pluto-year",
+          "nist-codata/proton-mass",
+          "nist-codata/boltzmann",
+          "nist-codata/alpha-radius",
+          "nist-codata/fine-structure",
+          "nist-codata/avogadro",
+          "cpython-http/no-content",
+          "sqlite-limits/parameter-index",
+          "sqlite-limits/trigger-nesting",
+          "iana-ports/mail-tls",
+          "iana-ports/dhcp-v6-client",
+          "far-prompt-payment/fast-payment",
+          "far-prompt-payment/bad-fish",
+          "far-prompt-payment/dairy-return",
+          "far-prompt-payment/deemed-accepted",
+          "far-prompt-payment/postmark",
+          "aster-observatory/paraphrase",
+          "aster-observatory/equivalent-values",
+          "meridian-agreements/current-edition"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      },
+      "agentic_rag": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "nasa-metric/uranus-nearest",
+          "nist-codata/planck-constant",
+          "cpython-http/gateway-timeout",
+          "iana-ports/time"
+        ],
+        "citation_losses": [
+          "nist-codata/boltzmann",
+          "nist-codata/fine-structure"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      },
+      "hybrid_read": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "cpython-http/precondition"
+        ],
+        "citation_losses": [
+          "nist-codata/boltzmann"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      }
+    },
+    "answerable": {
+      "read": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "cpython-http/precondition"
+        ],
+        "citation_losses": [
+          "nasa-metric/mars-spin",
+          "nasa-metric/pluto-year",
+          "nist-codata/proton-mass",
+          "nist-codata/boltzmann",
+          "nist-codata/alpha-radius",
+          "nist-codata/fine-structure",
+          "nist-codata/avogadro",
+          "cpython-http/no-content",
+          "sqlite-limits/parameter-index",
+          "sqlite-limits/trigger-nesting",
+          "iana-ports/mail-tls",
+          "iana-ports/dhcp-v6-client",
+          "far-prompt-payment/fast-payment",
+          "far-prompt-payment/bad-fish",
+          "far-prompt-payment/dairy-return",
+          "far-prompt-payment/deemed-accepted",
+          "far-prompt-payment/postmark",
+          "aster-observatory/paraphrase",
+          "aster-observatory/equivalent-values",
+          "meridian-agreements/current-edition"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      },
+      "agentic_rag": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "nasa-metric/uranus-nearest",
+          "nist-codata/planck-constant",
+          "cpython-http/gateway-timeout",
+          "iana-ports/time"
+        ],
+        "citation_losses": [
+          "nist-codata/boltzmann",
+          "nist-codata/fine-structure"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      },
+      "hybrid_read": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "cpython-http/precondition"
+        ],
+        "citation_losses": [
+          "nist-codata/boltzmann"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      }
+    },
+    "d2_losses": {
+      "read": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "cpython-http/precondition"
+        ],
+        "citation_losses": [
+          "nasa-metric/mars-spin",
+          "nasa-metric/pluto-year",
+          "nist-codata/proton-mass",
+          "nist-codata/boltzmann",
+          "nist-codata/alpha-radius",
+          "nist-codata/fine-structure",
+          "nist-codata/avogadro",
+          "cpython-http/no-content",
+          "sqlite-limits/parameter-index",
+          "sqlite-limits/trigger-nesting",
+          "iana-ports/mail-tls",
+          "iana-ports/dhcp-v6-client",
+          "far-prompt-payment/fast-payment",
+          "far-prompt-payment/bad-fish",
+          "far-prompt-payment/dairy-return",
+          "far-prompt-payment/deemed-accepted",
+          "far-prompt-payment/postmark",
+          "aster-observatory/paraphrase",
+          "aster-observatory/equivalent-values",
+          "meridian-agreements/current-edition"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      },
+      "agentic_rag": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "nasa-metric/uranus-nearest",
+          "nist-codata/planck-constant",
+          "cpython-http/gateway-timeout",
+          "iana-ports/time"
+        ],
+        "citation_losses": [
+          "nist-codata/boltzmann",
+          "nist-codata/fine-structure"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      },
+      "hybrid_read": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "cpython-http/precondition"
+        ],
+        "citation_losses": [
+          "nist-codata/boltzmann"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      }
+    },
+    "incomplete_scope": {
+      "read": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "cpython-http/precondition"
+        ],
+        "citation_losses": [
+          "nasa-metric/mars-spin",
+          "nasa-metric/pluto-year",
+          "nist-codata/proton-mass",
+          "nist-codata/boltzmann",
+          "nist-codata/alpha-radius",
+          "nist-codata/fine-structure",
+          "nist-codata/avogadro",
+          "cpython-http/no-content",
+          "sqlite-limits/parameter-index",
+          "sqlite-limits/trigger-nesting",
+          "iana-ports/mail-tls",
+          "iana-ports/dhcp-v6-client",
+          "far-prompt-payment/fast-payment",
+          "far-prompt-payment/bad-fish",
+          "far-prompt-payment/dairy-return",
+          "far-prompt-payment/deemed-accepted",
+          "far-prompt-payment/postmark",
+          "aster-observatory/paraphrase",
+          "aster-observatory/equivalent-values",
+          "meridian-agreements/current-edition"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      },
+      "agentic_rag": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "nasa-metric/uranus-nearest",
+          "nist-codata/planck-constant",
+          "cpython-http/gateway-timeout",
+          "iana-ports/time"
+        ],
+        "citation_losses": [
+          "nist-codata/boltzmann",
+          "nist-codata/fine-structure"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      },
+      "hybrid_read": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [
+          "cpython-http/precondition"
+        ],
+        "citation_losses": [
+          "nist-codata/boltzmann"
+        ],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      }
+    },
+    "complete_scope": {
+      "read": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [],
+        "citation_losses": [],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      },
+      "agentic_rag": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [],
+        "citation_losses": [],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      },
+      "hybrid_read": {
+        "decision_gains": [],
+        "decision_losses": [],
+        "verified_rescues": [],
+        "verified_answers_lost": [],
+        "net_verified_rescues": 0,
+        "citation_gains": [],
+        "citation_losses": [],
+        "new_wrong_answers": [],
+        "extra_known_usd_micros": 0,
+        "known_usd_micros_per_net_rescue": null
+      }
+    }
+  },
+  "rag_later_only_citations": [
+    "nist-codata/fine-structure"
+  ],
+  "rag_later_only_citations_packed": [],
+  "d2_correct_lost": {
+    "hybrid": [
+      "nist-codata/dark-matter",
+      "far-prompt-payment/invoice-due"
+    ],
+    "read": [
+      "nist-codata/dark-matter",
+      "far-prompt-payment/invoice-due"
+    ],
+    "agentic_rag": [
+      "nist-codata/dark-matter",
+      "far-prompt-payment/invoice-due"
+    ],
+    "hybrid_read": [
+      "nist-codata/dark-matter",
+      "far-prompt-payment/invoice-due"
+    ]
+  }
+}
