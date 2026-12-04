@@ -1,0 +1,1196 @@
+{
+  "census-area": {
+    "sample-01": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "water area",
+        "period": "2010",
+        "section": "missouri",
+        "unit": "square kilometers",
+        "value_kind": "value"
+      },
+      "value": "2501",
+      "unit": "square kilometers",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          32,
+          7
+        ]
+      ]
+    },
+    "sample-02": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "coastal water area",
+        "period": "2010",
+        "section": "connecticut",
+        "unit": "square miles",
+        "value_kind": "value"
+      },
+      "value": "530",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          13,
+          10
+        ]
+      ]
+    },
+    "sample-03": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "land area",
+        "period": "2010",
+        "section": "maine",
+        "unit": "square kilometers",
+        "value_kind": "value"
+      },
+      "value": "79883",
+      "unit": "square kilometers",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          26,
+          5
+        ]
+      ]
+    },
+    "sample-04": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "inland water area",
+        "period": "2010",
+        "section": "georgia",
+        "unit": "square miles",
+        "value_kind": "value"
+      },
+      "value": "1412",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          17,
+          8
+        ]
+      ]
+    },
+    "sample-05": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "inland water area",
+        "period": "2010",
+        "section": "arkansas",
+        "unit": "square miles",
+        "value_kind": "value"
+      },
+      "value": "1143",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          10,
+          8
+        ]
+      ]
+    },
+    "sample-06": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "land area",
+        "period": "2010",
+        "section": "arizona",
+        "unit": "square kilometers",
+        "value_kind": "value"
+      },
+      "value": "294207",
+      "unit": "square kilometers",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          9,
+          5
+        ]
+      ]
+    },
+    "sample-07": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "territorial water area",
+        "period": "2010",
+        "section": "virginia",
+        "unit": "square miles",
+        "value_kind": "value"
+      },
+      "value": "438",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          53,
+          14
+        ]
+      ]
+    },
+    "sample-08": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "total area",
+        "period": "2010",
+        "section": "minnesota",
+        "unit": "square miles",
+        "value_kind": "total"
+      },
+      "value": "86936",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          30,
+          2
+        ]
+      ]
+    },
+    "sample-09": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "territorial water area",
+        "period": "2010",
+        "section": "washington",
+        "unit": "square miles",
+        "value_kind": "value"
+      },
+      "value": "660",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          54,
+          14
+        ]
+      ]
+    },
+    "sample-10": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "total area",
+        "period": "2010",
+        "section": "louisiana",
+        "unit": "square kilometers",
+        "value_kind": "total"
+      },
+      "value": "135659",
+      "unit": "square kilometers",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          25,
+          3
+        ]
+      ]
+    },
+    "sample-11": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "inland water area",
+        "period": "2010",
+        "section": "new jersey",
+        "unit": "square miles",
+        "value_kind": "value"
+      },
+      "value": "436",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          37,
+          8
+        ]
+      ]
+    },
+    "sample-12": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "inland water area",
+        "period": "2010",
+        "section": "nevada",
+        "unit": "square kilometers",
+        "value_kind": "value"
+      },
+      "value": "2048",
+      "unit": "square kilometers",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          35,
+          9
+        ]
+      ]
+    },
+    "sample-13": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "total area",
+        "period": "2010",
+        "section": "wisconsin",
+        "unit": "square miles",
+        "value_kind": "total"
+      },
+      "value": "65496",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          56,
+          2
+        ]
+      ]
+    },
+    "sample-14": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "water area",
+        "period": "2010",
+        "section": "iowa",
+        "unit": "square miles",
+        "value_kind": "value"
+      },
+      "value": "416",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          22,
+          6
+        ]
+      ]
+    },
+    "sample-15": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "land area",
+        "period": "2010",
+        "section": "oregon",
+        "unit": "square kilometers",
+        "value_kind": "value"
+      },
+      "value": "248608",
+      "unit": "square kilometers",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          44,
+          5
+        ]
+      ]
+    },
+    "sample-16": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "coastal water area",
+        "period": "2010",
+        "section": "texas",
+        "unit": "square miles",
+        "value_kind": "value"
+      },
+      "value": "401",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          50,
+          10
+        ]
+      ]
+    },
+    "sample-17": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "total area",
+        "period": "2010",
+        "section": "alaska",
+        "unit": "square miles",
+        "value_kind": "total"
+      },
+      "value": "665384",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          8,
+          2
+        ]
+      ]
+    },
+    "sample-18": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "water area",
+        "period": "2010",
+        "section": "maryland",
+        "unit": "square miles",
+        "value_kind": "value"
+      },
+      "value": "2699",
+      "unit": "square miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          27,
+          6
+        ]
+      ]
+    }
+  },
+  "fhwa-road-length": {
+    "sample-01": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural major collector mileage",
+        "period": "2023",
+        "section": "georgia",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "11655",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          13,
+          6
+        ]
+      ]
+    },
+    "sample-02": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "urban freeway and expressway mileage",
+        "period": "2023",
+        "section": "south dakota",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "22",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          44,
+          11
+        ]
+      ]
+    },
+    "sample-03": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "urban freeway and expressway mileage",
+        "period": "2023",
+        "section": "arizona",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "253",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          5,
+          11
+        ]
+      ]
+    },
+    "sample-04": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural interstate mileage",
+        "period": "2023",
+        "section": "missouri",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "841",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          28,
+          2
+        ]
+      ]
+    },
+    "sample-05": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural minor arterial mileage",
+        "period": "2023",
+        "section": "alaska",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "431",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          4,
+          5
+        ]
+      ]
+    },
+    "sample-06": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "urban major collector mileage",
+        "period": "2023",
+        "section": "north dakota",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "405",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          37,
+          14
+        ]
+      ]
+    },
+    "sample-07": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural local road mileage",
+        "period": "2023",
+        "section": "hawaii",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "1025",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          14,
+          8
+        ]
+      ]
+    },
+    "sample-08": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural principal arterial mileage",
+        "period": "2023",
+        "section": "massachusetts",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "105",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          24,
+          4
+        ]
+      ]
+    },
+    "sample-09": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural local road mileage",
+        "period": "2023",
+        "section": "oregon",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "42469",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          40,
+          8
+        ]
+      ]
+    },
+    "sample-10": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "urban principal arterial mileage",
+        "period": "2023",
+        "section": "new york",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "3159",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          35,
+          12
+        ]
+      ]
+    },
+    "sample-11": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural road mileage",
+        "period": "2023",
+        "section": "delaware",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "2857",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          10,
+          9
+        ]
+      ]
+    },
+    "sample-12": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural interstate mileage",
+        "period": "2023",
+        "section": "texas",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "1967",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          46,
+          2
+        ]
+      ]
+    },
+    "sample-13": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural local road mileage",
+        "period": "2023",
+        "section": "maine",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "12222",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          22,
+          8
+        ]
+      ]
+    },
+    "sample-14": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "total public road length",
+        "period": "2023",
+        "section": "idaho",
+        "unit": "miles",
+        "value_kind": "total"
+      },
+      "value": "59861",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          15,
+          18
+        ]
+      ]
+    },
+    "sample-15": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "urban principal arterial mileage",
+        "period": "2023",
+        "section": "rhode island",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "342",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          42,
+          12
+        ]
+      ]
+    },
+    "sample-16": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural interstate mileage",
+        "period": "2023",
+        "section": "new mexico",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "844",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          34,
+          2
+        ]
+      ]
+    },
+    "sample-17": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural minor collector mileage",
+        "period": "2023",
+        "section": "nevada",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "2500",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          31,
+          7
+        ]
+      ]
+    },
+    "sample-18": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural principal arterial mileage",
+        "period": "2023",
+        "section": "vermont",
+        "unit": "miles",
+        "value_kind": "value"
+      },
+      "value": "329",
+      "unit": "miles",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          48,
+          4
+        ]
+      ]
+    }
+  },
+  "eia-electricity-sales": {
+    "sample-01": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2025",
+        "section": "west virginia",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "8014",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          37,
+          4
+        ]
+      ]
+    },
+    "sample-02": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2024",
+        "section": "alabama",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "22862",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          39,
+          5
+        ]
+      ]
+    },
+    "sample-03": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "all sectors electricity sales",
+        "period": "2024",
+        "section": "oregon",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "59681",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          59,
+          11
+        ]
+      ]
+    },
+    "sample-04": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "all sectors electricity sales",
+        "period": "2024",
+        "section": "hawaii",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "8952",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          63,
+          11
+        ]
+      ]
+    },
+    "sample-05": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "transportation electricity sales",
+        "period": "2025",
+        "section": "massachusetts",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "301",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          6,
+          8
+        ]
+      ]
+    },
+    "sample-06": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "residential electricity sales",
+        "period": "2024",
+        "section": "california",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "85851",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          58,
+          3
+        ]
+      ]
+    },
+    "sample-07": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "residential electricity sales",
+        "period": "2024",
+        "section": "minnesota",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "22063",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          23,
+          3
+        ]
+      ]
+    },
+    "sample-08": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "all sectors electricity sales",
+        "period": "2025",
+        "section": "vermont",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "5487",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          9,
+          10
+        ]
+      ]
+    },
+    "sample-09": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2025",
+        "section": "connecticut",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "11633",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          4,
+          4
+        ]
+      ]
+    },
+    "sample-10": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "residential electricity sales",
+        "period": "2024",
+        "section": "kansas",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "13840",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          22,
+          3
+        ]
+      ]
+    },
+    "sample-11": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2024",
+        "section": "south dakota",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "5111",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          27,
+          5
+        ]
+      ]
+    },
+    "sample-12": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "residential electricity sales",
+        "period": "2025",
+        "section": "nevada",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "13905",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          53,
+          2
+        ]
+      ]
+    },
+    "sample-13": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "industrial electricity sales",
+        "period": "2025",
+        "section": "iowa",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "30233",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          21,
+          6
+        ]
+      ]
+    },
+    "sample-14": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "residential electricity sales",
+        "period": "2024",
+        "section": "colorado",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "20694",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          50,
+          3
+        ]
+      ]
+    },
+    "sample-15": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "transportation electricity sales",
+        "period": "2024",
+        "section": "oklahoma",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "0",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          46,
+          9
+        ]
+      ]
+    },
+    "sample-16": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "industrial electricity sales",
+        "period": "2025",
+        "section": "rhode island",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "628",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          8,
+          6
+        ]
+      ]
+    },
+    "sample-17": {
+      "tag": "paraphrase",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "all sectors electricity sales",
+        "period": "2024",
+        "section": "new jersey",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "73531",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          11,
+          11
+        ]
+      ]
+    },
+    "sample-18": {
+      "tag": "literal",
+      "outcome": "answer",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "commercial electricity sales",
+        "period": "2025",
+        "section": "louisiana",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      },
+      "value": "23994",
+      "unit": "thousand megawatt hours",
+      "tolerance": "0",
+      "citations": [
+        [
+          1,
+          45,
+          4
+        ]
+      ]
+    }
+  }
+}

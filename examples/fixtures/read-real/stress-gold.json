@@ -1,0 +1,44 @@
+{
+  "census-area-partial": {
+    "partial": {
+      "tag": "partial-provenance-mutation",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "census bureau",
+        "concept": "land area",
+        "period": "2010",
+        "section": "alabama",
+        "unit": "square miles",
+        "value_kind": "value"
+      }
+    }
+  },
+  "fhwa-road-length-partial": {
+    "partial": {
+      "tag": "partial-provenance-mutation",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "federal highway administration",
+        "concept": "rural road mileage",
+        "period": "2023",
+        "section": "alabama",
+        "unit": "miles",
+        "value_kind": "value"
+      }
+    }
+  },
+  "eia-electricity-sales-partial": {
+    "partial": {
+      "tag": "partial-provenance-mutation",
+      "outcome": "abstain",
+      "scope": {
+        "entity": "energy information administration",
+        "concept": "residential electricity sales",
+        "period": "2025",
+        "section": "connecticut",
+        "unit": "thousand megawatt hours",
+        "value_kind": "value"
+      }
+    }
+  }
+}

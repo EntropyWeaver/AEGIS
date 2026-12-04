@@ -1,0 +1,25 @@
+{
+  "schema": "aegis-read-bank-freeze-v1",
+  "base": "7f9f0f89b08e603f8e4dc5efab10c80f32f1621c",
+  "seed": 224057,
+  "sampling": "18 states per table, one eligible numeric cell per sampled state, styles shuffled before retrieval",
+  "sha256": {
+    "real.json.gz": "9fab8a165dc4ea96c8bb8afd9b5c34de499cd0e1e69471128d182f4c5247271b",
+    "real-gold.json": "db4bc0ca26768563c01cfe3bf50ffbff869d1661df111cde9ca01996ac25f4e3",
+    "stress.json.gz": "e7d31343473eb6b1668cd9475513c80ce4a1e481feb8da7c21e2fd9c81b17243",
+    "stress-gold.json": "124082f517e86b6ff5a35b02db6155f6f1c020e8b2765f15dc589e7d562a6126",
+    "source-tables.json.gz": "d225ee2cb58d40ea045cef45f1b142ae10e78c047f613a95a04494aa19a2977c"
+  },
+  "families": {
+    "real": [
+      "census-area",
+      "fhwa-road-length",
+      "eia-electricity-sales"
+    ],
+    "stress": [
+      "census-area-partial",
+      "fhwa-road-length-partial",
+      "eia-electricity-sales-partial"
+    ]
+  }
+}

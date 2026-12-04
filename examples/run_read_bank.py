@@ -1,6 +1,7 @@
 """Replay a frozen READ bank. References are opened by the evaluator only."""
 
 import argparse
+import gzip
 import json
 from collections import Counter
 from dataclasses import asdict
@@ -18,17 +19,21 @@ ARMS = ("hybrid", "hybrid_read")
 SCHEMA = "aegis-read-bank-v1"
 
 
-def frozen_bank(split):
-    manifest = json.loads((BANK / "freeze.json").read_bytes())
-    path = BANK / f"{split}.json"
+def frozen_bank(split, bank_dir=BANK):
+    manifest = json.loads((bank_dir / "freeze.json").read_bytes())
+    path = bank_dir / f"{split}.json"
+    if not path.is_file():
+        path = path.with_suffix(".json.gz")
     if sha(path) != manifest["sha256"][path.name]:
         raise ValueError(f"{split} inputs changed after freeze")
-    data = json.loads(path.read_bytes())
+    content = gzip.decompress(path.read_bytes()) if path.suffix == ".gz" else path.read_bytes()
+    data = json.loads(content)
     if data["schema"] != SCHEMA or data["split"] != split:
         raise ValueError("Unexpected bank input")
     families = [doc["family"] for doc in data["documents"]]
-    if families != manifest["families"][split] or set(families) & set(manifest["families"][
-            "sealed" if split == "development" else "development"]):
+    other_families = {family for name, assigned in manifest["families"].items()
+                      if name != split for family in assigned}
+    if families != manifest["families"][split] or set(families) & other_families:
         raise ValueError("Family split differs from the frozen assignment")
     for doc in data["documents"]:
         if any(set(case) != {"id", "text"} for case in doc["cases"]):
@@ -47,8 +52,8 @@ def emit(record, stream):
     print(json.dumps(record, ensure_ascii=False, separators=(",", ":")), file=stream, flush=True)
 
 
-def replay(split, model_path, output):
-    _, path, bank = frozen_bank(split)
+def replay(split, model_path, output, bank_dir=BANK):
+    _, path, bank = frozen_bank(split, bank_dir)
     weights = sha(model_path / "model.safetensors")
     if weights != WEIGHTS_SHA256:
         raise ValueError("Unexpected BGE checkpoint")
@@ -71,11 +76,11 @@ def replay(split, model_path, output):
                       "snapshot_sha256": snapshot.sha256, "arms": runs}, stream)
 
 
-def evaluate(split, raw_path, output):
+def evaluate(split, raw_path, output, bank_dir=BANK):
     from examples.evaluate_read_ablation5 import aggregate, compare, score
 
-    freeze, path, bank = frozen_bank(split)
-    references = BANK / f"{split}-gold.json"
+    freeze, path, bank = frozen_bank(split, bank_dir)
+    references = bank_dir / f"{split}-gold.json"
     if sha(references) != freeze["sha256"][references.name]:
         raise ValueError("Evaluation references changed after freeze")
     gold = json.loads(references.read_bytes())
@@ -152,7 +157,8 @@ def evaluate(split, raw_path, output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("replay", "evaluate"))
-    parser.add_argument("--split", choices=("development", "sealed"), required=True)
+    parser.add_argument("--split", choices=("development", "sealed", "real", "stress"), required=True)
+    parser.add_argument("--bank-dir", type=Path, default=BANK)
     parser.add_argument("--raw", type=Path, required=True)
     parser.add_argument("--out", type=Path)
     parser.add_argument("--model-path", type=Path)
@@ -160,11 +166,11 @@ def main():
     if args.action == "replay":
         if args.model_path is None:
             parser.error("Replay requires --model-path")
-        replay(args.split, args.model_path, args.raw)
+        replay(args.split, args.model_path, args.raw, args.bank_dir)
     else:
         if args.out is None:
             parser.error("Evaluation requires --out")
-        evaluate(args.split, args.raw, args.out)
+        evaluate(args.split, args.raw, args.out, args.bank_dir)
 
 
 if __name__ == "__main__":
