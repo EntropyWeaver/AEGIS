@@ -1,0 +1,5616 @@
+{
+  "reordered": [
+    {
+      "id": "archive-conditioning/cross-reference-1",
+      "old": {
+        "page": 8,
+        "line": 22,
+        "column": 1
+      },
+      "new": {
+        "page": 9,
+        "line": 71,
+        "column": 1
+      },
+      "variants": {
+        "first": {
+          "run": {
+            "scope": {
+              "entity": "archive records",
+              "concept": "drying interval",
+              "period": "edition 5",
+              "section": "vault marigold",
+              "unit": "hours",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 78.703895,
+            "resolve_ms": 0.384236,
+            "outcome": "abstain",
+            "reason": "recoverable_evidence_gap",
+            "gate": "fail",
+            "gate_reasons": [
+              "wrong_scope"
+            ],
+            "observed_gate": "fail",
+            "observed_gate_reasons": [
+              "wrong_scope"
+            ],
+            "fact": null,
+            "packet": {
+              "observed": [
+                {
+                  "page": 9,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 8,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 8,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 61,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 9,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 8,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 8,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 70,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 306
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 75.005069,
+                "bm25_ms": 0.593276,
+                "bge_ms": 69.226105,
+                "fusion_ms": 0.248409,
+                "raw_packet_tokens": 314,
+                "seeds": [
+                  {
+                    "page": 9,
+                    "line": 64,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 63,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 65,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 70,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 61,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "drying interval",
+          "candidates": [
+            {
+              "page": 8,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 8,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 8,
+            "line": 22,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 8,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 8,
+              "line": 24,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 4.100916
+        },
+        "scope": {
+          "run": {
+            "scope": {
+              "entity": "archive records",
+              "concept": "drying interval",
+              "period": "edition 5",
+              "section": "vault marigold",
+              "unit": "hours",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 78.703895,
+            "resolve_ms": 0.384236,
+            "outcome": "answer",
+            "reason": "evidence_verified",
+            "gate": "pass",
+            "gate_reasons": [
+              "supported"
+            ],
+            "observed_gate": "pass",
+            "observed_gate_reasons": [
+              "supported"
+            ],
+            "fact": {
+              "value": "18",
+              "unit": "hours",
+              "citations": [
+                {
+                  "document_id": "archive-conditioning",
+                  "snapshot_sha256": "47bc8a9bdd204b92f9a40f55ca35d9f3468d771bd2aeb43d55ce748fc596b5af",
+                  "address": {
+                    "page": 9,
+                    "line": 71,
+                    "column": 1
+                  },
+                  "text": "18"
+                }
+              ]
+            },
+            "packet": {
+              "observed": [
+                {
+                  "page": 9,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 61,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 9,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 60,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 307
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 75.005069,
+                "bm25_ms": 0.593276,
+                "bge_ms": 69.226105,
+                "fusion_ms": 0.248409,
+                "raw_packet_tokens": 314,
+                "seeds": [
+                  {
+                    "page": 9,
+                    "line": 64,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 63,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 65,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 70,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 61,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "drying interval",
+          "candidates": [
+            {
+              "page": 8,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 8,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 9,
+            "line": 71,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 9,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 4.694405
+        }
+      },
+      "scores": {
+        "first": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": false,
+          "outcome": "abstain",
+          "reason": "recoverable_evidence_gap",
+          "gate_reasons": [
+            "wrong_scope"
+          ],
+          "observed_gate_reasons": [
+            "wrong_scope"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": false,
+          "gold_cite_packed": false,
+          "all_gold_cites_packed": false,
+          "reference_support_in_packet": false,
+          "elapsed_ms": 78.703895,
+          "packet_tokens": 306,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        },
+        "scope": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": true,
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": true,
+          "gold_cite_packed": true,
+          "all_gold_cites_packed": true,
+          "reference_support_in_packet": true,
+          "elapsed_ms": 78.703895,
+          "packet_tokens": 307,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        }
+      }
+    },
+    {
+      "id": "archive-conditioning/cross-reference-2",
+      "old": {
+        "page": 11,
+        "line": 22,
+        "column": 1
+      },
+      "new": {
+        "page": 12,
+        "line": 71,
+        "column": 1
+      },
+      "variants": {
+        "first": {
+          "run": {
+            "scope": {
+              "entity": "archive records",
+              "concept": "circulation hold",
+              "period": "edition 5",
+              "section": "vault marigold",
+              "unit": "hours",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 73.064155,
+            "resolve_ms": 0.509457,
+            "outcome": "abstain",
+            "reason": "recoverable_evidence_gap",
+            "gate": "fail",
+            "gate_reasons": [
+              "wrong_scope"
+            ],
+            "observed_gate": "fail",
+            "observed_gate_reasons": [
+              "wrong_scope"
+            ],
+            "fact": null,
+            "packet": {
+              "observed": [
+                {
+                  "page": 12,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 11,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 11,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 62,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 12,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 11,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 11,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 70,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 320
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 68.695826,
+                "bm25_ms": 0.476592,
+                "bge_ms": 63.4555,
+                "fusion_ms": 0.271268,
+                "raw_packet_tokens": 330,
+                "seeds": [
+                  {
+                    "page": 12,
+                    "line": 64,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 63,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 61,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 70,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 62,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "circulation hold",
+          "candidates": [
+            {
+              "page": 11,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 11,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 11,
+            "line": 22,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 11,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 11,
+              "line": 24,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.751735
+        },
+        "scope": {
+          "run": {
+            "scope": {
+              "entity": "archive records",
+              "concept": "circulation hold",
+              "period": "edition 5",
+              "section": "vault marigold",
+              "unit": "hours",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 73.064155,
+            "resolve_ms": 0.509457,
+            "outcome": "answer",
+            "reason": "evidence_verified",
+            "gate": "pass",
+            "gate_reasons": [
+              "supported"
+            ],
+            "observed_gate": "pass",
+            "observed_gate_reasons": [
+              "supported"
+            ],
+            "fact": {
+              "value": "23",
+              "unit": "hours",
+              "citations": [
+                {
+                  "document_id": "archive-conditioning",
+                  "snapshot_sha256": "2faeec8d774a392826fc8e8a495ab943c94df61a4e0782798c3b64fabe0bfcf7",
+                  "address": {
+                    "page": 12,
+                    "line": 71,
+                    "column": 1
+                  },
+                  "text": "23"
+                }
+              ]
+            },
+            "packet": {
+              "observed": [
+                {
+                  "page": 12,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 62,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 12,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 68,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 321
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 68.695826,
+                "bm25_ms": 0.476592,
+                "bge_ms": 63.4555,
+                "fusion_ms": 0.271268,
+                "raw_packet_tokens": 330,
+                "seeds": [
+                  {
+                    "page": 12,
+                    "line": 64,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 63,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 61,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 70,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 62,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "circulation hold",
+          "candidates": [
+            {
+              "page": 11,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 11,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 12,
+            "line": 71,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 12,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.894394
+        }
+      },
+      "scores": {
+        "first": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": false,
+          "outcome": "abstain",
+          "reason": "recoverable_evidence_gap",
+          "gate_reasons": [
+            "wrong_scope"
+          ],
+          "observed_gate_reasons": [
+            "wrong_scope"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": false,
+          "gold_cite_packed": false,
+          "all_gold_cites_packed": false,
+          "reference_support_in_packet": false,
+          "elapsed_ms": 73.064155,
+          "packet_tokens": 320,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        },
+        "scope": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": true,
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": true,
+          "gold_cite_packed": true,
+          "all_gold_cites_packed": true,
+          "reference_support_in_packet": true,
+          "elapsed_ms": 73.064155,
+          "packet_tokens": 321,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        }
+      }
+    },
+    {
+      "id": "archive-conditioning/cross-reference-3",
+      "old": {
+        "page": 14,
+        "line": 22,
+        "column": 1
+      },
+      "new": {
+        "page": 15,
+        "line": 71,
+        "column": 1
+      },
+      "variants": {
+        "first": {
+          "run": {
+            "scope": {
+              "entity": "archive records",
+              "concept": "settling delay",
+              "period": "edition 5",
+              "section": "vault marigold",
+              "unit": "hours",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 76.085193,
+            "resolve_ms": 0.433383,
+            "outcome": "abstain",
+            "reason": "recoverable_evidence_gap",
+            "gate": "fail",
+            "gate_reasons": [
+              "wrong_scope"
+            ],
+            "observed_gate": "fail",
+            "observed_gate_reasons": [
+              "wrong_scope"
+            ],
+            "fact": null,
+            "packet": {
+              "observed": [
+                {
+                  "page": 15,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 14,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 14,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 65,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 15,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 14,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 14,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 70,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 320
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 72.682697,
+                "bm25_ms": 0.516318,
+                "bge_ms": 68.073963,
+                "fusion_ms": 0.187545,
+                "raw_packet_tokens": 330,
+                "seeds": [
+                  {
+                    "page": 15,
+                    "line": 64,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 63,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 70,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 65,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "settling delay",
+          "candidates": [
+            {
+              "page": 14,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 14,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 14,
+            "line": 22,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 14,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 14,
+              "line": 24,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.725711
+        },
+        "scope": {
+          "run": {
+            "scope": {
+              "entity": "archive records",
+              "concept": "settling delay",
+              "period": "edition 5",
+              "section": "vault marigold",
+              "unit": "hours",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 76.085193,
+            "resolve_ms": 0.433383,
+            "outcome": "answer",
+            "reason": "evidence_verified",
+            "gate": "pass",
+            "gate_reasons": [
+              "supported"
+            ],
+            "observed_gate": "pass",
+            "observed_gate_reasons": [
+              "supported"
+            ],
+            "fact": {
+              "value": "28",
+              "unit": "hours",
+              "citations": [
+                {
+                  "document_id": "archive-conditioning",
+                  "snapshot_sha256": "de7191c0bf9618b98b40c2c0787e1ee8db72a8ef09a84cee146946384b7ff0e7",
+                  "address": {
+                    "page": 15,
+                    "line": 71,
+                    "column": 1
+                  },
+                  "text": "28"
+                }
+              ]
+            },
+            "packet": {
+              "observed": [
+                {
+                  "page": 15,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 65,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 15,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 66,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 321
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 72.682697,
+                "bm25_ms": 0.516318,
+                "bge_ms": 68.073963,
+                "fusion_ms": 0.187545,
+                "raw_packet_tokens": 330,
+                "seeds": [
+                  {
+                    "page": 15,
+                    "line": 64,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 63,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 70,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 65,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "settling delay",
+          "candidates": [
+            {
+              "page": 14,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 14,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 15,
+            "line": 71,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 15,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 4.347663
+        }
+      },
+      "scores": {
+        "first": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": false,
+          "outcome": "abstain",
+          "reason": "recoverable_evidence_gap",
+          "gate_reasons": [
+            "wrong_scope"
+          ],
+          "observed_gate_reasons": [
+            "wrong_scope"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": false,
+          "gold_cite_packed": false,
+          "all_gold_cites_packed": false,
+          "reference_support_in_packet": false,
+          "elapsed_ms": 76.085193,
+          "packet_tokens": 320,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        },
+        "scope": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": true,
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": true,
+          "gold_cite_packed": true,
+          "all_gold_cites_packed": true,
+          "reference_support_in_packet": true,
+          "elapsed_ms": 76.085193,
+          "packet_tokens": 321,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        }
+      }
+    },
+    {
+      "id": "archive-conditioning/cross-reference-4",
+      "old": {
+        "page": 17,
+        "line": 22,
+        "column": 1
+      },
+      "new": {
+        "page": 18,
+        "line": 71,
+        "column": 1
+      },
+      "variants": {
+        "first": {
+          "run": {
+            "scope": {
+              "entity": "archive records",
+              "concept": "humidification pulse",
+              "period": "edition 5",
+              "section": "vault marigold",
+              "unit": "hours",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 81.578526,
+            "resolve_ms": 0.449729,
+            "outcome": "abstain",
+            "reason": "recoverable_evidence_gap",
+            "gate": "fail",
+            "gate_reasons": [
+              "wrong_scope"
+            ],
+            "observed_gate": "fail",
+            "observed_gate_reasons": [
+              "wrong_scope"
+            ],
+            "fact": null,
+            "packet": {
+              "observed": [
+                {
+                  "page": 18,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 17,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 17,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 67,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 70,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 18,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 17,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 17,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 67,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 328
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 77.991874,
+                "bm25_ms": 0.568085,
+                "bge_ms": 72.559639,
+                "fusion_ms": 0.138167,
+                "raw_packet_tokens": 338,
+                "seeds": [
+                  {
+                    "page": 18,
+                    "line": 64,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 63,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 67,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 70,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "humidification pulse",
+          "candidates": [
+            {
+              "page": 17,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 17,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 17,
+            "line": 22,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 17,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 17,
+              "line": 24,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 4.166839
+        },
+        "scope": {
+          "run": {
+            "scope": {
+              "entity": "archive records",
+              "concept": "humidification pulse",
+              "period": "edition 5",
+              "section": "vault marigold",
+              "unit": "hours",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 81.578526,
+            "resolve_ms": 0.449729,
+            "outcome": "answer",
+            "reason": "evidence_verified",
+            "gate": "pass",
+            "gate_reasons": [
+              "supported"
+            ],
+            "observed_gate": "pass",
+            "observed_gate_reasons": [
+              "supported"
+            ],
+            "fact": {
+              "value": "33",
+              "unit": "hours",
+              "citations": [
+                {
+                  "document_id": "archive-conditioning",
+                  "snapshot_sha256": "f877a09b6af068bf1ec078866eec4a2c6da66f4f46c8834e84a7a12bc276bfca",
+                  "address": {
+                    "page": 18,
+                    "line": 71,
+                    "column": 1
+                  },
+                  "text": "33"
+                }
+              ]
+            },
+            "packet": {
+              "observed": [
+                {
+                  "page": 18,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 67,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 66,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 18,
+                  "line": 64,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 68,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 329
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 77.991874,
+                "bm25_ms": 0.568085,
+                "bge_ms": 72.559639,
+                "fusion_ms": 0.138167,
+                "raw_packet_tokens": 338,
+                "seeds": [
+                  {
+                    "page": 18,
+                    "line": 64,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 63,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 67,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 70,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "humidification pulse",
+          "candidates": [
+            {
+              "page": 17,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 17,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 18,
+            "line": 71,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 18,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.474968
+        }
+      },
+      "scores": {
+        "first": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": false,
+          "outcome": "abstain",
+          "reason": "recoverable_evidence_gap",
+          "gate_reasons": [
+            "wrong_scope"
+          ],
+          "observed_gate_reasons": [
+            "wrong_scope"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": false,
+          "gold_cite_packed": false,
+          "all_gold_cites_packed": false,
+          "reference_support_in_packet": false,
+          "elapsed_ms": 81.578526,
+          "packet_tokens": 328,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        },
+        "scope": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": true,
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": true,
+          "gold_cite_packed": true,
+          "all_gold_cites_packed": true,
+          "reference_support_in_packet": true,
+          "elapsed_ms": 81.578526,
+          "packet_tokens": 329,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        }
+      }
+    },
+    {
+      "id": "ferry-turnaround/cross-reference-1",
+      "old": {
+        "page": 8,
+        "line": 22,
+        "column": 1
+      },
+      "new": {
+        "page": 9,
+        "line": 71,
+        "column": 1
+      },
+      "variants": {
+        "first": {
+          "run": {
+            "scope": {
+              "entity": "ferry records",
+              "concept": "boarding interval",
+              "period": "edition 6",
+              "section": "berth tern",
+              "unit": "minutes",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 82.394374,
+            "resolve_ms": 0.422561,
+            "outcome": "abstain",
+            "reason": "recoverable_evidence_gap",
+            "gate": "fail",
+            "gate_reasons": [
+              "wrong_scope"
+            ],
+            "observed_gate": "fail",
+            "observed_gate_reasons": [
+              "wrong_scope"
+            ],
+            "fact": null,
+            "packet": {
+              "observed": [
+                {
+                  "page": 9,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 8,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 8,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 67,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 63,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 9,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 8,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 8,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 67,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 66,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 321
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 78.749575,
+                "bm25_ms": 0.481409,
+                "bge_ms": 73.365109,
+                "fusion_ms": 0.153214,
+                "raw_packet_tokens": 330,
+                "seeds": [
+                  {
+                    "page": 9,
+                    "line": 65,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 61,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 67,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 63,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "boarding interval",
+          "candidates": [
+            {
+              "page": 8,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 8,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 8,
+            "line": 22,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 8,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 8,
+              "line": 24,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.719732
+        },
+        "scope": {
+          "run": {
+            "scope": {
+              "entity": "ferry records",
+              "concept": "boarding interval",
+              "period": "edition 6",
+              "section": "berth tern",
+              "unit": "minutes",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 82.394374,
+            "resolve_ms": 0.422561,
+            "outcome": "answer",
+            "reason": "evidence_verified",
+            "gate": "pass",
+            "gate_reasons": [
+              "supported"
+            ],
+            "observed_gate": "pass",
+            "observed_gate_reasons": [
+              "supported"
+            ],
+            "fact": {
+              "value": "18",
+              "unit": "minutes",
+              "citations": [
+                {
+                  "document_id": "ferry-turnaround",
+                  "snapshot_sha256": "b7aa955a6d7337b9d117df1ea324fdcf035155f77feee2d56f975045ddb57bd7",
+                  "address": {
+                    "page": 9,
+                    "line": 71,
+                    "column": 1
+                  },
+                  "text": "18"
+                }
+              ]
+            },
+            "packet": {
+              "observed": [
+                {
+                  "page": 9,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 67,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 63,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 9,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 9,
+                  "line": 67,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 321
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 78.749575,
+                "bm25_ms": 0.481409,
+                "bge_ms": 73.365109,
+                "fusion_ms": 0.153214,
+                "raw_packet_tokens": 330,
+                "seeds": [
+                  {
+                    "page": 9,
+                    "line": 65,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 61,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 67,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 9,
+                    "line": 63,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "boarding interval",
+          "candidates": [
+            {
+              "page": 8,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 8,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 9,
+            "line": 71,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 9,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 9,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.369636
+        }
+      },
+      "scores": {
+        "first": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": false,
+          "outcome": "abstain",
+          "reason": "recoverable_evidence_gap",
+          "gate_reasons": [
+            "wrong_scope"
+          ],
+          "observed_gate_reasons": [
+            "wrong_scope"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": false,
+          "gold_cite_packed": false,
+          "all_gold_cites_packed": false,
+          "reference_support_in_packet": false,
+          "elapsed_ms": 82.394374,
+          "packet_tokens": 321,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        },
+        "scope": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": true,
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": true,
+          "gold_cite_packed": true,
+          "all_gold_cites_packed": true,
+          "reference_support_in_packet": true,
+          "elapsed_ms": 82.394374,
+          "packet_tokens": 321,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        }
+      }
+    },
+    {
+      "id": "ferry-turnaround/cross-reference-2",
+      "old": {
+        "page": 11,
+        "line": 22,
+        "column": 1
+      },
+      "new": {
+        "page": 12,
+        "line": 71,
+        "column": 1
+      },
+      "variants": {
+        "first": {
+          "run": {
+            "scope": {
+              "entity": "ferry records",
+              "concept": "ramp dwell",
+              "period": "edition 6",
+              "section": "berth tern",
+              "unit": "minutes",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 133.36479,
+            "resolve_ms": 1.861885,
+            "outcome": "abstain",
+            "reason": "recoverable_evidence_gap",
+            "gate": "fail",
+            "gate_reasons": [
+              "wrong_scope"
+            ],
+            "observed_gate": "fail",
+            "observed_gate_reasons": [
+              "wrong_scope"
+            ],
+            "fact": null,
+            "packet": {
+              "observed": [
+                {
+                  "page": 12,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 11,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 11,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 67,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 64,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 12,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 11,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 11,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 67,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 321
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 128.470981,
+                "bm25_ms": 4.66678,
+                "bge_ms": 117.133308,
+                "fusion_ms": 0.322077,
+                "raw_packet_tokens": 330,
+                "seeds": [
+                  {
+                    "page": 12,
+                    "line": 65,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 67,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 61,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 64,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "ramp dwell",
+          "candidates": [
+            {
+              "page": 11,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 11,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 11,
+            "line": 22,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 11,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 11,
+              "line": 24,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.562869
+        },
+        "scope": {
+          "run": {
+            "scope": {
+              "entity": "ferry records",
+              "concept": "ramp dwell",
+              "period": "edition 6",
+              "section": "berth tern",
+              "unit": "minutes",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 133.36479,
+            "resolve_ms": 1.861885,
+            "outcome": "answer",
+            "reason": "evidence_verified",
+            "gate": "pass",
+            "gate_reasons": [
+              "supported"
+            ],
+            "observed_gate": "pass",
+            "observed_gate_reasons": [
+              "supported"
+            ],
+            "fact": {
+              "value": "23",
+              "unit": "minutes",
+              "citations": [
+                {
+                  "document_id": "ferry-turnaround",
+                  "snapshot_sha256": "e9529db73b265c5e080d3106e258ec224fa8aa9e86d4e0ee1d581c37447baa60",
+                  "address": {
+                    "page": 12,
+                    "line": 71,
+                    "column": 1
+                  },
+                  "text": "23"
+                }
+              ]
+            },
+            "packet": {
+              "observed": [
+                {
+                  "page": 12,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 67,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 64,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 12,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 12,
+                  "line": 66,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 321
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 128.470981,
+                "bm25_ms": 4.66678,
+                "bge_ms": 117.133308,
+                "fusion_ms": 0.322077,
+                "raw_packet_tokens": 330,
+                "seeds": [
+                  {
+                    "page": 12,
+                    "line": 65,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 67,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 61,
+                    "column": 1
+                  },
+                  {
+                    "page": 12,
+                    "line": 64,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "ramp dwell",
+          "candidates": [
+            {
+              "page": 11,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 11,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 12,
+            "line": 71,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 12,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 12,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.405118
+        }
+      },
+      "scores": {
+        "first": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": false,
+          "outcome": "abstain",
+          "reason": "recoverable_evidence_gap",
+          "gate_reasons": [
+            "wrong_scope"
+          ],
+          "observed_gate_reasons": [
+            "wrong_scope"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": false,
+          "gold_cite_packed": false,
+          "all_gold_cites_packed": false,
+          "reference_support_in_packet": false,
+          "elapsed_ms": 133.36479,
+          "packet_tokens": 321,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        },
+        "scope": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": true,
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": true,
+          "gold_cite_packed": true,
+          "all_gold_cites_packed": true,
+          "reference_support_in_packet": true,
+          "elapsed_ms": 133.36479,
+          "packet_tokens": 321,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        }
+      }
+    },
+    {
+      "id": "ferry-turnaround/cross-reference-3",
+      "old": {
+        "page": 14,
+        "line": 22,
+        "column": 1
+      },
+      "new": {
+        "page": 15,
+        "line": 71,
+        "column": 1
+      },
+      "variants": {
+        "first": {
+          "run": {
+            "scope": {
+              "entity": "ferry records",
+              "concept": "departure hold",
+              "period": "edition 6",
+              "section": "berth tern",
+              "unit": "minutes",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 85.115899,
+            "resolve_ms": 0.403479,
+            "outcome": "abstain",
+            "reason": "recoverable_evidence_gap",
+            "gate": "fail",
+            "gate_reasons": [
+              "wrong_scope"
+            ],
+            "observed_gate": "fail",
+            "observed_gate_reasons": [
+              "wrong_scope"
+            ],
+            "fact": null,
+            "packet": {
+              "observed": [
+                {
+                  "page": 15,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 14,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 14,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 67,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 15,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 14,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 14,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 62,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 321
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 81.5462,
+                "bm25_ms": 0.923375,
+                "bge_ms": 73.158267,
+                "fusion_ms": 0.137345,
+                "raw_packet_tokens": 330,
+                "seeds": [
+                  {
+                    "page": 15,
+                    "line": 65,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 63,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 61,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 67,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "departure hold",
+          "candidates": [
+            {
+              "page": 14,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 14,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 14,
+            "line": 22,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 14,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 14,
+              "line": 24,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.678402
+        },
+        "scope": {
+          "run": {
+            "scope": {
+              "entity": "ferry records",
+              "concept": "departure hold",
+              "period": "edition 6",
+              "section": "berth tern",
+              "unit": "minutes",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 85.115899,
+            "resolve_ms": 0.403479,
+            "outcome": "answer",
+            "reason": "evidence_verified",
+            "gate": "pass",
+            "gate_reasons": [
+              "supported"
+            ],
+            "observed_gate": "pass",
+            "observed_gate_reasons": [
+              "supported"
+            ],
+            "fact": {
+              "value": "28",
+              "unit": "minutes",
+              "citations": [
+                {
+                  "document_id": "ferry-turnaround",
+                  "snapshot_sha256": "ae9a70db98de32e2ffbfd6e48ad26ac87787ea5e0c2dcf6c227aa1f7c69a987a",
+                  "address": {
+                    "page": 15,
+                    "line": 71,
+                    "column": 1
+                  },
+                  "text": "28"
+                }
+              ]
+            },
+            "packet": {
+              "observed": [
+                {
+                  "page": 15,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 67,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 15,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 63,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 15,
+                  "line": 61,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 321
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 81.5462,
+                "bm25_ms": 0.923375,
+                "bge_ms": 73.158267,
+                "fusion_ms": 0.137345,
+                "raw_packet_tokens": 330,
+                "seeds": [
+                  {
+                    "page": 15,
+                    "line": 65,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 63,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 61,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 15,
+                    "line": 67,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "departure hold",
+          "candidates": [
+            {
+              "page": 14,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 14,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 15,
+            "line": 71,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 15,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 15,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.33928
+        }
+      },
+      "scores": {
+        "first": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": false,
+          "outcome": "abstain",
+          "reason": "recoverable_evidence_gap",
+          "gate_reasons": [
+            "wrong_scope"
+          ],
+          "observed_gate_reasons": [
+            "wrong_scope"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": false,
+          "gold_cite_packed": false,
+          "all_gold_cites_packed": false,
+          "reference_support_in_packet": false,
+          "elapsed_ms": 85.115899,
+          "packet_tokens": 321,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        },
+        "scope": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": true,
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": true,
+          "gold_cite_packed": true,
+          "all_gold_cites_packed": true,
+          "reference_support_in_packet": true,
+          "elapsed_ms": 85.115899,
+          "packet_tokens": 321,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        }
+      }
+    },
+    {
+      "id": "ferry-turnaround/cross-reference-4",
+      "old": {
+        "page": 17,
+        "line": 22,
+        "column": 1
+      },
+      "new": {
+        "page": 18,
+        "line": 71,
+        "column": 1
+      },
+      "variants": {
+        "first": {
+          "run": {
+            "scope": {
+              "entity": "ferry records",
+              "concept": "unloading interval",
+              "period": "edition 6",
+              "section": "berth tern",
+              "unit": "minutes",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 78.941989,
+            "resolve_ms": 0.406243,
+            "outcome": "abstain",
+            "reason": "recoverable_evidence_gap",
+            "gate": "fail",
+            "gate_reasons": [
+              "wrong_scope"
+            ],
+            "observed_gate": "fail",
+            "observed_gate_reasons": [
+              "wrong_scope"
+            ],
+            "fact": null,
+            "packet": {
+              "observed": [
+                {
+                  "page": 18,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 17,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 17,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 67,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 64,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 18,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 17,
+                  "line": 22,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 17,
+                  "line": 24,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 67,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 62,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 329
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 75.420563,
+                "bm25_ms": 0.591918,
+                "bge_ms": 69.509257,
+                "fusion_ms": 0.157878,
+                "raw_packet_tokens": 338,
+                "seeds": [
+                  {
+                    "page": 18,
+                    "line": 65,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 61,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 67,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 64,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "unloading interval",
+          "candidates": [
+            {
+              "page": 17,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 17,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 17,
+            "line": 22,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 17,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 17,
+              "line": 24,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.458826
+        },
+        "scope": {
+          "run": {
+            "scope": {
+              "entity": "ferry records",
+              "concept": "unloading interval",
+              "period": "edition 6",
+              "section": "berth tern",
+              "unit": "minutes",
+              "value_kind": "value"
+            },
+            "missing": [],
+            "elapsed_ms": 78.941989,
+            "resolve_ms": 0.406243,
+            "outcome": "answer",
+            "reason": "evidence_verified",
+            "gate": "pass",
+            "gate_reasons": [
+              "supported"
+            ],
+            "observed_gate": "pass",
+            "observed_gate_reasons": [
+              "supported"
+            ],
+            "fact": {
+              "value": "33",
+              "unit": "minutes",
+              "citations": [
+                {
+                  "document_id": "ferry-turnaround",
+                  "snapshot_sha256": "d5b59e0b724f958c4fdacf6e158b93b0eb023004b884e73ecd494bd22227c382",
+                  "address": {
+                    "page": 18,
+                    "line": 71,
+                    "column": 1
+                  },
+                  "text": "33"
+                }
+              ]
+            },
+            "packet": {
+              "observed": [
+                {
+                  "page": 18,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 67,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 62,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 66,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 64,
+                  "column": 1
+                }
+              ],
+              "citations": [
+                {
+                  "page": 18,
+                  "line": 65,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 69,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 60,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 70,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 61,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 71,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 68,
+                  "column": 1
+                },
+                {
+                  "page": 18,
+                  "line": 67,
+                  "column": 1
+                }
+              ],
+              "token_exclusions": [],
+              "tokens": 329
+            },
+            "stages": {
+              "hybrid": {
+                "stop": "complete",
+                "elapsed_ms": 75.420563,
+                "bm25_ms": 0.591918,
+                "bge_ms": 69.509257,
+                "fusion_ms": 0.157878,
+                "raw_packet_tokens": 338,
+                "seeds": [
+                  {
+                    "page": 18,
+                    "line": 65,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 60,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 61,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 68,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 67,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 62,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 66,
+                    "column": 1
+                  },
+                  {
+                    "page": 18,
+                    "line": 64,
+                    "column": 1
+                  }
+                ]
+              }
+            }
+          },
+          "query": "unloading interval",
+          "candidates": [
+            {
+              "page": 17,
+              "line": 22,
+              "column": 1
+            },
+            {
+              "page": 17,
+              "line": 24,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 60,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 61,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 62,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 63,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 64,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 65,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 66,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 67,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 68,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "anchor": {
+            "page": 18,
+            "line": 71,
+            "column": 1
+          },
+          "read": [
+            {
+              "page": 18,
+              "line": 69,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 70,
+              "column": 1
+            },
+            {
+              "page": 18,
+              "line": 71,
+              "column": 1
+            }
+          ],
+          "navigation_ms": 3.178909
+        }
+      },
+      "scores": {
+        "first": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": false,
+          "outcome": "abstain",
+          "reason": "recoverable_evidence_gap",
+          "gate_reasons": [
+            "wrong_scope"
+          ],
+          "observed_gate_reasons": [
+            "wrong_scope"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": false,
+          "gold_cite_packed": false,
+          "all_gold_cites_packed": false,
+          "reference_support_in_packet": false,
+          "elapsed_ms": 78.941989,
+          "packet_tokens": 329,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        },
+        "scope": {
+          "dense_rounds": 0,
+          "first_dense_cite": false,
+          "later_only_dense_cite": false,
+          "later_only_dense_cite_packed": false,
+          "correct": true,
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "reference_scope_exact": true,
+          "missing": [],
+          "gold_cite_observed": true,
+          "gold_cite_packed": true,
+          "all_gold_cites_packed": true,
+          "reference_support_in_packet": true,
+          "elapsed_ms": 78.941989,
+          "packet_tokens": 329,
+          "planner_calls": 0,
+          "tool_calls": 0,
+          "model_tokens": 0,
+          "known_usd_micros": 0,
+          "usage_complete": true,
+          "stops": {
+            "hybrid": "complete"
+          }
+        }
+      }
+    }
+  ],
+  "lots": [
+    {
+      "question": "What is the drying interval for lot 451 in edition 1 in hours?",
+      "scope": {
+        "entity": "factory",
+        "concept": "drying interval",
+        "period": "edition 1",
+        "section": "lot 451",
+        "unit": "hours",
+        "value_kind": "value"
+      },
+      "first": {
+        "run": {
+          "scope": {
+            "entity": "factory",
+            "concept": "drying interval",
+            "period": "edition 1",
+            "section": "lot 451",
+            "unit": "hours",
+            "value_kind": "value"
+          },
+          "missing": [],
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate": "pass",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate": "pass",
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "fact": {
+            "value": "11",
+            "unit": "hours",
+            "citations": [
+              {
+                "document_id": "lot-control",
+                "snapshot_sha256": "aff4bb055a1029a5992a9ab0a07714ff5ee13bfd1b78f369606591b57873dea5",
+                "address": {
+                  "page": 1,
+                  "line": 1,
+                  "column": 1
+                },
+                "text": "11"
+              }
+            ]
+          },
+          "packet": {
+            "observed": [
+              {
+                "page": 1,
+                "line": 1,
+                "column": 1
+              }
+            ],
+            "citations": [
+              {
+                "page": 1,
+                "line": 1,
+                "column": 1
+              }
+            ],
+            "token_exclusions": [],
+            "tokens": 32
+          },
+          "stages": {
+            "hybrid": {
+              "stop": "complete"
+            }
+          },
+          "elapsed_ms": 0.0
+        },
+        "query": "drying interval",
+        "candidates": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          },
+          {
+            "page": 1,
+            "line": 8,
+            "column": 1
+          }
+        ],
+        "anchor": {
+          "page": 1,
+          "line": 1,
+          "column": 1
+        },
+        "read": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          }
+        ],
+        "navigation_ms": 0.3224
+      },
+      "scope_ranked": {
+        "run": {
+          "scope": {
+            "entity": "factory",
+            "concept": "drying interval",
+            "period": "edition 1",
+            "section": "lot 451",
+            "unit": "hours",
+            "value_kind": "value"
+          },
+          "missing": [],
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate": "pass",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate": "pass",
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "fact": {
+            "value": "11",
+            "unit": "hours",
+            "citations": [
+              {
+                "document_id": "lot-control",
+                "snapshot_sha256": "aff4bb055a1029a5992a9ab0a07714ff5ee13bfd1b78f369606591b57873dea5",
+                "address": {
+                  "page": 1,
+                  "line": 1,
+                  "column": 1
+                },
+                "text": "11"
+              }
+            ]
+          },
+          "packet": {
+            "observed": [
+              {
+                "page": 1,
+                "line": 1,
+                "column": 1
+              }
+            ],
+            "citations": [
+              {
+                "page": 1,
+                "line": 1,
+                "column": 1
+              }
+            ],
+            "token_exclusions": [],
+            "tokens": 32
+          },
+          "stages": {
+            "hybrid": {
+              "stop": "complete"
+            }
+          },
+          "elapsed_ms": 0.0
+        },
+        "query": "drying interval",
+        "candidates": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          },
+          {
+            "page": 1,
+            "line": 8,
+            "column": 1
+          }
+        ],
+        "anchor": {
+          "page": 1,
+          "line": 1,
+          "column": 1
+        },
+        "read": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          }
+        ],
+        "navigation_ms": 0.22222
+      }
+    },
+    {
+      "question": "What is the drying interval for lot 452 in edition 1 in hours?",
+      "scope": {
+        "entity": "factory",
+        "concept": "drying interval",
+        "period": "edition 1",
+        "section": "lot 452",
+        "unit": "hours",
+        "value_kind": "value"
+      },
+      "first": {
+        "run": {
+          "scope": {
+            "entity": "factory",
+            "concept": "drying interval",
+            "period": "edition 1",
+            "section": "lot 452",
+            "unit": "hours",
+            "value_kind": "value"
+          },
+          "missing": [],
+          "outcome": "abstain",
+          "reason": "recoverable_evidence_gap",
+          "gate": "fail",
+          "gate_reasons": [
+            "wrong_scope"
+          ],
+          "observed_gate": "fail",
+          "observed_gate_reasons": [
+            "wrong_scope"
+          ],
+          "fact": null,
+          "packet": {
+            "observed": [
+              {
+                "page": 1,
+                "line": 1,
+                "column": 1
+              }
+            ],
+            "citations": [
+              {
+                "page": 1,
+                "line": 1,
+                "column": 1
+              }
+            ],
+            "token_exclusions": [],
+            "tokens": 32
+          },
+          "stages": {
+            "hybrid": {
+              "stop": "complete"
+            }
+          },
+          "elapsed_ms": 0.0
+        },
+        "query": "drying interval",
+        "candidates": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          },
+          {
+            "page": 1,
+            "line": 8,
+            "column": 1
+          }
+        ],
+        "anchor": {
+          "page": 1,
+          "line": 1,
+          "column": 1
+        },
+        "read": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          }
+        ],
+        "navigation_ms": 0.238316
+      },
+      "scope_ranked": {
+        "run": {
+          "scope": {
+            "entity": "factory",
+            "concept": "drying interval",
+            "period": "edition 1",
+            "section": "lot 452",
+            "unit": "hours",
+            "value_kind": "value"
+          },
+          "missing": [],
+          "outcome": "answer",
+          "reason": "evidence_verified",
+          "gate": "pass",
+          "gate_reasons": [
+            "supported"
+          ],
+          "observed_gate": "pass",
+          "observed_gate_reasons": [
+            "supported"
+          ],
+          "fact": {
+            "value": "16",
+            "unit": "hours",
+            "citations": [
+              {
+                "document_id": "lot-control",
+                "snapshot_sha256": "aff4bb055a1029a5992a9ab0a07714ff5ee13bfd1b78f369606591b57873dea5",
+                "address": {
+                  "page": 1,
+                  "line": 8,
+                  "column": 1
+                },
+                "text": "16"
+              }
+            ]
+          },
+          "packet": {
+            "observed": [
+              {
+                "page": 1,
+                "line": 8,
+                "column": 1
+              }
+            ],
+            "citations": [
+              {
+                "page": 1,
+                "line": 8,
+                "column": 1
+              }
+            ],
+            "token_exclusions": [],
+            "tokens": 33
+          },
+          "stages": {
+            "hybrid": {
+              "stop": "complete"
+            }
+          },
+          "elapsed_ms": 0.0
+        },
+        "query": "drying interval",
+        "candidates": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          },
+          {
+            "page": 1,
+            "line": 8,
+            "column": 1
+          }
+        ],
+        "anchor": {
+          "page": 1,
+          "line": 8,
+          "column": 1
+        },
+        "read": [
+          {
+            "page": 1,
+            "line": 8,
+            "column": 1
+          }
+        ],
+        "navigation_ms": 0.21404
+      }
+    },
+    {
+      "question": "What is the drying interval for lot 999 in edition 1 in hours?",
+      "scope": {
+        "entity": "factory",
+        "concept": "drying interval",
+        "period": "edition 1",
+        "section": null,
+        "unit": "hours",
+        "value_kind": "value"
+      },
+      "first": {
+        "run": {
+          "scope": {
+            "entity": "factory",
+            "concept": "drying interval",
+            "period": "edition 1",
+            "section": null,
+            "unit": "hours",
+            "value_kind": "value"
+          },
+          "missing": [
+            "section"
+          ],
+          "outcome": "clarify",
+          "reason": "ambiguous_query",
+          "gate": "unknown",
+          "gate_reasons": [
+            "ambiguous_query"
+          ],
+          "observed_gate": "unknown",
+          "observed_gate_reasons": [
+            "ambiguous_query"
+          ],
+          "fact": null,
+          "packet": {
+            "observed": [
+              {
+                "page": 1,
+                "line": 1,
+                "column": 1
+              }
+            ],
+            "citations": [
+              {
+                "page": 1,
+                "line": 1,
+                "column": 1
+              }
+            ],
+            "token_exclusions": [],
+            "tokens": 32
+          },
+          "stages": {
+            "hybrid": {
+              "stop": "complete"
+            }
+          },
+          "elapsed_ms": 0.0
+        },
+        "query": "drying interval",
+        "candidates": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          },
+          {
+            "page": 1,
+            "line": 8,
+            "column": 1
+          }
+        ],
+        "anchor": {
+          "page": 1,
+          "line": 1,
+          "column": 1
+        },
+        "read": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          }
+        ],
+        "navigation_ms": 0.214843
+      },
+      "scope_ranked": {
+        "run": {
+          "scope": {
+            "entity": "factory",
+            "concept": "drying interval",
+            "period": "edition 1",
+            "section": null,
+            "unit": "hours",
+            "value_kind": "value"
+          },
+          "missing": [
+            "section"
+          ],
+          "outcome": "clarify",
+          "reason": "ambiguous_query",
+          "gate": "unknown",
+          "gate_reasons": [
+            "ambiguous_query"
+          ],
+          "observed_gate": "unknown",
+          "observed_gate_reasons": [
+            "ambiguous_query"
+          ],
+          "fact": null,
+          "packet": {
+            "observed": [
+              {
+                "page": 1,
+                "line": 1,
+                "column": 1
+              }
+            ],
+            "citations": [
+              {
+                "page": 1,
+                "line": 1,
+                "column": 1
+              }
+            ],
+            "token_exclusions": [],
+            "tokens": 32
+          },
+          "stages": {
+            "hybrid": {
+              "stop": "complete"
+            }
+          },
+          "elapsed_ms": 0.0
+        },
+        "query": "drying interval",
+        "candidates": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          },
+          {
+            "page": 1,
+            "line": 8,
+            "column": 1
+          }
+        ],
+        "anchor": {
+          "page": 1,
+          "line": 1,
+          "column": 1
+        },
+        "read": [
+          {
+            "page": 1,
+            "line": 1,
+            "column": 1
+          }
+        ],
+        "navigation_ms": 0.189063
+      }
+    }
+  ]
+}
