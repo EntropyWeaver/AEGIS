@@ -1,0 +1,9 @@
+# Piloto de READ con API
+
+Piloto de desarrollo para medir el coste y la latencia reales de navegación. La muestra fija incluye las 20 preguntas sintéticas selladas de 2.1 y los dos primeros identificadores de cada una de las tres tablas oficiales de 2.2, 26 preguntas pareadas. La selección por ID se fija antes de llamar a la API. Sus resultados locales ya son conocidos, por lo que la corrida no es una nueva prueba ciega ni una estimación de frecuencia de tráfico.
+
+Cada consulta ejecuta híbrido local y después híbrido más READ forzado. El alcance se infiere desde el mismo texto y se comprueba igualdad entre brazos. El modelo navega con outline, grep y read_range sobre la instantánea, con hasta cuatro llamadas y 64 celdas, y devuelve solo citas observadas. Se conserva el verificador y las ocho semillas con 768 tokens del punto 5. El planificador API utiliza las citas observadas sin el orden fijo del fixture. El plazo total es 90 segundos y el de navegación 80 segundos. La selección de ocho citas intercala la salida híbrida y la navegación. No se genera texto de respuesta libre.
+
+Modelo `gpt-5.4-mini-2026-03-17`, modalidad estándar. Precio de referencia del 4 de diciembre de 2026, 0,75 USD por millón de tokens de entrada, 0,075 de entrada en caché y 4,50 de salida. El tope global autorizado es 5 USD. Cada llamada se cuenta antes de enviarse y reserva su máximo en un ledger SQLite. La ejecución para si existe una reserva con uso desconocido. Se guardan los tokens de entrada, caché y salida, estado, coste y duración por llamada. El generador final no se usa y su coste no entra en el piloto.
+
+La evaluación carga los gold únicamente después del replay. La salida compara respuestas, rescates, pérdidas, abstenciones, errores, llamadas, coste y p50/p95 pareados. La regla de fase 3 se evalúa offline seleccionando desde cada par según el motivo anterior. La disponibilidad de rescates y el pequeño tamaño condicionan la decisión sobre un selector.
