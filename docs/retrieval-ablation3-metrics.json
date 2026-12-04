@@ -1,0 +1,403 @@
+{
+  "encoder": "BAAI/bge-base-en-v1.5@a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+  "audit_sha256": "02106fdcf140c95ce407e699bdeb594318f350870f105709f1577d89001dfe19",
+  "cells": {
+    "rrf40": {
+      "top": {
+        "1": 44,
+        "3": 54,
+        "8": 56
+      },
+      "lost_top3": [
+        "cpython-http/gateway-timeout",
+        "iana-ports/mail-tls"
+      ],
+      "citations": 56,
+      "gained_citations": [
+        "nist-codata/boltzmann",
+        "nist-codata/fine-structure"
+      ],
+      "lost_citations": [
+        "nasa-metric/uranus-nearest",
+        "nist-codata/planck-constant",
+        "cpython-http/gateway-timeout",
+        "iana-ports/time"
+      ],
+      "complete_annotated_support": 56,
+      "p95_ms": 149.372,
+      "tokens_total": 32614,
+      "correct": 41,
+      "lost_correct": [],
+      "verified_rescues": [],
+      "wrong_answers": [],
+      "archived_packets_equal": 107,
+      "hits_among_44": 37
+    },
+    "bge8": {
+      "top": {
+        "1": 44,
+        "3": 53,
+        "8": 58
+      },
+      "lost_top3": [],
+      "citations": 58,
+      "gained_citations": [],
+      "lost_citations": [],
+      "complete_annotated_support": 58,
+      "p95_ms": 143.417,
+      "tokens_total": 33019,
+      "correct": 41,
+      "lost_correct": [],
+      "verified_rescues": [],
+      "wrong_answers": [],
+      "archived_packets_equal": 107,
+      "hits_among_44": 39
+    },
+    "rrf8": {
+      "top": {
+        "1": 44,
+        "3": 55,
+        "8": 58
+      },
+      "lost_top3": [
+        "cpython-http/gateway-timeout"
+      ],
+      "citations": 58,
+      "gained_citations": [
+        "nist-codata/boltzmann",
+        "nist-codata/fine-structure"
+      ],
+      "lost_citations": [
+        "nasa-metric/uranus-nearest",
+        "nist-codata/planck-constant"
+      ],
+      "complete_annotated_support": 58,
+      "p95_ms": 150.163,
+      "tokens_total": 32762,
+      "correct": 41,
+      "lost_correct": [],
+      "verified_rescues": [],
+      "wrong_answers": [],
+      "archived_packets_equal": 107,
+      "hits_among_44": 39
+    },
+    "reserve2": {
+      "top": {
+        "1": 41,
+        "3": 51,
+        "8": 59
+      },
+      "lost_top3": [
+        "cpython-http/gateway-timeout",
+        "sqlite-limits/attach-count",
+        "sqlite-limits/trigger-nesting",
+        "iana-ports/mail-tls",
+        "aster-observatory/paraphrase"
+      ],
+      "citations": 59,
+      "gained_citations": [
+        "nist-codata/boltzmann",
+        "nist-codata/fine-structure"
+      ],
+      "lost_citations": [
+        "nasa-metric/uranus-nearest"
+      ],
+      "complete_annotated_support": 59,
+      "p95_ms": 150.495,
+      "tokens_total": 32745,
+      "correct": 41,
+      "lost_correct": [],
+      "verified_rescues": [],
+      "wrong_answers": [],
+      "archived_packets_equal": 0,
+      "hits_among_44": 40
+    }
+  },
+  "rfc": {
+    "flat": {
+      "top": {
+        "1": 13,
+        "3": 17,
+        "8": 21
+      },
+      "lost_top3": [],
+      "citations": 20,
+      "gained_citations": [],
+      "lost_citations": [],
+      "complete_annotated_support": 19,
+      "p95_ms": 166.716,
+      "tokens_total": 21208
+    },
+    "strict": {
+      "top": {
+        "1": 9,
+        "3": 11,
+        "8": 12
+      },
+      "lost_top3": [
+        "rfc3986/strip-dot",
+        "rfc3986/recompose",
+        "rfc5322/thread",
+        "rfc5545/skip-instance",
+        "rfc5545/coordinates",
+        "rfc5545/completion"
+      ],
+      "citations": 12,
+      "gained_citations": [],
+      "lost_citations": [
+        "rfc3986/strip-dot",
+        "rfc3986/recompose",
+        "rfc5322/blind-copy",
+        "rfc5322/thread",
+        "rfc5545/skip-instance",
+        "rfc5545/extra-instance",
+        "rfc5545/coordinates",
+        "rfc5545/completion"
+      ],
+      "complete_annotated_support": 12,
+      "p95_ms": 154.22,
+      "tokens_total": 18526
+    },
+    "priority2": {
+      "top": {
+        "1": 9,
+        "3": 15,
+        "8": 21
+      },
+      "lost_top3": [
+        "rfc3986/recompose",
+        "rfc5545/skip-instance"
+      ],
+      "citations": 18,
+      "gained_citations": [],
+      "lost_citations": [
+        "rfc5322/blind-copy",
+        "rfc5545/extra-instance"
+      ],
+      "complete_annotated_support": 18,
+      "p95_ms": 138.337,
+      "tokens_total": 21262
+    },
+    "enriched": {
+      "top": {
+        "1": 17,
+        "3": 22,
+        "8": 22
+      },
+      "lost_top3": [],
+      "citations": 22,
+      "gained_citations": [
+        "rfc5322/reroute",
+        "rfc5545/uid",
+        "rfc5545/presence"
+      ],
+      "lost_citations": [
+        "rfc5322/optional"
+      ],
+      "complete_annotated_support": 20,
+      "p95_ms": 144.207,
+      "tokens_total": 21566
+    }
+  },
+  "rfc_controls": {
+    "rfc3986/ambiguous-case": {
+      "expected": "clarify",
+      "arms": {
+        "flat": {
+          "section": "6.2.2.2",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "strict": {
+          "section": "6.2.2.2",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "priority2": {
+          "section": "6.2.2.2",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "enriched": {
+          "section": "6.2.2.2",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        }
+      }
+    },
+    "rfc3986/unavailable": {
+      "expected": "abstain",
+      "arms": {
+        "strict": {
+          "section": null,
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "priority2": {
+          "section": "4.3",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "enriched": {
+          "section": "7.1",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "flat": {
+          "section": "4.3",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        }
+      }
+    },
+    "rfc5322/ambiguous-address": {
+      "expected": "clarify",
+      "arms": {
+        "flat": {
+          "section": "3.6.3",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "strict": {
+          "section": null,
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "priority2": {
+          "section": "3.6.3",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "enriched": {
+          "section": "3.4",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        }
+      }
+    },
+    "rfc5322/unavailable": {
+      "expected": "abstain",
+      "arms": {
+        "strict": {
+          "section": null,
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "priority2": {
+          "section": "5",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "enriched": {
+          "section": "5",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "flat": {
+          "section": "5",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        }
+      }
+    },
+    "rfc5545/ambiguous-status": {
+      "expected": "clarify",
+      "arms": {
+        "flat": {
+          "section": "3.2.12",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "strict": {
+          "section": "3.2.12",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "priority2": {
+          "section": "3.2.12",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "enriched": {
+          "section": "3.8.1.11",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        }
+      }
+    },
+    "rfc5545/unavailable": {
+      "expected": "abstain",
+      "arms": {
+        "strict": {
+          "section": "3.7",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "priority2": {
+          "section": "3.7",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "enriched": {
+          "section": "7",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        },
+        "flat": {
+          "section": "3",
+          "status": "unknown",
+          "reasons": [
+            "ambiguous_query"
+          ]
+        }
+      }
+    }
+  },
+  "model_weights_sha256": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7"
+}

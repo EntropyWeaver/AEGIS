@@ -1,0 +1,140 @@
+{
+  "nist-codata/proton-lifetime": {
+    "expected": "abstain",
+    "proposal": {
+      "section": "recommended values",
+      "concept": "atomic unit of time",
+      "score": 0.5688112663325223,
+      "shared_terms": []
+    },
+    "rival": {
+      "section": "recommended values",
+      "concept": "planck time",
+      "score": 0.5510564796874852,
+      "shared_terms": []
+    },
+    "original_scope": {
+      "entity": "nist codata",
+      "concept": null,
+      "period": "2022",
+      "section": null,
+      "unit": "s",
+      "value_kind": "value"
+    },
+    "proposed_scope": {
+      "entity": "nist codata",
+      "concept": "atomic unit of time",
+      "period": "2022",
+      "section": "recommended values",
+      "unit": "s",
+      "value_kind": "value"
+    },
+    "unresolved": {
+      "status": "unknown",
+      "reasons": [
+        "ambiguous_query"
+      ],
+      "plan": null
+    },
+    "forced": {
+      "status": "pass",
+      "reasons": [
+        "supported"
+      ],
+      "plan": {
+        "value": "2.4188843265864E-17",
+        "scope": {
+          "entity": "nist codata",
+          "concept": "atomic unit of time",
+          "period": "2022",
+          "section": "recommended values",
+          "unit": "s",
+          "value_kind": "value"
+        },
+        "citations": [
+          {
+            "document_id": "nist-codata",
+            "snapshot_sha256": "1c1c77f329e3c96e35eb35cfa7afe2ce6f06b6ec5356d9a7d3fbacfb54e96b57",
+            "address": {
+              "page": 1,
+              "line": 53,
+              "column": 1
+            },
+            "text": "0.000000000000000024188843265864"
+          }
+        ]
+      }
+    }
+  },
+  "cpython-http/redirect": {
+    "expected": "clarify",
+    "proposal": {
+      "section": "3xx",
+      "concept": "permanent redirect",
+      "score": 0.7000473495585888,
+      "shared_terms": [
+        "redirect"
+      ]
+    },
+    "rival": {
+      "section": "3xx",
+      "concept": "temporary redirect",
+      "score": 0.680036795534617,
+      "shared_terms": [
+        "redirect"
+      ]
+    },
+    "original_scope": {
+      "entity": "cpython httpstatus",
+      "concept": null,
+      "period": "3.12.10",
+      "section": null,
+      "unit": "http status code",
+      "value_kind": "value"
+    },
+    "proposed_scope": {
+      "entity": "cpython httpstatus",
+      "concept": "permanent redirect",
+      "period": "3.12.10",
+      "section": "3xx",
+      "unit": "http status code",
+      "value_kind": "value"
+    },
+    "unresolved": {
+      "status": "unknown",
+      "reasons": [
+        "ambiguous_query"
+      ],
+      "plan": null
+    },
+    "forced": {
+      "status": "pass",
+      "reasons": [
+        "supported"
+      ],
+      "plan": {
+        "value": "308",
+        "scope": {
+          "entity": "cpython httpstatus",
+          "concept": "permanent redirect",
+          "period": "3.12.10",
+          "section": "3xx",
+          "unit": "http status code",
+          "value_kind": "value"
+        },
+        "citations": [
+          {
+            "document_id": "cpython-http",
+            "snapshot_sha256": "66e24b75d842314d146e344fdef174761ece4cab15de60b9196682bc7cd6149c",
+            "address": {
+              "page": 1,
+              "line": 88,
+              "column": 1
+            },
+            "text": "308"
+          }
+        ]
+      }
+    }
+  }
+}
