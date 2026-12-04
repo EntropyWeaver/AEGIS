@@ -1,0 +1,524 @@
+{
+  "development": {
+    "all": [
+      {
+        "budget": 0,
+        "eligible": 10,
+        "random_eligible_rescues": 0.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.0,
+        "random_eligible_read_ms": 0.0,
+        "random_eligible_incremental_ms": 0.0
+      },
+      {
+        "budget": 1,
+        "eligible": 10,
+        "random_eligible_rescues": 0.8,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.8,
+        "random_eligible_read_ms": 0.43177180000000004,
+        "random_eligible_incremental_ms": 4.04121
+      },
+      {
+        "budget": 2,
+        "eligible": 10,
+        "random_eligible_rescues": 1.6,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 1.6,
+        "random_eligible_read_ms": 0.8635436000000001,
+        "random_eligible_incremental_ms": 8.08242
+      },
+      {
+        "budget": 3,
+        "eligible": 10,
+        "random_eligible_rescues": 2.4,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 2.4,
+        "random_eligible_read_ms": 1.2953154000000002,
+        "random_eligible_incremental_ms": 12.12363
+      },
+      {
+        "budget": 4,
+        "eligible": 10,
+        "random_eligible_rescues": 3.2,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 3.2,
+        "random_eligible_read_ms": 1.7270872000000002,
+        "random_eligible_incremental_ms": 16.16484
+      },
+      {
+        "budget": 5,
+        "eligible": 10,
+        "random_eligible_rescues": 4.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 4.0,
+        "random_eligible_read_ms": 2.158859,
+        "random_eligible_incremental_ms": 20.20605
+      },
+      {
+        "budget": 6,
+        "eligible": 10,
+        "random_eligible_rescues": 4.8,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 4.8,
+        "random_eligible_read_ms": 2.5906308000000005,
+        "random_eligible_incremental_ms": 24.24726
+      },
+      {
+        "budget": 7,
+        "eligible": 10,
+        "random_eligible_rescues": 5.6,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 5.6,
+        "random_eligible_read_ms": 3.0224026000000004,
+        "random_eligible_incremental_ms": 28.28847
+      },
+      {
+        "budget": 8,
+        "eligible": 10,
+        "random_eligible_rescues": 6.4,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 6.4,
+        "random_eligible_read_ms": 3.4541744000000003,
+        "random_eligible_incremental_ms": 32.32968
+      },
+      {
+        "budget": 9,
+        "eligible": 10,
+        "random_eligible_rescues": 7.2,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 7.2,
+        "random_eligible_read_ms": 3.8859462000000002,
+        "random_eligible_incremental_ms": 36.37089
+      },
+      {
+        "budget": 10,
+        "eligible": 10,
+        "random_eligible_rescues": 8.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 8.0,
+        "random_eligible_read_ms": 4.317718,
+        "random_eligible_incremental_ms": 40.4121
+      }
+    ],
+    "kiln-commissioning": [
+      {
+        "budget": 0,
+        "eligible": 5,
+        "random_eligible_rescues": 0.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.0,
+        "random_eligible_read_ms": 0.0,
+        "random_eligible_incremental_ms": 0.0
+      },
+      {
+        "budget": 1,
+        "eligible": 5,
+        "random_eligible_rescues": 0.8,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.8,
+        "random_eligible_read_ms": 0.46380920000000003,
+        "random_eligible_incremental_ms": 1.7670200000000005
+      },
+      {
+        "budget": 2,
+        "eligible": 5,
+        "random_eligible_rescues": 1.6,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 1.6,
+        "random_eligible_read_ms": 0.9276184000000001,
+        "random_eligible_incremental_ms": 3.534040000000001
+      },
+      {
+        "budget": 3,
+        "eligible": 5,
+        "random_eligible_rescues": 2.4,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 2.4,
+        "random_eligible_read_ms": 1.3914276,
+        "random_eligible_incremental_ms": 5.301060000000001
+      },
+      {
+        "budget": 4,
+        "eligible": 5,
+        "random_eligible_rescues": 3.2,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 3.2,
+        "random_eligible_read_ms": 1.8552368000000001,
+        "random_eligible_incremental_ms": 7.068080000000002
+      },
+      {
+        "budget": 5,
+        "eligible": 5,
+        "random_eligible_rescues": 4.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 4.0,
+        "random_eligible_read_ms": 2.319046,
+        "random_eligible_incremental_ms": 8.835100000000002
+      }
+    ],
+    "terrace-irrigation": [
+      {
+        "budget": 0,
+        "eligible": 5,
+        "random_eligible_rescues": 0.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.0,
+        "random_eligible_read_ms": 0.0,
+        "random_eligible_incremental_ms": 0.0
+      },
+      {
+        "budget": 1,
+        "eligible": 5,
+        "random_eligible_rescues": 0.8,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.8,
+        "random_eligible_read_ms": 0.3997344,
+        "random_eligible_incremental_ms": 6.3153999999999995
+      },
+      {
+        "budget": 2,
+        "eligible": 5,
+        "random_eligible_rescues": 1.6,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 1.6,
+        "random_eligible_read_ms": 0.7994688,
+        "random_eligible_incremental_ms": 12.630799999999999
+      },
+      {
+        "budget": 3,
+        "eligible": 5,
+        "random_eligible_rescues": 2.4,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 2.4,
+        "random_eligible_read_ms": 1.1992032,
+        "random_eligible_incremental_ms": 18.946199999999997
+      },
+      {
+        "budget": 4,
+        "eligible": 5,
+        "random_eligible_rescues": 3.2,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 3.2,
+        "random_eligible_read_ms": 1.5989376,
+        "random_eligible_incremental_ms": 25.261599999999998
+      },
+      {
+        "budget": 5,
+        "eligible": 5,
+        "random_eligible_rescues": 4.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 4.0,
+        "random_eligible_read_ms": 1.9986719999999998,
+        "random_eligible_incremental_ms": 31.576999999999998
+      }
+    ]
+  },
+  "sealed": {
+    "all": [
+      {
+        "budget": 0,
+        "eligible": 10,
+        "random_eligible_rescues": 0.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.0,
+        "random_eligible_read_ms": 0.0,
+        "random_eligible_incremental_ms": 0.0
+      },
+      {
+        "budget": 1,
+        "eligible": 10,
+        "random_eligible_rescues": 0.8,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.8,
+        "random_eligible_read_ms": 0.4263962,
+        "random_eligible_incremental_ms": 12.64044
+      },
+      {
+        "budget": 2,
+        "eligible": 10,
+        "random_eligible_rescues": 1.6,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 1.6,
+        "random_eligible_read_ms": 0.8527924,
+        "random_eligible_incremental_ms": 25.28088
+      },
+      {
+        "budget": 3,
+        "eligible": 10,
+        "random_eligible_rescues": 2.4,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 2.4,
+        "random_eligible_read_ms": 1.2791886000000001,
+        "random_eligible_incremental_ms": 37.921319999999994
+      },
+      {
+        "budget": 4,
+        "eligible": 10,
+        "random_eligible_rescues": 3.2,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 3.2,
+        "random_eligible_read_ms": 1.7055848,
+        "random_eligible_incremental_ms": 50.56176
+      },
+      {
+        "budget": 5,
+        "eligible": 10,
+        "random_eligible_rescues": 4.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 4.0,
+        "random_eligible_read_ms": 2.131981,
+        "random_eligible_incremental_ms": 63.20219999999999
+      },
+      {
+        "budget": 6,
+        "eligible": 10,
+        "random_eligible_rescues": 4.8,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 4.8,
+        "random_eligible_read_ms": 2.5583772000000002,
+        "random_eligible_incremental_ms": 75.84263999999999
+      },
+      {
+        "budget": 7,
+        "eligible": 10,
+        "random_eligible_rescues": 5.6,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 5.6,
+        "random_eligible_read_ms": 2.9847734000000004,
+        "random_eligible_incremental_ms": 88.48308
+      },
+      {
+        "budget": 8,
+        "eligible": 10,
+        "random_eligible_rescues": 6.4,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 6.4,
+        "random_eligible_read_ms": 3.4111696,
+        "random_eligible_incremental_ms": 101.12352
+      },
+      {
+        "budget": 9,
+        "eligible": 10,
+        "random_eligible_rescues": 7.2,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 7.2,
+        "random_eligible_read_ms": 3.8375658,
+        "random_eligible_incremental_ms": 113.76396
+      },
+      {
+        "budget": 10,
+        "eligible": 10,
+        "random_eligible_rescues": 8.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 8.0,
+        "random_eligible_read_ms": 4.263962,
+        "random_eligible_incremental_ms": 126.40439999999998
+      }
+    ],
+    "archive-conditioning": [
+      {
+        "budget": 0,
+        "eligible": 5,
+        "random_eligible_rescues": 0.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.0,
+        "random_eligible_read_ms": 0.0,
+        "random_eligible_incremental_ms": 0.0
+      },
+      {
+        "budget": 1,
+        "eligible": 5,
+        "random_eligible_rescues": 0.8,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.8,
+        "random_eligible_read_ms": 0.41521679999999994,
+        "random_eligible_incremental_ms": 6.4459
+      },
+      {
+        "budget": 2,
+        "eligible": 5,
+        "random_eligible_rescues": 1.6,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 1.6,
+        "random_eligible_read_ms": 0.8304335999999999,
+        "random_eligible_incremental_ms": 12.8918
+      },
+      {
+        "budget": 3,
+        "eligible": 5,
+        "random_eligible_rescues": 2.4,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 2.4,
+        "random_eligible_read_ms": 1.2456504,
+        "random_eligible_incremental_ms": 19.3377
+      },
+      {
+        "budget": 4,
+        "eligible": 5,
+        "random_eligible_rescues": 3.2,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 3.2,
+        "random_eligible_read_ms": 1.6608671999999998,
+        "random_eligible_incremental_ms": 25.7836
+      },
+      {
+        "budget": 5,
+        "eligible": 5,
+        "random_eligible_rescues": 4.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 4.0,
+        "random_eligible_read_ms": 2.076084,
+        "random_eligible_incremental_ms": 32.2295
+      }
+    ],
+    "ferry-turnaround": [
+      {
+        "budget": 0,
+        "eligible": 5,
+        "random_eligible_rescues": 0.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.0,
+        "random_eligible_read_ms": 0.0,
+        "random_eligible_incremental_ms": 0.0
+      },
+      {
+        "budget": 1,
+        "eligible": 5,
+        "random_eligible_rescues": 0.8,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 0.8,
+        "random_eligible_read_ms": 0.4375756,
+        "random_eligible_incremental_ms": 18.83498
+      },
+      {
+        "budget": 2,
+        "eligible": 5,
+        "random_eligible_rescues": 1.6,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 1.6,
+        "random_eligible_read_ms": 0.8751512,
+        "random_eligible_incremental_ms": 37.66996
+      },
+      {
+        "budget": 3,
+        "eligible": 5,
+        "random_eligible_rescues": 2.4,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 2.4,
+        "random_eligible_read_ms": 1.3127268,
+        "random_eligible_incremental_ms": 56.50494000000001
+      },
+      {
+        "budget": 4,
+        "eligible": 5,
+        "random_eligible_rescues": 3.2,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 3.2,
+        "random_eligible_read_ms": 1.7503024,
+        "random_eligible_incremental_ms": 75.33992
+      },
+      {
+        "budget": 5,
+        "eligible": 5,
+        "random_eligible_rescues": 4.0,
+        "random_eligible_harms": 0.0,
+        "random_eligible_net": 4.0,
+        "random_eligible_read_ms": 2.187878,
+        "random_eligible_incremental_ms": 94.17490000000001
+      }
+    ]
+  },
+  "real": {
+    "all": [
+      {
+        "budget": 0,
+        "eligible": 0,
+        "random_eligible_rescues": 0,
+        "random_eligible_harms": 0,
+        "random_eligible_net": 0,
+        "random_eligible_read_ms": 0,
+        "random_eligible_incremental_ms": 0
+      }
+    ],
+    "fhwa-road-length": [
+      {
+        "budget": 0,
+        "eligible": 0,
+        "random_eligible_rescues": 0,
+        "random_eligible_harms": 0,
+        "random_eligible_net": 0,
+        "random_eligible_read_ms": 0,
+        "random_eligible_incremental_ms": 0
+      }
+    ],
+    "eia-electricity-sales": [
+      {
+        "budget": 0,
+        "eligible": 0,
+        "random_eligible_rescues": 0,
+        "random_eligible_harms": 0,
+        "random_eligible_net": 0,
+        "random_eligible_read_ms": 0,
+        "random_eligible_incremental_ms": 0
+      }
+    ],
+    "census-area": [
+      {
+        "budget": 0,
+        "eligible": 0,
+        "random_eligible_rescues": 0,
+        "random_eligible_harms": 0,
+        "random_eligible_net": 0,
+        "random_eligible_read_ms": 0,
+        "random_eligible_incremental_ms": 0
+      }
+    ]
+  },
+  "stress": {
+    "all": [
+      {
+        "budget": 0,
+        "eligible": 0,
+        "random_eligible_rescues": 0,
+        "random_eligible_harms": 0,
+        "random_eligible_net": 0,
+        "random_eligible_read_ms": 0,
+        "random_eligible_incremental_ms": 0
+      }
+    ],
+    "eia-electricity-sales-partial": [
+      {
+        "budget": 0,
+        "eligible": 0,
+        "random_eligible_rescues": 0,
+        "random_eligible_harms": 0,
+        "random_eligible_net": 0,
+        "random_eligible_read_ms": 0,
+        "random_eligible_incremental_ms": 0
+      }
+    ],
+    "fhwa-road-length-partial": [
+      {
+        "budget": 0,
+        "eligible": 0,
+        "random_eligible_rescues": 0,
+        "random_eligible_harms": 0,
+        "random_eligible_net": 0,
+        "random_eligible_read_ms": 0,
+        "random_eligible_incremental_ms": 0
+      }
+    ],
+    "census-area-partial": [
+      {
+        "budget": 0,
+        "eligible": 0,
+        "random_eligible_rescues": 0,
+        "random_eligible_harms": 0,
+        "random_eligible_net": 0,
+        "random_eligible_read_ms": 0,
+        "random_eligible_incremental_ms": 0
+      }
+    ]
+  }
+}

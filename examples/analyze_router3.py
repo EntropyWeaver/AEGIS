@@ -2,6 +2,7 @@
 
 import argparse
 import gzip
+import hashlib
 import json
 import math
 import statistics
@@ -146,7 +147,8 @@ def analyze(name, data_dir, encoder):
 
 
 def curve(rows):
-    ordered = sorted((r for r in rows if r["rule_eligible"]), key=lambda r: r["id"])
+    ordered = sorted((r for r in rows if r["rule_eligible"]),
+                     key=lambda r: hashlib.sha256(("aegis-router3-v1/" + r["id"]).encode()).digest())
     oracle = sorted(rows, key=lambda r: (-r["delta"], r["id"]))
     n = len(rows)
     points = []
