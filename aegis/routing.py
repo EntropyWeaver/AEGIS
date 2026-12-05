@@ -78,6 +78,8 @@ _RECOVERABLE_REASONS = frozenset({
     EvidenceReason.WRONG_UNIT,
     EvidenceReason.STRUCTURE_UNKNOWN,
     EvidenceReason.UNIT_UNKNOWN,
+    EvidenceReason.REFERENCE_NOT_OBSERVED,
+    EvidenceReason.REFERENCE_TARGET_NOT_OBSERVED,
 })
 
 

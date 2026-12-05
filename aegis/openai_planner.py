@@ -108,13 +108,16 @@ def _message(request: PlannerRequest, calls_left: int) -> str:
             "tool": exchange.call.name, "args": asdict(exchange.call),
             "sections": exchange.result.sections, "cells": cells,
         })
-    return json.dumps({
+    payload = {
         "question": request.question, "scope": asdict(request.spec.scope),
         "evidence_gaps": request.unresolved, "turns_left": calls_left,
         "cell_columns": ["page", "line", "column", "concept", "period", "section",
                          "unit", "kind", "observed_value", "entity"],
         "history": history,
-    }, ensure_ascii=False, separators=(",", ":"))
+    }
+    if request.spec.reference is not None:
+        payload["required_reference"] = asdict(request.spec.reference)
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
 
 
 @dataclass

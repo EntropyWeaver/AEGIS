@@ -4,7 +4,7 @@ import json
 from dataclasses import astuple, replace
 from pathlib import Path
 
-from aegis.evidence import CellAddress, DocumentSnapshot, LookupScope, QuerySpec, SourceCell, ValueKind
+from aegis.evidence import CellAddress, DocumentSnapshot, LookupScope, QuerySpec, ReferenceEdge, SourceCell, ValueKind
 from aegis.lookup import LookupResult, evaluate_lookup
 from aegis.routing import LookupStage, Resources, Route, RoutingPolicy
 
@@ -40,6 +40,10 @@ def load_snapshot(path: Path) -> DocumentSnapshot:
         tuple(
             SourceCell(CellAddress(*cell["address"]), cell["text"], parse_scope(cell["scope"]))
             for cell in doc["cells"]
+        ),
+        tuple(
+            ReferenceEdge(CellAddress(*edge["source"]), CellAddress(*edge["target"]))
+            for edge in doc.get("references", ())
         ),
     )
 

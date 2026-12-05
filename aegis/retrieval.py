@@ -287,13 +287,18 @@ class RetrievalIndex:
             citations.append(self.snapshot.cite(address))
         return tuple(citations), tuple(skipped), total
 
-    def pack_scope(self, catalog: ScopeCatalog, scope: LookupScope, *, max_cells: int) -> ScopePacket:
+    def pack_scope(
+        self, catalog: ScopeCatalog, scope: LookupScope, *, max_cells: int,
+        reference: CellAddress | None = None,
+    ) -> ScopePacket:
         if catalog.snapshot is not self.snapshot:
             raise ValueError("The scope catalog must use the retrieval snapshot")
         candidates = catalog.candidates(scope)
         if not candidates:
             status = ScopePacketStatus.ABSENT_FROM_SNAPSHOT if catalog.complete else ScopePacketStatus.EMPTY
             return ScopePacket(status, 0)
+        if reference is not None and self.snapshot.reference_targets(reference):
+            candidates = tuple(dict.fromkeys((reference, *candidates)))
         if len(candidates) > max_cells:
             return ScopePacket(ScopePacketStatus.PACKET_LIMIT, len(candidates))
         citations, skipped, tokens = self._pack(candidates)

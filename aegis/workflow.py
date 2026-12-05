@@ -10,7 +10,7 @@ from typing import Annotated, Literal, TypedDict
 from langgraph.graph import END, START, StateGraph
 from langgraph.runtime import Runtime
 
-from aegis.evidence import EvidencePlan, EvidenceReason, EvidenceSpan, QuerySpec
+from aegis.evidence import CellAddress, EvidencePlan, EvidenceReason, EvidenceSpan, QuerySpec
 from aegis.lookup import LookupResult, evaluate_lookup
 from aegis.navigation import AgentLimits, AgentRun, AgentStop, Planner, run_agent
 from aegis.retrieval import RetrievalIndex, ScopeCatalog, ScopePacket, ScopePacketStatus, SearchMode, SearchTrace
@@ -195,8 +195,10 @@ def _retrieve_scope(state: _State, runtime: Runtime[_Context]) -> _State:
     if not remaining.milliseconds or not remaining.covers(context.policy.generate_and_validate):
         return {"events": (Event("scope", 0, "budget_exhausted"),)}
     assert context.scope_catalog is not None
+    spec = state["request"].spec
+    reference = {"reference": spec.reference} if spec.reference is not None else {}
     packet = context.index.pack_scope(
-        context.scope_catalog, state["request"].spec.scope, max_cells=context.limits.cells,
+        context.scope_catalog, spec.scope, max_cells=context.limits.cells, **reference,
     )
     return {
         "scope_packet": packet, "evidence": packet.citations,
@@ -363,7 +365,7 @@ class Workflow:
 
     def run_text(
         self, question: str, budget: Resources, resolver: ScopeResolver,
-        *, strategy: TextStrategy = TextStrategy.SCOPED_READ,
+        *, strategy: TextStrategy = TextStrategy.SCOPED_READ, reference: CellAddress | None = None,
     ) -> TextRun:
         """Resolve the question and run the selected route under the same deadline."""
         if not isinstance(strategy, TextStrategy):
@@ -374,6 +376,8 @@ class Workflow:
             raise ValueError("The text strategy requires a scope catalog")
         started = self.clock()
         resolution = resolver.resolve(question)
+        if reference is not None:
+            resolution = replace(resolution, spec=replace(resolution.spec, reference=reference))
         mode = SystemMode.AEGIS if strategy is TextStrategy.HYBRID_READ else SystemMode.HYBRID
         request = Request(question, resolution.spec, mode, budget)
         state = _State(
