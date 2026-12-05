@@ -1,0 +1,290 @@
+{
+  "commonmark/fence-length/rephrased-a": {
+    "answer": true,
+    "origin_line": 1927,
+    "target_id": "code-fence",
+    "fact_line": 2729,
+    "value": "3"
+  },
+  "commonmark/fence-length/rephrased-b": {
+    "answer": true,
+    "origin_line": 1927,
+    "target_id": "code-fence",
+    "fact_line": 2729,
+    "value": "3"
+  },
+  "commonmark/fence-length/implicit": {
+    "answer": true,
+    "origin_line": 1927,
+    "target_id": "code-fence",
+    "fact_line": 2729,
+    "value": "3"
+  },
+  "commonmark/fence-length/same-section": {
+    "answer": false,
+    "origin_line": 1927,
+    "target_id": "code-fence",
+    "fact_line": 2729,
+    "value": "3",
+    "redirect_fragment": "fenced-code-block"
+  },
+  "commonmark/fence-indent/rephrased-a": {
+    "answer": true,
+    "origin_line": 883,
+    "target_id": "fenced-code-blocks",
+    "fact_line": 2729,
+    "value": "3"
+  },
+  "commonmark/fence-indent/rephrased-b": {
+    "answer": true,
+    "origin_line": 883,
+    "target_id": "fenced-code-blocks",
+    "fact_line": 2729,
+    "value": "3"
+  },
+  "commonmark/fence-indent/implicit": {
+    "answer": true,
+    "origin_line": 883,
+    "target_id": "fenced-code-blocks",
+    "fact_line": 2729,
+    "value": "3"
+  },
+  "commonmark/fence-indent/same-section": {
+    "answer": false,
+    "origin_line": 883,
+    "target_id": "fenced-code-blocks",
+    "fact_line": 2729,
+    "value": "3",
+    "redirect_fragment": "code-fence"
+  },
+  "commonmark/quote-indent/rephrased-a": {
+    "answer": true,
+    "origin_line": 5185,
+    "target_id": "block-quote-marker",
+    "fact_line": 5033,
+    "value": "3"
+  },
+  "commonmark/quote-indent/rephrased-b": {
+    "answer": true,
+    "origin_line": 5185,
+    "target_id": "block-quote-marker",
+    "fact_line": 5033,
+    "value": "3"
+  },
+  "commonmark/quote-indent/implicit": {
+    "answer": true,
+    "origin_line": 5185,
+    "target_id": "block-quote-marker",
+    "fact_line": 5033,
+    "value": "3"
+  },
+  "commonmark/quote-indent/same-section": {
+    "answer": false,
+    "origin_line": 5185,
+    "target_id": "block-quote-marker",
+    "fact_line": 5033,
+    "value": "3",
+    "redirect_fragment": "block-quotes"
+  },
+  "commonmark/atx-length/rephrased-a": {
+    "answer": true,
+    "origin_line": 1927,
+    "target_id": "atx-headings",
+    "fact_line": 1607,
+    "value": "6"
+  },
+  "commonmark/atx-length/rephrased-b": {
+    "answer": true,
+    "origin_line": 1927,
+    "target_id": "atx-headings",
+    "fact_line": 1607,
+    "value": "6"
+  },
+  "commonmark/atx-length/implicit": {
+    "answer": true,
+    "origin_line": 1927,
+    "target_id": "atx-headings",
+    "fact_line": 1607,
+    "value": "6"
+  },
+  "commonmark/atx-length/same-section": {
+    "answer": false,
+    "origin_line": 1927,
+    "target_id": "atx-headings",
+    "fact_line": 1607,
+    "value": "6",
+    "redirect_fragment": "atx-heading"
+  },
+  "yaml/node-kinds/rephrased-a": {
+    "answer": true,
+    "origin_line": 985,
+    "target_id": "nodes",
+    "fact_line": 1151,
+    "value": "3"
+  },
+  "yaml/node-kinds/rephrased-b": {
+    "answer": true,
+    "origin_line": 985,
+    "target_id": "nodes",
+    "fact_line": 1151,
+    "value": "3"
+  },
+  "yaml/node-kinds/implicit": {
+    "answer": true,
+    "origin_line": 985,
+    "target_id": "nodes",
+    "fact_line": 1151,
+    "value": "3"
+  },
+  "yaml/node-kinds/same-section": {
+    "answer": false,
+    "origin_line": 985,
+    "target_id": "nodes",
+    "fact_line": 1151,
+    "value": "3",
+    "redirect_fragment": "review-alt-node-kinds"
+  },
+  "yaml/block-styles/rephrased-a": {
+    "answer": true,
+    "origin_line": 1377,
+    "target_id": "block-scalar-styles",
+    "fact_line": 6206,
+    "value": "2"
+  },
+  "yaml/block-styles/rephrased-b": {
+    "answer": true,
+    "origin_line": 1377,
+    "target_id": "block-scalar-styles",
+    "fact_line": 6206,
+    "value": "2"
+  },
+  "yaml/block-styles/implicit": {
+    "answer": true,
+    "origin_line": 1377,
+    "target_id": "block-scalar-styles",
+    "fact_line": 6206,
+    "value": "2"
+  },
+  "yaml/block-styles/same-section": {
+    "answer": false,
+    "origin_line": 1377,
+    "target_id": "block-scalar-styles",
+    "fact_line": 6206,
+    "value": "2",
+    "redirect_fragment": "review-alt-block-styles"
+  },
+  "yaml/flow-styles/rephrased-a": {
+    "answer": true,
+    "origin_line": 3225,
+    "target_id": "flow-scalar-styles",
+    "fact_line": 4829,
+    "value": "3"
+  },
+  "yaml/flow-styles/rephrased-b": {
+    "answer": true,
+    "origin_line": 3225,
+    "target_id": "flow-scalar-styles",
+    "fact_line": 4829,
+    "value": "3"
+  },
+  "yaml/flow-styles/implicit": {
+    "answer": true,
+    "origin_line": 3225,
+    "target_id": "flow-scalar-styles",
+    "fact_line": 4829,
+    "value": "3"
+  },
+  "yaml/flow-styles/same-section": {
+    "answer": false,
+    "origin_line": 3225,
+    "target_id": "flow-scalar-styles",
+    "fact_line": 4829,
+    "value": "3",
+    "redirect_fragment": "review-alt-flow-styles"
+  },
+  "yaml/chomping/rephrased-a": {
+    "answer": true,
+    "origin_line": 6658,
+    "target_id": "block-chomping-indicator",
+    "fact_line": 6385,
+    "value": "3"
+  },
+  "yaml/chomping/rephrased-b": {
+    "answer": true,
+    "origin_line": 6658,
+    "target_id": "block-chomping-indicator",
+    "fact_line": 6385,
+    "value": "3"
+  },
+  "yaml/chomping/implicit": {
+    "answer": true,
+    "origin_line": 6658,
+    "target_id": "block-chomping-indicator",
+    "fact_line": 6385,
+    "value": "3"
+  },
+  "yaml/chomping/same-section": {
+    "answer": false,
+    "origin_line": 6658,
+    "target_id": "block-chomping-indicator",
+    "fact_line": 6385,
+    "value": "3",
+    "redirect_fragment": "review-alt-chomping"
+  },
+  "commonmark/fence-length/direct": {
+    "answer": true,
+    "origin_line": null,
+    "target_id": "code-fence",
+    "fact_line": 2729,
+    "value": "3"
+  },
+  "commonmark/fence-indent/direct": {
+    "answer": true,
+    "origin_line": null,
+    "target_id": "fenced-code-blocks",
+    "fact_line": 2729,
+    "value": "3"
+  },
+  "commonmark/quote-indent/direct": {
+    "answer": true,
+    "origin_line": null,
+    "target_id": "block-quote-marker",
+    "fact_line": 5033,
+    "value": "3"
+  },
+  "commonmark/atx-length/direct": {
+    "answer": true,
+    "origin_line": null,
+    "target_id": "atx-headings",
+    "fact_line": 1607,
+    "value": "6"
+  },
+  "yaml/node-kinds/direct": {
+    "answer": true,
+    "origin_line": null,
+    "target_id": "nodes",
+    "fact_line": 1151,
+    "value": "3"
+  },
+  "yaml/block-styles/direct": {
+    "answer": true,
+    "origin_line": null,
+    "target_id": "block-scalar-styles",
+    "fact_line": 6206,
+    "value": "2"
+  },
+  "yaml/flow-styles/direct": {
+    "answer": true,
+    "origin_line": null,
+    "target_id": "flow-scalar-styles",
+    "fact_line": 4829,
+    "value": "3"
+  },
+  "yaml/chomping/direct": {
+    "answer": true,
+    "origin_line": null,
+    "target_id": "block-chomping-indicator",
+    "fact_line": 6385,
+    "value": "3"
+  }
+}

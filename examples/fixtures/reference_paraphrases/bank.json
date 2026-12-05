@@ -1,0 +1,316 @@
+{
+  "families": {
+    "commonmark": {
+      "url": "https://spec.commonmark.org/0.31.2/",
+      "sha256": "c85f56cc2101f761cc94215c677cd2c7c1ecca9c47be016479fdfe718af60f0d",
+      "bytes": 514698
+    },
+    "yaml": {
+      "url": "https://yaml.org/spec/1.2.2/",
+      "sha256": "2fe1bf40792df22ef8b8a5972a34c48e639969222e0bbae605aa9bb2ca85e9ab",
+      "bytes": 383078
+    }
+  },
+  "cases": [
+    {
+      "id": "commonmark/fence-length/rephrased-a",
+      "family": "commonmark",
+      "cohort": "rephrased-a",
+      "question": "From the section on Setext titles, use the code fence link. In the definition of a code fence under Fenced code blocks, what is the least number of backticks?"
+    },
+    {
+      "id": "commonmark/fence-length/rephrased-b",
+      "family": "commonmark",
+      "cohort": "rephrased-b",
+      "question": "In Setext headings, follow the link about code fences. How many grave accents at minimum are required by the code-fence definition in Fenced code blocks?"
+    },
+    {
+      "id": "commonmark/fence-length/implicit",
+      "family": "commonmark",
+      "cohort": "implicit",
+      "question": "When Setext titles rule out a code fence, how short can that fence be?"
+    },
+    {
+      "id": "commonmark/fence-length/same-section",
+      "family": "commonmark",
+      "cohort": "same-section",
+      "question": "From the section on Setext titles, use the code fence link. In the definition of a code fence under Fenced code blocks, what is the least number of backticks?",
+      "legacy_question": "In “Setext headings”, follow the reference labeled “code fence”. What is the minimum of backtick characters in “Fenced code blocks”?",
+      "mutation": {
+        "origin_line": 1927,
+        "label": "code fence",
+        "href": "#code-fence",
+        "decoy_href": "#fenced-code-block"
+      }
+    },
+    {
+      "id": "commonmark/fence-indent/rephrased-a",
+      "family": "commonmark",
+      "cohort": "rephrased-a",
+      "question": "From the section on escapes with a backslash, use the fenced code blocks link. In the Fenced code blocks section as a whole, what is the greatest indentation in spaces?"
+    },
+    {
+      "id": "commonmark/fence-indent/rephrased-b",
+      "family": "commonmark",
+      "cohort": "rephrased-b",
+      "question": "In Backslash escapes, follow the link about fenced blocks. How many indentation spaces at most are allowed by the Fenced code blocks section as a whole?"
+    },
+    {
+      "id": "commonmark/fence-indent/implicit",
+      "family": "commonmark",
+      "cohort": "implicit",
+      "question": "The backslash note points to fenced blocks. How far can I indent one?"
+    },
+    {
+      "id": "commonmark/fence-indent/same-section",
+      "family": "commonmark",
+      "cohort": "same-section",
+      "question": "From the section on escapes with a backslash, use the fenced code blocks link. In the Fenced code blocks section as a whole, what is the greatest indentation in spaces?",
+      "legacy_question": "In “Backslash escapes”, follow the reference labeled “fenced code blocks”. What is the maximum of spaces in “Fenced code blocks”?",
+      "mutation": {
+        "origin_line": 883,
+        "label": "fenced code blocks",
+        "href": "#fenced-code-blocks",
+        "decoy_href": "#code-fence"
+      }
+    },
+    {
+      "id": "commonmark/quote-indent/rephrased-a",
+      "family": "commonmark",
+      "cohort": "rephrased-a",
+      "question": "From the section on block quotations, use the quotation markers link. In the definition of a block quote marker under Block quotes, what is the greatest indentation in spaces?"
+    },
+    {
+      "id": "commonmark/quote-indent/rephrased-b",
+      "family": "commonmark",
+      "cohort": "rephrased-b",
+      "question": "In Block quotes, follow the link about blockquote markers. How many indentation spaces at most are allowed by the block-quote-marker definition in Block quotes?"
+    },
+    {
+      "id": "commonmark/quote-indent/implicit",
+      "family": "commonmark",
+      "cohort": "implicit",
+      "question": "How far can the marker mentioned in the laziness note be indented?"
+    },
+    {
+      "id": "commonmark/quote-indent/same-section",
+      "family": "commonmark",
+      "cohort": "same-section",
+      "question": "From the section on block quotations, use the quotation markers link. In the definition of a block quote marker under Block quotes, what is the greatest indentation in spaces?",
+      "legacy_question": "In “Block quotes”, follow the reference labeled “block quote markers”. What is the maximum of spaces in “Block quotes”?",
+      "mutation": {
+        "origin_line": 5185,
+        "label": "block quote markers",
+        "href": "#block-quote-marker",
+        "decoy_href": "#block-quotes"
+      }
+    },
+    {
+      "id": "commonmark/atx-length/rephrased-a",
+      "family": "commonmark",
+      "cohort": "rephrased-a",
+      "question": "From the section on Setext titles, use the ATX title link. In the ATX headings section as a whole, what is the greatest number of hash marks?"
+    },
+    {
+      "id": "commonmark/atx-length/rephrased-b",
+      "family": "commonmark",
+      "cohort": "rephrased-b",
+      "question": "In Setext headings, follow the link about ATX headings. How many number signs at most are allowed by the ATX headings section as a whole?"
+    },
+    {
+      "id": "commonmark/atx-length/implicit",
+      "family": "commonmark",
+      "cohort": "implicit",
+      "question": "The Setext rules mention ATX. What's the cap on the leading symbols?"
+    },
+    {
+      "id": "commonmark/atx-length/same-section",
+      "family": "commonmark",
+      "cohort": "same-section",
+      "question": "From the section on Setext titles, use the ATX title link. In the ATX headings section as a whole, what is the greatest number of hash marks?",
+      "legacy_question": "In “Setext headings”, follow the reference labeled “ATX heading”. What is the maximum of hash characters in “ATX headings”?",
+      "mutation": {
+        "origin_line": 1927,
+        "label": "ATX heading",
+        "href": "#atx-headings",
+        "decoy_href": "#atx-heading"
+      }
+    },
+    {
+      "id": "yaml/node-kinds/rephrased-a",
+      "family": "yaml",
+      "cohort": "rephrased-a",
+      "question": "From the section on dumping, use the node types link. In the Nodes section as a whole, how many kinds of nodes are there?"
+    },
+    {
+      "id": "yaml/node-kinds/rephrased-b",
+      "family": "yaml",
+      "cohort": "rephrased-b",
+      "question": "In Dump, follow the link about types of nodes. How many varieties of nodes does the Nodes section as a whole list?"
+    },
+    {
+      "id": "yaml/node-kinds/implicit",
+      "family": "yaml",
+      "cohort": "implicit",
+      "question": "When dumping a representation graph, how many types of node does that link lead to?"
+    },
+    {
+      "id": "yaml/node-kinds/same-section",
+      "family": "yaml",
+      "cohort": "same-section",
+      "question": "From the section on dumping, use the node types link. In the Nodes section as a whole, how many kinds of nodes are there?",
+      "legacy_question": "In “Dump”, follow the reference labeled “node kinds”. What is the count of kinds in “Nodes”?",
+      "mutation": {
+        "origin_line": 985,
+        "label": "node kinds",
+        "href": "#nodes",
+        "decoy_href": "#review-alt-node-kinds",
+        "new_fragment_line": 1151
+      }
+    },
+    {
+      "id": "yaml/block-styles/rephrased-a",
+      "family": "yaml",
+      "cohort": "rephrased-a",
+      "question": "From the section on styles of nodes, use the block scalars link. In the Block Scalar Styles section as a whole, how many styles of block scalar are there?"
+    },
+    {
+      "id": "yaml/block-styles/rephrased-b",
+      "family": "yaml",
+      "cohort": "rephrased-b",
+      "question": "In Node Styles, follow the link about block-style scalars. How many block scalar forms does the Block Scalar Styles section as a whole list?"
+    },
+    {
+      "id": "yaml/block-styles/implicit",
+      "family": "yaml",
+      "cohort": "implicit",
+      "question": "The styles discussion mentions block scalars. How many options does the linked explanation give?"
+    },
+    {
+      "id": "yaml/block-styles/same-section",
+      "family": "yaml",
+      "cohort": "same-section",
+      "question": "From the section on styles of nodes, use the block scalars link. In the Block Scalar Styles section as a whole, how many styles of block scalar are there?",
+      "legacy_question": "In “Node Styles”, follow the reference labeled “Block scalar”. What is the count of block scalar styles in “Block Scalar Styles”?",
+      "mutation": {
+        "origin_line": 1377,
+        "label": "Block scalar",
+        "href": "#block-scalar-styles",
+        "decoy_href": "#review-alt-block-styles",
+        "new_fragment_line": 6206
+      }
+    },
+    {
+      "id": "yaml/flow-styles/rephrased-a",
+      "family": "yaml",
+      "cohort": "rephrased-a",
+      "question": "From the section on prefixes on lines, use the flow scalar forms link. In the Flow Scalar Styles section as a whole, how many styles of flow scalar are there?"
+    },
+    {
+      "id": "yaml/flow-styles/rephrased-b",
+      "family": "yaml",
+      "cohort": "rephrased-b",
+      "question": "In Line Prefixes, follow the link about styles of flow scalars. How many flow scalar forms does the Flow Scalar Styles section as a whole list?"
+    },
+    {
+      "id": "yaml/flow-styles/implicit",
+      "family": "yaml",
+      "cohort": "implicit",
+      "question": "How many forms are covered by that scalar-styles link in the bit about prefixes?"
+    },
+    {
+      "id": "yaml/flow-styles/same-section",
+      "family": "yaml",
+      "cohort": "same-section",
+      "question": "From the section on prefixes on lines, use the flow scalar forms link. In the Flow Scalar Styles section as a whole, how many styles of flow scalar are there?",
+      "legacy_question": "In “Line Prefixes”, follow the reference labeled “flow scalar styles”. What is the count of flow scalar styles in “Flow Scalar Styles”?",
+      "mutation": {
+        "origin_line": 3225,
+        "label": "flow scalar styles",
+        "href": "#flow-scalar-styles",
+        "decoy_href": "#review-alt-flow-styles",
+        "new_fragment_line": 4829
+      }
+    },
+    {
+      "id": "yaml/chomping/rephrased-a",
+      "family": "yaml",
+      "cohort": "rephrased-a",
+      "question": "From the section on literal scalars, use the chomping link. In the Block Chomping Indicator section as a whole, how many chomping options are there?"
+    },
+    {
+      "id": "yaml/chomping/rephrased-b",
+      "family": "yaml",
+      "cohort": "rephrased-b",
+      "question": "In Literal Style, follow the link about chomped line breaks. How many ways of chomping does the Block Chomping Indicator section as a whole list?"
+    },
+    {
+      "id": "yaml/chomping/implicit",
+      "family": "yaml",
+      "cohort": "implicit",
+      "question": "The literal-style note says the final breaks are chomped. How many ways can that be done?"
+    },
+    {
+      "id": "yaml/chomping/same-section",
+      "family": "yaml",
+      "cohort": "same-section",
+      "question": "From the section on literal scalars, use the chomping link. In the Block Chomping Indicator section as a whole, how many chomping options are there?",
+      "legacy_question": "In “Literal Style”, follow the reference labeled “chomped”. What is the count of chomping methods in “Block Chomping Indicator”?",
+      "mutation": {
+        "origin_line": 6658,
+        "label": "chomped",
+        "href": "#block-chomping-indicator",
+        "decoy_href": "#review-alt-chomping",
+        "new_fragment_line": 6385
+      }
+    },
+    {
+      "id": "commonmark/fence-length/direct",
+      "family": "commonmark",
+      "cohort": "direct",
+      "question": "What is the minimum of backtick characters in “Fenced code blocks”?"
+    },
+    {
+      "id": "commonmark/fence-indent/direct",
+      "family": "commonmark",
+      "cohort": "direct",
+      "question": "What is the maximum of spaces in “Fenced code blocks”?"
+    },
+    {
+      "id": "commonmark/quote-indent/direct",
+      "family": "commonmark",
+      "cohort": "direct",
+      "question": "What is the maximum of spaces in “Block quotes”?"
+    },
+    {
+      "id": "commonmark/atx-length/direct",
+      "family": "commonmark",
+      "cohort": "direct",
+      "question": "What is the maximum of hash characters in “ATX headings”?"
+    },
+    {
+      "id": "yaml/node-kinds/direct",
+      "family": "yaml",
+      "cohort": "direct",
+      "question": "What is the count of kinds in “Nodes”?"
+    },
+    {
+      "id": "yaml/block-styles/direct",
+      "family": "yaml",
+      "cohort": "direct",
+      "question": "What is the count of block scalar styles in “Block Scalar Styles”?"
+    },
+    {
+      "id": "yaml/flow-styles/direct",
+      "family": "yaml",
+      "cohort": "direct",
+      "question": "What is the count of flow scalar styles in “Flow Scalar Styles”?"
+    },
+    {
+      "id": "yaml/chomping/direct",
+      "family": "yaml",
+      "cohort": "direct",
+      "question": "What is the count of chomping methods in “Block Chomping Indicator”?"
+    }
+  ]
+}
