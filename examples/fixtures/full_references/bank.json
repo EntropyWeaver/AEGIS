@@ -1,0 +1,400 @@
+{
+  "families": {
+    "commonmark": {
+      "url": "https://spec.commonmark.org/0.31.2/",
+      "sha256": "c85f56cc2101f761cc94215c677cd2c7c1ecca9c47be016479fdfe718af60f0d",
+      "bytes": 514698
+    },
+    "yaml": {
+      "url": "https://yaml.org/spec/1.2.2/",
+      "sha256": "2fe1bf40792df22ef8b8a5972a34c48e639969222e0bbae605aa9bb2ca85e9ab",
+      "bytes": 383078
+    }
+  },
+  "cases": [
+    {
+      "id": "commonmark/fence-length/intact",
+      "family": "commonmark",
+      "variant": "intact",
+      "question": "In “Setext headings”, follow the reference labeled “code fence”. What is the minimum of backtick characters in “Fenced code blocks”?"
+    },
+    {
+      "id": "commonmark/fence-length/removed",
+      "family": "commonmark",
+      "variant": "removed",
+      "question": "In “Setext headings”, follow the reference labeled “code fence”. What is the minimum of backtick characters in “Fenced code blocks”?",
+      "mutation": {
+        "origin_line": 1927,
+        "label": "code fence",
+        "href": "#code-fence",
+        "decoy_href": "#indented-chunk"
+      }
+    },
+    {
+      "id": "commonmark/fence-length/redirected",
+      "family": "commonmark",
+      "variant": "redirected",
+      "question": "In “Setext headings”, follow the reference labeled “code fence”. What is the minimum of backtick characters in “Fenced code blocks”?",
+      "mutation": {
+        "origin_line": 1927,
+        "label": "code fence",
+        "href": "#code-fence",
+        "decoy_href": "#indented-chunk"
+      }
+    },
+    {
+      "id": "commonmark/fence-length/ambiguous",
+      "family": "commonmark",
+      "variant": "ambiguous",
+      "question": "In “Setext headings”, follow the reference labeled “code fence”. What is the minimum of backtick characters in “Fenced code blocks”?",
+      "mutation": {
+        "origin_line": 1927,
+        "label": "code fence",
+        "href": "#code-fence",
+        "decoy_href": "#indented-chunk"
+      }
+    },
+    {
+      "id": "commonmark/fence-length/direct",
+      "family": "commonmark",
+      "variant": "direct",
+      "question": "What is the minimum of backtick characters in “Fenced code blocks”?"
+    },
+    {
+      "id": "commonmark/fence-indent/intact",
+      "family": "commonmark",
+      "variant": "intact",
+      "question": "In “Backslash escapes”, follow the reference labeled “fenced code blocks”. What is the maximum of spaces in “Fenced code blocks”?"
+    },
+    {
+      "id": "commonmark/fence-indent/removed",
+      "family": "commonmark",
+      "variant": "removed",
+      "question": "In “Backslash escapes”, follow the reference labeled “fenced code blocks”. What is the maximum of spaces in “Fenced code blocks”?",
+      "mutation": {
+        "origin_line": 883,
+        "label": "fenced code blocks",
+        "href": "#fenced-code-blocks",
+        "decoy_href": "#block-quote-marker"
+      }
+    },
+    {
+      "id": "commonmark/fence-indent/redirected",
+      "family": "commonmark",
+      "variant": "redirected",
+      "question": "In “Backslash escapes”, follow the reference labeled “fenced code blocks”. What is the maximum of spaces in “Fenced code blocks”?",
+      "mutation": {
+        "origin_line": 883,
+        "label": "fenced code blocks",
+        "href": "#fenced-code-blocks",
+        "decoy_href": "#block-quote-marker"
+      }
+    },
+    {
+      "id": "commonmark/fence-indent/ambiguous",
+      "family": "commonmark",
+      "variant": "ambiguous",
+      "question": "In “Backslash escapes”, follow the reference labeled “fenced code blocks”. What is the maximum of spaces in “Fenced code blocks”?",
+      "mutation": {
+        "origin_line": 883,
+        "label": "fenced code blocks",
+        "href": "#fenced-code-blocks",
+        "decoy_href": "#block-quote-marker"
+      }
+    },
+    {
+      "id": "commonmark/fence-indent/direct",
+      "family": "commonmark",
+      "variant": "direct",
+      "question": "What is the maximum of spaces in “Fenced code blocks”?"
+    },
+    {
+      "id": "commonmark/quote-indent/intact",
+      "family": "commonmark",
+      "variant": "intact",
+      "question": "In “Block quotes”, follow the reference labeled “block quote markers”. What is the maximum of spaces in “Block quotes”?"
+    },
+    {
+      "id": "commonmark/quote-indent/removed",
+      "family": "commonmark",
+      "variant": "removed",
+      "question": "In “Block quotes”, follow the reference labeled “block quote markers”. What is the maximum of spaces in “Block quotes”?",
+      "mutation": {
+        "origin_line": 5185,
+        "label": "block quote markers",
+        "href": "#block-quote-marker",
+        "decoy_href": "#code-fence"
+      }
+    },
+    {
+      "id": "commonmark/quote-indent/redirected",
+      "family": "commonmark",
+      "variant": "redirected",
+      "question": "In “Block quotes”, follow the reference labeled “block quote markers”. What is the maximum of spaces in “Block quotes”?",
+      "mutation": {
+        "origin_line": 5185,
+        "label": "block quote markers",
+        "href": "#block-quote-marker",
+        "decoy_href": "#code-fence"
+      }
+    },
+    {
+      "id": "commonmark/quote-indent/ambiguous",
+      "family": "commonmark",
+      "variant": "ambiguous",
+      "question": "In “Block quotes”, follow the reference labeled “block quote markers”. What is the maximum of spaces in “Block quotes”?",
+      "mutation": {
+        "origin_line": 5185,
+        "label": "block quote markers",
+        "href": "#block-quote-marker",
+        "decoy_href": "#code-fence"
+      }
+    },
+    {
+      "id": "commonmark/quote-indent/direct",
+      "family": "commonmark",
+      "variant": "direct",
+      "question": "What is the maximum of spaces in “Block quotes”?"
+    },
+    {
+      "id": "commonmark/atx-length/intact",
+      "family": "commonmark",
+      "variant": "intact",
+      "question": "In “Setext headings”, follow the reference labeled “ATX heading”. What is the maximum of hash characters in “ATX headings”?"
+    },
+    {
+      "id": "commonmark/atx-length/removed",
+      "family": "commonmark",
+      "variant": "removed",
+      "question": "In “Setext headings”, follow the reference labeled “ATX heading”. What is the maximum of hash characters in “ATX headings”?",
+      "mutation": {
+        "origin_line": 1927,
+        "label": "ATX heading",
+        "href": "#atx-headings",
+        "decoy_href": "#thematic-break"
+      }
+    },
+    {
+      "id": "commonmark/atx-length/redirected",
+      "family": "commonmark",
+      "variant": "redirected",
+      "question": "In “Setext headings”, follow the reference labeled “ATX heading”. What is the maximum of hash characters in “ATX headings”?",
+      "mutation": {
+        "origin_line": 1927,
+        "label": "ATX heading",
+        "href": "#atx-headings",
+        "decoy_href": "#thematic-break"
+      }
+    },
+    {
+      "id": "commonmark/atx-length/ambiguous",
+      "family": "commonmark",
+      "variant": "ambiguous",
+      "question": "In “Setext headings”, follow the reference labeled “ATX heading”. What is the maximum of hash characters in “ATX headings”?",
+      "mutation": {
+        "origin_line": 1927,
+        "label": "ATX heading",
+        "href": "#atx-headings",
+        "decoy_href": "#thematic-break"
+      }
+    },
+    {
+      "id": "commonmark/atx-length/direct",
+      "family": "commonmark",
+      "variant": "direct",
+      "question": "What is the maximum of hash characters in “ATX headings”?"
+    },
+    {
+      "id": "yaml/node-kinds/intact",
+      "family": "yaml",
+      "variant": "intact",
+      "question": "In “Dump”, follow the reference labeled “node kinds”. What is the count of kinds in “Nodes”?"
+    },
+    {
+      "id": "yaml/node-kinds/removed",
+      "family": "yaml",
+      "variant": "removed",
+      "question": "In “Dump”, follow the reference labeled “node kinds”. What is the count of kinds in “Nodes”?",
+      "mutation": {
+        "origin_line": 985,
+        "label": "node kinds",
+        "href": "#nodes",
+        "decoy_href": "#flow-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/node-kinds/redirected",
+      "family": "yaml",
+      "variant": "redirected",
+      "question": "In “Dump”, follow the reference labeled “node kinds”. What is the count of kinds in “Nodes”?",
+      "mutation": {
+        "origin_line": 985,
+        "label": "node kinds",
+        "href": "#nodes",
+        "decoy_href": "#flow-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/node-kinds/ambiguous",
+      "family": "yaml",
+      "variant": "ambiguous",
+      "question": "In “Dump”, follow the reference labeled “node kinds”. What is the count of kinds in “Nodes”?",
+      "mutation": {
+        "origin_line": 985,
+        "label": "node kinds",
+        "href": "#nodes",
+        "decoy_href": "#flow-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/node-kinds/direct",
+      "family": "yaml",
+      "variant": "direct",
+      "question": "What is the count of kinds in “Nodes”?"
+    },
+    {
+      "id": "yaml/block-styles/intact",
+      "family": "yaml",
+      "variant": "intact",
+      "question": "In “Node Styles”, follow the reference labeled “Block scalar”. What is the count of block scalar styles in “Block Scalar Styles”?"
+    },
+    {
+      "id": "yaml/block-styles/removed",
+      "family": "yaml",
+      "variant": "removed",
+      "question": "In “Node Styles”, follow the reference labeled “Block scalar”. What is the count of block scalar styles in “Block Scalar Styles”?",
+      "mutation": {
+        "origin_line": 1377,
+        "label": "Block scalar",
+        "href": "#block-scalar-styles",
+        "decoy_href": "#flow-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/block-styles/redirected",
+      "family": "yaml",
+      "variant": "redirected",
+      "question": "In “Node Styles”, follow the reference labeled “Block scalar”. What is the count of block scalar styles in “Block Scalar Styles”?",
+      "mutation": {
+        "origin_line": 1377,
+        "label": "Block scalar",
+        "href": "#block-scalar-styles",
+        "decoy_href": "#flow-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/block-styles/ambiguous",
+      "family": "yaml",
+      "variant": "ambiguous",
+      "question": "In “Node Styles”, follow the reference labeled “Block scalar”. What is the count of block scalar styles in “Block Scalar Styles”?",
+      "mutation": {
+        "origin_line": 1377,
+        "label": "Block scalar",
+        "href": "#block-scalar-styles",
+        "decoy_href": "#flow-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/block-styles/direct",
+      "family": "yaml",
+      "variant": "direct",
+      "question": "What is the count of block scalar styles in “Block Scalar Styles”?"
+    },
+    {
+      "id": "yaml/flow-styles/intact",
+      "family": "yaml",
+      "variant": "intact",
+      "question": "In “Line Prefixes”, follow the reference labeled “flow scalar styles”. What is the count of flow scalar styles in “Flow Scalar Styles”?"
+    },
+    {
+      "id": "yaml/flow-styles/removed",
+      "family": "yaml",
+      "variant": "removed",
+      "question": "In “Line Prefixes”, follow the reference labeled “flow scalar styles”. What is the count of flow scalar styles in “Flow Scalar Styles”?",
+      "mutation": {
+        "origin_line": 3225,
+        "label": "flow scalar styles",
+        "href": "#flow-scalar-styles",
+        "decoy_href": "#block-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/flow-styles/redirected",
+      "family": "yaml",
+      "variant": "redirected",
+      "question": "In “Line Prefixes”, follow the reference labeled “flow scalar styles”. What is the count of flow scalar styles in “Flow Scalar Styles”?",
+      "mutation": {
+        "origin_line": 3225,
+        "label": "flow scalar styles",
+        "href": "#flow-scalar-styles",
+        "decoy_href": "#block-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/flow-styles/ambiguous",
+      "family": "yaml",
+      "variant": "ambiguous",
+      "question": "In “Line Prefixes”, follow the reference labeled “flow scalar styles”. What is the count of flow scalar styles in “Flow Scalar Styles”?",
+      "mutation": {
+        "origin_line": 3225,
+        "label": "flow scalar styles",
+        "href": "#flow-scalar-styles",
+        "decoy_href": "#block-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/flow-styles/direct",
+      "family": "yaml",
+      "variant": "direct",
+      "question": "What is the count of flow scalar styles in “Flow Scalar Styles”?"
+    },
+    {
+      "id": "yaml/chomping/intact",
+      "family": "yaml",
+      "variant": "intact",
+      "question": "In “Literal Style”, follow the reference labeled “chomped”. What is the count of chomping methods in “Block Chomping Indicator”?"
+    },
+    {
+      "id": "yaml/chomping/removed",
+      "family": "yaml",
+      "variant": "removed",
+      "question": "In “Literal Style”, follow the reference labeled “chomped”. What is the count of chomping methods in “Block Chomping Indicator”?",
+      "mutation": {
+        "origin_line": 6658,
+        "label": "chomped",
+        "href": "#block-chomping-indicator",
+        "decoy_href": "#flow-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/chomping/redirected",
+      "family": "yaml",
+      "variant": "redirected",
+      "question": "In “Literal Style”, follow the reference labeled “chomped”. What is the count of chomping methods in “Block Chomping Indicator”?",
+      "mutation": {
+        "origin_line": 6658,
+        "label": "chomped",
+        "href": "#block-chomping-indicator",
+        "decoy_href": "#flow-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/chomping/ambiguous",
+      "family": "yaml",
+      "variant": "ambiguous",
+      "question": "In “Literal Style”, follow the reference labeled “chomped”. What is the count of chomping methods in “Block Chomping Indicator”?",
+      "mutation": {
+        "origin_line": 6658,
+        "label": "chomped",
+        "href": "#block-chomping-indicator",
+        "decoy_href": "#flow-scalar-styles"
+      }
+    },
+    {
+      "id": "yaml/chomping/direct",
+      "family": "yaml",
+      "variant": "direct",
+      "question": "What is the count of chomping methods in “Block Chomping Indicator”?"
+    }
+  ]
+}
