@@ -70,6 +70,7 @@ class Parsed:
     catalog: ScopeCatalog
     links: tuple[Link, ...]
     fragment_sections: dict[str, str]
+    fragment_titles: dict[str, tuple[str, str]]
     stats: dict
 
 
@@ -85,6 +86,11 @@ def apply_mutation(root, mutation, variant):
         del a.attrib["href"]
         return
     decoy = mutation["decoy_href"]
+    if "new_fragment_line" in mutation:
+        paragraphs = [p for p in root.xpath("//p") if p.sourceline == mutation["new_fragment_line"]]
+        if len(paragraphs) != 1 or paragraphs[0].get("id"):
+            raise ValueError("Expected one paragraph without an ID for the control")
+        paragraphs[0].set("id", decoy[1:])
     if not root.xpath("//*[@id=$anchor]", anchor=decoy[1:]):
         raise ValueError("Decoy target missing")
     if variant == "redirected":
@@ -146,20 +152,24 @@ def parse_document(family, raw, *, mutation=None, variant=None):
                 links.append(Link(address, section, normalize(label), fragment))
 
     cells_by_address = {cell.address: cell for cell in cells}
-    destinations, sections = {}, {}
+    destinations, sections, titles = {}, {}, {}
     for fragment, elements in ids.items():
         if len(elements) != 1:
             continue
         element = elements[0]
         if element.tag in HEADINGS:
             targets = heading_cells[element]
+            title = ("section", heading_name(element))
         elif element.tag == "div" and not text_of(element) and element.getnext() is not None:
             sibling = element.getnext()
             targets = heading_cells[sibling] if sibling.tag in HEADINGS else ()
+            title = ("section", heading_name(sibling))
         else:
             paragraphs_at_anchor = [element] if element.tag == "p" else element.xpath("ancestor::p[1]")
             targets = paragraph_cells[paragraphs_at_anchor[0]] if paragraphs_at_anchor else ()
+            title = ("definition", normalize(text_of(element))) if element.tag == "a" else ("passage", fragment)
         if targets:
+            titles[fragment] = title
             destinations[fragment] = targets
             sections[fragment] = cells_by_address[targets[0]].scope.section
 
@@ -167,13 +177,13 @@ def parse_document(family, raw, *, mutation=None, variant=None):
                   for link in links for target in destinations.get(link.fragment, ()))
     snapshot = DocumentSnapshot(family, tuple(cells), edges)
     index = RetrievalIndex(snapshot, config=SearchConfig())
-    return Parsed(index, ScopeCatalog(snapshot), tuple(links), sections, {
+    return Parsed(index, ScopeCatalog(snapshot), tuple(links), sections, titles, {
         "paragraphs_parsed": paragraphs, "internal_prose_links": len(links),
         "numeric_facts": len(cells) - len(links), "reference_edges": len(edges),
     })
 
 
-def decide(document, family, question):
+def decide(document, family, question, *, expected_target=None):
     result = {"outcome": "abstain", "reason": "unsupported_question", "origin": None,
               "fragment": None, "observed": [], "packed": [], "cited": [], "value": None,
               "packet_tokens": 0, "edge": [], "origin_candidates": []}
@@ -195,6 +205,8 @@ def decide(document, family, question):
         targets = document.index.snapshot.reference_targets(reference)
         result.update(origin=astuple(reference), fragment=link.fragment,
                       edge=[astuple(a) for a in sorted(targets)])
+        if expected_target is not None and document.fragment_titles.get(link.fragment) != expected_target:
+            return result | {"reason": "reference_anchor_mismatch"}
         if document.fragment_sections.get(link.fragment) != scope.section:
             return result | {"reason": "reference_target_mismatch"}
     observed = document.catalog.candidates(scope)

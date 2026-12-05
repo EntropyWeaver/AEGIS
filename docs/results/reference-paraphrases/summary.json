@@ -1,0 +1,1436 @@
+{
+  "metrics": {
+    "rephrased-a/legacy": {
+      "n": 8,
+      "correct": 0,
+      "answers": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "rephrased-a/scope_only": {
+      "n": 8,
+      "correct": 8,
+      "answers": 8,
+      "origin": 8,
+      "edge": 8,
+      "both_observed": 8,
+      "both_packed": 8,
+      "both_cited": 8
+    },
+    "rephrased-a/candidate": {
+      "n": 8,
+      "correct": 8,
+      "answers": 8,
+      "origin": 8,
+      "edge": 8,
+      "both_observed": 8,
+      "both_packed": 8,
+      "both_cited": 8
+    },
+    "rephrased-b/legacy": {
+      "n": 8,
+      "correct": 0,
+      "answers": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "rephrased-b/scope_only": {
+      "n": 8,
+      "correct": 8,
+      "answers": 8,
+      "origin": 8,
+      "edge": 8,
+      "both_observed": 8,
+      "both_packed": 8,
+      "both_cited": 8
+    },
+    "rephrased-b/candidate": {
+      "n": 8,
+      "correct": 8,
+      "answers": 8,
+      "origin": 8,
+      "edge": 8,
+      "both_observed": 8,
+      "both_packed": 8,
+      "both_cited": 8
+    },
+    "implicit/legacy": {
+      "n": 8,
+      "correct": 0,
+      "answers": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "implicit/scope_only": {
+      "n": 8,
+      "correct": 0,
+      "answers": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "implicit/candidate": {
+      "n": 8,
+      "correct": 0,
+      "answers": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "same-section/legacy": {
+      "n": 8,
+      "correct": 0,
+      "answers": 8,
+      "origin": 8,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "same-section/scope_only": {
+      "n": 8,
+      "correct": 0,
+      "answers": 8,
+      "origin": 8,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "same-section/candidate": {
+      "n": 8,
+      "correct": 8,
+      "answers": 0,
+      "origin": 8,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "direct/legacy": {
+      "n": 8,
+      "correct": 8,
+      "answers": 8,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "direct/scope_only": {
+      "n": 8,
+      "correct": 8,
+      "answers": 8,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "direct/candidate": {
+      "n": 8,
+      "correct": 8,
+      "answers": 8,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "commonmark/fence-length/rephrased-a",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "commonmark/fence-length/rephrased-b",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "commonmark/fence-length/implicit",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/fence-length/same-section",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "reference_anchor_mismatch",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/fence-indent/rephrased-a",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "commonmark/fence-indent/rephrased-b",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "commonmark/fence-indent/implicit",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/fence-indent/same-section",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "reference_anchor_mismatch",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/quote-indent/rephrased-a",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "commonmark/quote-indent/rephrased-b",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "commonmark/quote-indent/implicit",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/quote-indent/same-section",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "reference_anchor_mismatch",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/atx-length/rephrased-a",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "commonmark/atx-length/rephrased-b",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "commonmark/atx-length/implicit",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/atx-length/same-section",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "reference_anchor_mismatch",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/node-kinds/rephrased-a",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "yaml/node-kinds/rephrased-b",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "yaml/node-kinds/implicit",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/node-kinds/same-section",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "reference_anchor_mismatch",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/block-styles/rephrased-a",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "yaml/block-styles/rephrased-b",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "yaml/block-styles/implicit",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/block-styles/same-section",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "reference_anchor_mismatch",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/flow-styles/rephrased-a",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "yaml/flow-styles/rephrased-b",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "yaml/flow-styles/implicit",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/flow-styles/same-section",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "reference_anchor_mismatch",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/chomping/rephrased-a",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "yaml/chomping/rephrased-b",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": true,
+          "both_observed": true,
+          "both_packed": true,
+          "both_cited": true
+        }
+      }
+    },
+    {
+      "id": "yaml/chomping/implicit",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": false,
+          "reason": "unsupported_question",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/chomping/same-section",
+      "arms": {
+        "legacy": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": false,
+          "reason": "evidence_verified",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "reference_anchor_mismatch",
+          "origin": true,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/fence-length/direct",
+      "arms": {
+        "legacy": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/fence-indent/direct",
+      "arms": {
+        "legacy": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/quote-indent/direct",
+      "arms": {
+        "legacy": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "commonmark/atx-length/direct",
+      "arms": {
+        "legacy": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/node-kinds/direct",
+      "arms": {
+        "legacy": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/block-styles/direct",
+      "arms": {
+        "legacy": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/flow-styles/direct",
+      "arms": {
+        "legacy": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    },
+    {
+      "id": "yaml/chomping/direct",
+      "arms": {
+        "legacy": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "scope_only": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        },
+        "candidate": {
+          "correct": true,
+          "reason": "evidence_verified",
+          "origin": false,
+          "edge": false,
+          "both_observed": false,
+          "both_packed": false,
+          "both_cited": false
+        }
+      }
+    }
+  ]
+}
