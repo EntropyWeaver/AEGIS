@@ -1,0 +1,665 @@
+{
+  "documents": {
+    "commonmark": {
+      "url": "https://spec.commonmark.org/0.31.2/",
+      "sha256": "c85f56cc2101f761cc94215c677cd2c7c1ecca9c47be016479fdfe718af60f0d",
+      "bytes": 514698,
+      "paragraphs_parsed": 743,
+      "internal_prose_links": 336,
+      "numeric_facts": 20,
+      "reference_edges": 85
+    },
+    "yaml": {
+      "url": "https://yaml.org/spec/1.2.2/",
+      "sha256": "2fe1bf40792df22ef8b8a5972a34c48e639969222e0bbae605aa9bb2ca85e9ab",
+      "bytes": 383078,
+      "paragraphs_parsed": 660,
+      "internal_prose_links": 1312,
+      "numeric_facts": 7,
+      "reference_edges": 238
+    }
+  },
+  "bank_sha256": "4a4a31c232a3668e5ddbd00f928f07ff57d5bea5308250b07f2b2d5b0f62909b",
+  "budget": {
+    "max_cells": 8,
+    "packet_tokens": 768,
+    "tokenizer": "lexical-proxy-v1"
+  },
+  "metrics": {
+    "commonmark/intact": {
+      "n": 4,
+      "correct": 4,
+      "answer": 4,
+      "origin": 4,
+      "edge": 4,
+      "both_observed": 4,
+      "both_packed": 4,
+      "both_cited": 4
+    },
+    "intact": {
+      "n": 8,
+      "correct": 8,
+      "answer": 8,
+      "origin": 8,
+      "edge": 8,
+      "both_observed": 8,
+      "both_packed": 8,
+      "both_cited": 8
+    },
+    "commonmark/removed": {
+      "n": 4,
+      "correct": 4,
+      "answer": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "removed": {
+      "n": 8,
+      "correct": 8,
+      "answer": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "commonmark/redirected": {
+      "n": 4,
+      "correct": 4,
+      "answer": 0,
+      "origin": 4,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "redirected": {
+      "n": 8,
+      "correct": 8,
+      "answer": 0,
+      "origin": 8,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "commonmark/ambiguous": {
+      "n": 4,
+      "correct": 4,
+      "answer": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "ambiguous": {
+      "n": 8,
+      "correct": 8,
+      "answer": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "commonmark/direct": {
+      "n": 4,
+      "correct": 4,
+      "answer": 4,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0,
+      "legacy_correct": 4,
+      "legacy_lost": 0
+    },
+    "direct": {
+      "n": 8,
+      "correct": 8,
+      "answer": 8,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0,
+      "legacy_correct": 8,
+      "legacy_lost": 0
+    },
+    "yaml/intact": {
+      "n": 4,
+      "correct": 4,
+      "answer": 4,
+      "origin": 4,
+      "edge": 4,
+      "both_observed": 4,
+      "both_packed": 4,
+      "both_cited": 4
+    },
+    "yaml/removed": {
+      "n": 4,
+      "correct": 4,
+      "answer": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "yaml/redirected": {
+      "n": 4,
+      "correct": 4,
+      "answer": 0,
+      "origin": 4,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "yaml/ambiguous": {
+      "n": 4,
+      "correct": 4,
+      "answer": 0,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0
+    },
+    "yaml/direct": {
+      "n": 4,
+      "correct": 4,
+      "answer": 4,
+      "origin": 0,
+      "edge": 0,
+      "both_observed": 0,
+      "both_packed": 0,
+      "both_cited": 0,
+      "legacy_correct": 4,
+      "legacy_lost": 0
+    }
+  },
+  "latency_ms": {
+    "commonmark/intact": {
+      "n": 4,
+      "p50": 0.549,
+      "p95": 0.742
+    },
+    "intact": {
+      "n": 8,
+      "p50": 0.765,
+      "p95": 1.125
+    },
+    "commonmark/removed": {
+      "n": 4,
+      "p50": 2.631,
+      "p95": 4.019
+    },
+    "removed": {
+      "n": 8,
+      "p50": 2.438,
+      "p95": 4.019
+    },
+    "commonmark/redirected": {
+      "n": 4,
+      "p50": 2.883,
+      "p95": 3.535
+    },
+    "redirected": {
+      "n": 8,
+      "p50": 2.787,
+      "p95": 3.535
+    },
+    "commonmark/ambiguous": {
+      "n": 4,
+      "p50": 3.013,
+      "p95": 3.493
+    },
+    "ambiguous": {
+      "n": 8,
+      "p50": 2.775,
+      "p95": 3.493
+    },
+    "commonmark/direct": {
+      "n": 4,
+      "p50": 0.187,
+      "p95": 0.256
+    },
+    "direct": {
+      "n": 8,
+      "p50": 0.194,
+      "p95": 0.391
+    },
+    "yaml/intact": {
+      "n": 4,
+      "p50": 0.867,
+      "p95": 1.125
+    },
+    "yaml/removed": {
+      "n": 4,
+      "p50": 0.864,
+      "p95": 3.194
+    },
+    "yaml/redirected": {
+      "n": 4,
+      "p50": 1.771,
+      "p95": 3.365
+    },
+    "yaml/ambiguous": {
+      "n": 4,
+      "p50": 1.756,
+      "p95": 3.46
+    },
+    "yaml/direct": {
+      "n": 4,
+      "p50": 0.269,
+      "p95": 0.391
+    }
+  },
+  "cases": [
+    {
+      "id": "commonmark/fence-length/intact",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": true,
+      "edge": true,
+      "both_observed": true,
+      "both_packed": true,
+      "both_cited": true
+    },
+    {
+      "id": "commonmark/fence-length/removed",
+      "correct": true,
+      "reason": "reference_unresolved",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/fence-length/redirected",
+      "correct": true,
+      "reason": "reference_target_mismatch",
+      "origin": true,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/fence-length/ambiguous",
+      "correct": true,
+      "reason": "reference_ambiguous",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/fence-length/direct",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/fence-indent/intact",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": true,
+      "edge": true,
+      "both_observed": true,
+      "both_packed": true,
+      "both_cited": true
+    },
+    {
+      "id": "commonmark/fence-indent/removed",
+      "correct": true,
+      "reason": "reference_unresolved",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/fence-indent/redirected",
+      "correct": true,
+      "reason": "reference_target_mismatch",
+      "origin": true,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/fence-indent/ambiguous",
+      "correct": true,
+      "reason": "reference_ambiguous",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/fence-indent/direct",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/quote-indent/intact",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": true,
+      "edge": true,
+      "both_observed": true,
+      "both_packed": true,
+      "both_cited": true
+    },
+    {
+      "id": "commonmark/quote-indent/removed",
+      "correct": true,
+      "reason": "reference_unresolved",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/quote-indent/redirected",
+      "correct": true,
+      "reason": "reference_target_mismatch",
+      "origin": true,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/quote-indent/ambiguous",
+      "correct": true,
+      "reason": "reference_ambiguous",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/quote-indent/direct",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/atx-length/intact",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": true,
+      "edge": true,
+      "both_observed": true,
+      "both_packed": true,
+      "both_cited": true
+    },
+    {
+      "id": "commonmark/atx-length/removed",
+      "correct": true,
+      "reason": "reference_unresolved",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/atx-length/redirected",
+      "correct": true,
+      "reason": "reference_target_mismatch",
+      "origin": true,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/atx-length/ambiguous",
+      "correct": true,
+      "reason": "reference_ambiguous",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "commonmark/atx-length/direct",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/node-kinds/intact",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": true,
+      "edge": true,
+      "both_observed": true,
+      "both_packed": true,
+      "both_cited": true
+    },
+    {
+      "id": "yaml/node-kinds/removed",
+      "correct": true,
+      "reason": "reference_unresolved",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/node-kinds/redirected",
+      "correct": true,
+      "reason": "reference_target_mismatch",
+      "origin": true,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/node-kinds/ambiguous",
+      "correct": true,
+      "reason": "reference_ambiguous",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/node-kinds/direct",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/block-styles/intact",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": true,
+      "edge": true,
+      "both_observed": true,
+      "both_packed": true,
+      "both_cited": true
+    },
+    {
+      "id": "yaml/block-styles/removed",
+      "correct": true,
+      "reason": "reference_unresolved",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/block-styles/redirected",
+      "correct": true,
+      "reason": "reference_target_mismatch",
+      "origin": true,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/block-styles/ambiguous",
+      "correct": true,
+      "reason": "reference_ambiguous",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/block-styles/direct",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/flow-styles/intact",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": true,
+      "edge": true,
+      "both_observed": true,
+      "both_packed": true,
+      "both_cited": true
+    },
+    {
+      "id": "yaml/flow-styles/removed",
+      "correct": true,
+      "reason": "reference_unresolved",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/flow-styles/redirected",
+      "correct": true,
+      "reason": "reference_target_mismatch",
+      "origin": true,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/flow-styles/ambiguous",
+      "correct": true,
+      "reason": "reference_ambiguous",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/flow-styles/direct",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/chomping/intact",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": true,
+      "edge": true,
+      "both_observed": true,
+      "both_packed": true,
+      "both_cited": true
+    },
+    {
+      "id": "yaml/chomping/removed",
+      "correct": true,
+      "reason": "reference_unresolved",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/chomping/redirected",
+      "correct": true,
+      "reason": "reference_target_mismatch",
+      "origin": true,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/chomping/ambiguous",
+      "correct": true,
+      "reason": "reference_ambiguous",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    },
+    {
+      "id": "yaml/chomping/direct",
+      "correct": true,
+      "reason": "evidence_verified",
+      "origin": false,
+      "edge": false,
+      "both_observed": false,
+      "both_packed": false,
+      "both_cited": false
+    }
+  ]
+}
